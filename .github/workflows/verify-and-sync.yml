@@ -113,3 +113,5 @@ jobs:
           fi
           npx --yes wrangler d1 execute swarm-script-library --remote --file=schema/d1-schema.sql
           npx --yes wrangler d1 execute swarm-script-library --remote --file=schema/d1-s
+eed.sql
+
