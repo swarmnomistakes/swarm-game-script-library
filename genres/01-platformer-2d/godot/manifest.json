@@ -1,0 +1,33 @@
+{
+  "id": "platformer-2d-godot-player-controller",
+  "title": "2D Platformer Player Controller",
+  "summary": "Godot 4 CharacterBody2D controller with acceleration, friction, coyote time, jump buffering, variable jump height, and jump and land signals.",
+  "category": "genre",
+  "category_slug": "01-platformer-2d",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "player_controller_2d.gd",
+  "files": [
+    "player_controller_2d.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager"
+  ],
+  "tags": [
+    "platformer",
+    "player controller",
+    "jump",
+    "coyote time",
+    "godot",
+    "gdscript",
+    "2d"
+  ],
+  "setup": "Attach to a CharacterBody2D with a CollisionShape2D child. Uses default ui_left, ui_right, ui_accept actions.",
+  "author": "Swarm No Mistakes"
+}

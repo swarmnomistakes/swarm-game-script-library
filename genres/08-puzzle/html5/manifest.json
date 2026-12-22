@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-html5-sliding-tile",
+  "title": "Sliding Tile Puzzle",
+  "summary": "Dependency free HTML5 sliding tile puzzle with canvas rendering, click and arrow key controls, always solvable shuffle, move counter, and a Node friendly logic class.",
+  "category": "genre",
+  "category_slug": "08-puzzle",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sliding_puzzle.js",
+  "files": [
+    "sliding_puzzle.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "puzzle",
+    "sliding puzzle",
+    "canvas",
+    "tiles",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Include sliding_puzzle.js and call SwarmSlidingPuzzle.create(canvas, { size: 4 }).",
+  "author": "Swarm No Mistakes"
+}

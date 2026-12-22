@@ -1,0 +1,34 @@
+{
+  "id": "roguelike-pygame-grid-baseline",
+  "title": "Grid Roguelike Baseline",
+  "summary": "Turn based grid roguelike in Pygame with procedural map, player movement, bump attacks, chasing enemies, win and lose states, and a headless smoke test.",
+  "category": "genre",
+  "category_slug": "05-roguelike",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "grid_roguelike.py",
+  "files": [
+    "grid_roguelike.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "roguelike",
+    "grid",
+    "turn based",
+    "procedural",
+    "enemies",
+    "pygame",
+    "python"
+  ],
+  "setup": "pip install pygame-ce, then python grid_roguelike.py. Headless check: SDL_VIDEODRIVER=dummy python grid_roguelike.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,337 @@
+{
+  "name": "Swarm Game Script Library",
+  "description": "Free modular game scripts and genre baselines for indie developers and AI coding bots.",
+  "site": "https://www.swarmnomistakes.com/",
+  "repository": "https://github.com/swarmnomistakes/swarm-game-script-library",
+  "raw_base": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/",
+  "license": "MIT",
+  "generated_at": "2026-12-22T21:43:16+00:00",
+  "counts": {
+    "scripts": 4,
+    "genres": 12,
+    "core_systems": 6,
+    "by_engine": {
+      "godot": 1,
+      "unity": 1,
+      "html5": 1,
+      "pygame": 1
+    }
+  },
+  "engines": [
+    {
+      "id": "godot",
+      "name": "Godot",
+      "language": "gdscript",
+      "ext": ".gd"
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "language": "csharp",
+      "ext": ".cs"
+    },
+    {
+      "id": "html5",
+      "name": "HTML5",
+      "language": "javascript",
+      "ext": ".js"
+    },
+    {
+      "id": "pygame",
+      "name": "Python Pygame",
+      "language": "python",
+      "ext": ".py"
+    }
+  ],
+  "genres": [
+    {
+      "id": "01-platformer-2d",
+      "name": "2D Platformer",
+      "description": "Side scrolling movement, jumping, hazards, collectibles, and level flow.",
+      "path": "genres/01-platformer-2d",
+      "script_count": 1
+    },
+    {
+      "id": "02-top-down-rpg",
+      "name": "Top Down RPG",
+      "description": "Top down movement, stats, dialogue, quests, and tile or free movement worlds.",
+      "path": "genres/02-top-down-rpg",
+      "script_count": 1
+    },
+    {
+      "id": "03-fps-tps",
+      "name": "FPS and TPS",
+      "description": "First and third person controllers, camera rigs, shooting, and hit detection.",
+      "path": "genres/03-fps-tps",
+      "script_count": 0
+    },
+    {
+      "id": "04-tower-defense",
+      "name": "Tower Defense",
+      "description": "Paths, waves, tower targeting, projectiles, and economy.",
+      "path": "genres/04-tower-defense",
+      "script_count": 0
+    },
+    {
+      "id": "05-roguelike",
+      "name": "Roguelike",
+      "description": "Grid turns, procedural maps, permadeath runs, and item systems.",
+      "path": "genres/05-roguelike",
+      "script_count": 1
+    },
+    {
+      "id": "06-racing",
+      "name": "Racing",
+      "description": "Vehicle handling, laps, checkpoints, timers, and AI racers.",
+      "path": "genres/06-racing",
+      "script_count": 0
+    },
+    {
+      "id": "07-card-deckbuilder",
+      "name": "Card and Deckbuilder",
+      "description": "Decks, hands, card effects, turns, and reward drafting.",
+      "path": "genres/07-card-deckbuilder",
+      "script_count": 0
+    },
+    {
+      "id": "08-puzzle",
+      "name": "Puzzle",
+      "description": "Boards, matching, sliding, gravity, and solve detection.",
+      "path": "genres/08-puzzle",
+      "script_count": 1
+    },
+    {
+      "id": "09-survival-crafting",
+      "name": "Survival and Crafting",
+      "description": "Resources, gathering, recipes, hunger, and day cycles.",
+      "path": "genres/09-survival-crafting",
+      "script_count": 0
+    },
+    {
+      "id": "10-idle-clicker",
+      "name": "Idle and Clicker",
+      "description": "Click income, generators, upgrades, offline progress, and prestige.",
+      "path": "genres/10-idle-clicker",
+      "script_count": 0
+    },
+    {
+      "id": "11-strategy-rts",
+      "name": "Strategy and RTS",
+      "description": "Unit selection, commands, pathfinding, resources, and build orders.",
+      "path": "genres/11-strategy-rts",
+      "script_count": 0
+    },
+    {
+      "id": "12-multiplayer-lobby",
+      "name": "Multiplayer Lobby",
+      "description": "Lobby creation, joining, ready states, and session sync hooks.",
+      "path": "genres/12-multiplayer-lobby",
+      "script_count": 0
+    }
+  ],
+  "core_systems": [
+    {
+      "id": "save-load",
+      "name": "Save and Load",
+      "description": "Save slots, serialization, and versioned save data.",
+      "path": "core-systems/save-load",
+      "script_count": 0
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "description": "Item stacks, slots, equipment, and item databases.",
+      "path": "core-systems/inventory",
+      "script_count": 0
+    },
+    {
+      "id": "audio-manager",
+      "name": "Audio Manager",
+      "description": "Music, sound effects, volume buses, and pooling.",
+      "path": "core-systems/audio-manager",
+      "script_count": 0
+    },
+    {
+      "id": "input-router",
+      "name": "Input Router",
+      "description": "Unified keyboard, gamepad, and touch actions.",
+      "path": "core-systems/input-router",
+      "script_count": 0
+    },
+    {
+      "id": "state-machine",
+      "name": "State Machine",
+      "description": "Finite state machines for game flow and characters.",
+      "path": "core-systems/state-machine",
+      "script_count": 0
+    },
+    {
+      "id": "ui-hud",
+      "name": "UI and HUD",
+      "description": "Health bars, menus, counters, and pause screens.",
+      "path": "core-systems/ui-hud",
+      "script_count": 0
+    }
+  ],
+  "scripts": [
+    {
+      "id": "platformer-2d-godot-player-controller",
+      "title": "2D Platformer Player Controller",
+      "summary": "Godot 4 CharacterBody2D controller with acceleration, friction, coyote time, jump buffering, variable jump height, and jump and land signals.",
+      "category": "genre",
+      "category_slug": "01-platformer-2d",
+      "engine": "godot",
+      "engine_version": "4.x",
+      "language": "gdscript",
+      "version": "1.0.0",
+      "license": "MIT",
+      "status": "baseline",
+      "path": "genres/01-platformer-2d/godot",
+      "manifest_path": "genres/01-platformer-2d/godot/manifest.json",
+      "entry_path": "genres/01-platformer-2d/godot/player_controller_2d.gd",
+      "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/01-platformer-2d/godot/player_controller_2d.gd",
+      "files": [
+        {
+          "path": "genres/01-platformer-2d/godot/player_controller_2d.gd",
+          "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/01-platformer-2d/godot/player_controller_2d.gd"
+        }
+      ],
+      "dependencies": [],
+      "core_systems": [
+        "input-router",
+        "audio-manager"
+      ],
+      "tags": [
+        "2d",
+        "coyote time",
+        "gdscript",
+        "godot",
+        "jump",
+        "platformer",
+        "player controller"
+      ],
+      "setup": "Attach to a CharacterBody2D with a CollisionShape2D child. Uses default ui_left, ui_right, ui_accept actions.",
+      "sha256": "fcc1cd807bfd0cac9ab870e374fd93b691892117ddd03bd1d3793625ca978aff",
+      "size_bytes": 2812
+    },
+    {
+      "id": "top-down-rpg-unity-player-controller",
+      "title": "Top Down RPG Player Controller",
+      "summary": "Unity C# Rigidbody2D top down controller with 8 direction movement, diagonal normalization, acceleration, facing direction, and optional Animator speed.",
+      "category": "genre",
+      "category_slug": "02-top-down-rpg",
+      "engine": "unity",
+      "engine_version": "2021.3 LTS or newer",
+      "language": "csharp",
+      "version": "1.0.0",
+      "license": "MIT",
+      "status": "baseline",
+      "path": "genres/02-top-down-rpg/unity",
+      "manifest_path": "genres/02-top-down-rpg/unity/manifest.json",
+      "entry_path": "genres/02-top-down-rpg/unity/TopDownPlayerController.cs",
+      "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/02-top-down-rpg/unity/TopDownPlayerController.cs",
+      "files": [
+        {
+          "path": "genres/02-top-down-rpg/unity/TopDownPlayerController.cs",
+          "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/02-top-down-rpg/unity/TopDownPlayerController.cs"
+        }
+      ],
+      "dependencies": [],
+      "core_systems": [
+        "input-router"
+      ],
+      "tags": [
+        "csharp",
+        "movement",
+        "player controller",
+        "rigidbody2d",
+        "rpg",
+        "top down",
+        "unity"
+      ],
+      "setup": "Add to a GameObject with Rigidbody2D (Gravity Scale 0) and Collider2D. Uses legacy Input Manager axes.",
+      "sha256": "12223712ada9f9fd838dae4aac7b92aa74ea64919f8c52b93424afa4f2880912",
+      "size_bytes": 2281
+    },
+    {
+      "id": "roguelike-pygame-grid-baseline",
+      "title": "Grid Roguelike Baseline",
+      "summary": "Turn based grid roguelike in Pygame with procedural map, player movement, bump attacks, chasing enemies, win and lose states, and a headless smoke test.",
+      "category": "genre",
+      "category_slug": "05-roguelike",
+      "engine": "pygame",
+      "engine_version": "pygame 2 or pygame-ce 2",
+      "language": "python",
+      "version": "1.0.0",
+      "license": "MIT",
+      "status": "baseline",
+      "path": "genres/05-roguelike/pygame",
+      "manifest_path": "genres/05-roguelike/pygame/manifest.json",
+      "entry_path": "genres/05-roguelike/pygame/grid_roguelike.py",
+      "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/05-roguelike/pygame/grid_roguelike.py",
+      "files": [
+        {
+          "path": "genres/05-roguelike/pygame/grid_roguelike.py",
+          "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/05-roguelike/pygame/grid_roguelike.py"
+        }
+      ],
+      "dependencies": [
+        "pygame-ce>=2.0"
+      ],
+      "core_systems": [
+        "state-machine"
+      ],
+      "tags": [
+        "enemies",
+        "grid",
+        "procedural",
+        "pygame",
+        "python",
+        "roguelike",
+        "turn based"
+      ],
+      "setup": "pip install pygame-ce, then python grid_roguelike.py. Headless check: SDL_VIDEODRIVER=dummy python grid_roguelike.py --smoke-test.",
+      "sha256": "5e223e2c4f88a62455633383efe7bc84711d6de126e5534791777815e3a41a1f",
+      "size_bytes": 7444
+    },
+    {
+      "id": "puzzle-html5-sliding-tile",
+      "title": "Sliding Tile Puzzle",
+      "summary": "Dependency free HTML5 sliding tile puzzle with canvas rendering, click and arrow key controls, always solvable shuffle, move counter, and a Node friendly logic class.",
+      "category": "genre",
+      "category_slug": "08-puzzle",
+      "engine": "html5",
+      "engine_version": "Modern browsers, Node 18+",
+      "language": "javascript",
+      "version": "1.0.0",
+      "license": "MIT",
+      "status": "baseline",
+      "path": "genres/08-puzzle/html5",
+      "manifest_path": "genres/08-puzzle/html5/manifest.json",
+      "entry_path": "genres/08-puzzle/html5/sliding_puzzle.js",
+      "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/08-puzzle/html5/sliding_puzzle.js",
+      "files": [
+        {
+          "path": "genres/08-puzzle/html5/sliding_puzzle.js",
+          "raw_url": "https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/08-puzzle/html5/sliding_puzzle.js"
+        }
+      ],
+      "dependencies": [],
+      "core_systems": [
+        "input-router",
+        "ui-hud"
+      ],
+      "tags": [
+        "canvas",
+        "html5",
+        "javascript",
+        "puzzle",
+        "sliding puzzle",
+        "tiles"
+      ],
+      "setup": "Include sliding_puzzle.js and call SwarmSlidingPuzzle.create(canvas, { size: 4 }).",
+      "sha256": "cc447d6b712d1e8e6dd69f7236ab8fab39b182e343765d52c96fe55c91a81cc8",
+      "size_bytes": 5955
+    }
+  ]
+}

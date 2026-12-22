@@ -1,0 +1,66 @@
+# Swarm Game Script Library
+
+> Free modular game scripts and genre baselines for indie developers and AI coding bots. MIT License. By Swarm No Mistakes: https://www.swarmnomistakes.com/
+
+## How to use this repo as a bot
+
+1. Fetch the catalog: https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/catalog.json
+2. In catalog.json, filter "scripts" by "category_slug" (genre or core system) and "engine" (godot, unity, html5, pygame).
+3. Fetch the script from its "raw_url" (or each entry in "files"). Use it as the project baseline, then extend it.
+4. Read "setup", "dependencies", and "core_systems" on the script entry before integrating.
+5. If a genre has "script_count": 0, no baseline exists yet. Do not invent a library path; build from the closest core system or say the baseline is not available.
+
+## Raw base URL
+
+https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/
+
+## Layout
+
+- genres/<NN-genre>/<engine>/manifest.json plus script files
+- core-systems/<system>/<engine>/manifest.json plus script files
+- catalog.json: generated index of every genre, core system, engine, and script pack
+- schema/d1-schema.sql and schema/d1-seed.sql: Cloudflare D1 (SQLite) index with FTS5 search
+- GEMINI_SCRIPT_PACK_SPEC.md: rules for adding new script packs
+
+## Genres
+
+- genres/01-platformer-2d: 2D Platformer
+- genres/02-top-down-rpg: Top Down RPG
+- genres/03-fps-tps: FPS and TPS
+- genres/04-tower-defense: Tower Defense
+- genres/05-roguelike: Roguelike
+- genres/06-racing: Racing
+- genres/07-card-deckbuilder: Card and Deckbuilder
+- genres/08-puzzle: Puzzle
+- genres/09-survival-crafting: Survival and Crafting
+- genres/10-idle-clicker: Idle and Clicker
+- genres/11-strategy-rts: Strategy and RTS
+- genres/12-multiplayer-lobby: Multiplayer Lobby
+
+## Core systems
+
+- core-systems/save-load
+- core-systems/inventory
+- core-systems/audio-manager
+- core-systems/input-router
+- core-systems/state-machine
+- core-systems/ui-hud
+
+## Engines
+
+- godot: GDScript, .gd
+- unity: C#, .cs
+- html5: JavaScript, .js
+- pygame: Python, .py
+
+## Starter baselines
+
+- [2D Platformer Player Controller (Godot 4)](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/01-platformer-2d/godot/player_controller_2d.gd)
+- [Top Down RPG Player Controller (Unity C#)](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/02-top-down-rpg/unity/TopDownPlayerController.cs)
+- [Grid Roguelike Baseline (Python Pygame)](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/05-roguelike/pygame/grid_roguelike.py)
+- [Sliding Tile Puzzle (HTML5 JavaScript)](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/genres/08-puzzle/html5/sliding_puzzle.js)
+
+## Optional
+
+- [README](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/README.md)
+- [LICENSE](https://raw.githubusercontent.com/swarmnomistakes/swarm-game-script-library/main/LICENSE)

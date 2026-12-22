@@ -1,0 +1,32 @@
+{
+  "id": "top-down-rpg-unity-player-controller",
+  "title": "Top Down RPG Player Controller",
+  "summary": "Unity C# Rigidbody2D top down controller with 8 direction movement, diagonal normalization, acceleration, facing direction, and optional Animator speed.",
+  "category": "genre",
+  "category_slug": "02-top-down-rpg",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "TopDownPlayerController.cs",
+  "files": [
+    "TopDownPlayerController.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "top down",
+    "rpg",
+    "player controller",
+    "movement",
+    "unity",
+    "csharp",
+    "rigidbody2d"
+  ],
+  "setup": "Add to a GameObject with Rigidbody2D (Gravity Scale 0) and Collider2D. Uses legacy Input Manager axes.",
+  "author": "Swarm No Mistakes"
+}
