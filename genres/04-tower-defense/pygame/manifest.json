@@ -1,0 +1,32 @@
+{
+  "id": "tower-defense-pygame-wave-and-tower",
+  "title": "Tower Defense Wave Spawner and Targeting",
+  "summary": "Python tower defense wave spawner and range based tower targeting module with closest and strongest modes plus headless smoke tests.",
+  "category": "genre",
+  "category_slug": "04-tower-defense",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "wave_spawner.py",
+  "files": [
+    "wave_spawner.py",
+    "tower_targeting.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "pygame",
+    "python",
+    "targeting",
+    "tower defense",
+    "waves"
+  ],
+  "setup": "Import WaveSpawner and TowerUnit. Headless check: python wave_spawner.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

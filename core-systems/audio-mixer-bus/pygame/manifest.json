@@ -1,0 +1,32 @@
+{
+  "id": "audio-mixer-bus-pygame-mixer-fader",
+  "title": "Audio Mixer Bus and Ducking",
+  "summary": "Linear-to-dB gain converter paired with a smooth sidechain/voiceover ducking envelope.",
+  "category": "core",
+  "category_slug": "audio-mixer-bus",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "mixer_ducking.py",
+  "files": [
+    "mixer_ducking.py",
+    "db_converter.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "mixer",
+    "ducking",
+    "volume",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop mixer_ducking.py and db_converter.py into your project. Smoke test: python3 mixer_ducking.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

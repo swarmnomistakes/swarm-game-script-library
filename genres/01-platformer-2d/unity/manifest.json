@@ -1,0 +1,32 @@
+{
+  "id": "platformer-2d-unity-player-controller",
+  "title": "2D Platformer Player Controller",
+  "summary": "Unity C# Rigidbody2D side scrolling controller with acceleration, friction, coyote time, jump buffering, and variable jump height.",
+  "category": "genre",
+  "category_slug": "01-platformer-2d",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "PlatformerController2D.cs",
+  "files": [
+    "PlatformerController2D.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager"
+  ],
+  "tags": [
+    "2d",
+    "coyote time",
+    "csharp",
+    "jump",
+    "platformer",
+    "unity"
+  ],
+  "setup": "Attach PlatformerController2D to a Rigidbody2D GameObject with a groundCheck child. Uses legacy Input Manager.",
+  "author": "Swarm No Mistakes"
+}

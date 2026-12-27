@@ -1,0 +1,30 @@
+{
+  "id": "object-pooling-html5-object-pool",
+  "title": "Generic Object Pool",
+  "summary": "Reusable object pool with acquire/release helpers and TTL auto-recycle tracking.",
+  "category": "core",
+  "category_slug": "object-pooling",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "object_pool.js",
+  "files": [
+    "object_pool.js",
+    "pool_ttl_tracker.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "performance",
+    "pooling",
+    "memory",
+    "gc",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop object_pool.js and pool_ttl_tracker.js into your project.",
+  "author": "Swarm No Mistakes"
+}

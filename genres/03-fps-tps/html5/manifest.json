@@ -1,0 +1,33 @@
+{
+  "id": "fps-tps-html5-raycast-shooter",
+  "title": "First Person Raycast Shooter Baseline",
+  "summary": "Zero dependency HTML5 2.5D DDA raycast shooter engine with player strafing, rotation, wall collision, and a hitscan weapon module.",
+  "category": "genre",
+  "category_slug": "03-fps-tps",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "fps_raycaster.js",
+  "files": [
+    "fps_raycaster.js",
+    "hitscan_weapon.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "fps",
+    "hitscan",
+    "html5",
+    "javascript",
+    "raycaster",
+    "shooter"
+  ],
+  "setup": "Include fps_raycaster.js and hitscan_weapon.js, then call step(), tryFire(), and render(ctx, w, h).",
+  "author": "Swarm No Mistakes"
+}

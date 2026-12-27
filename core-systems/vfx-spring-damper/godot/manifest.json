@@ -1,0 +1,31 @@
+{
+  "id": "vfx-spring-damper-godot-spring-damper",
+  "title": "Critical Spring Damper (Godot)",
+  "summary": "Analytical critically damped spring interpolator for smooth UI motion, camera follow, and hit recoil.",
+  "category": "core",
+  "category_slug": "vfx-spring-damper",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "spring_damper.gd",
+  "files": [
+    "spring_damper.gd",
+    "spring_vec2.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-spring-damper"
+  ],
+  "tags": [
+    "vfx",
+    "spring",
+    "damper",
+    "motion",
+    "godot"
+  ],
+  "setup": "Use spring_damper.gd alongside spring_vec2.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

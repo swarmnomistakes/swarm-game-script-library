@@ -1,0 +1,32 @@
+{
+  "id": "localization-plural-pygame-plural-rules",
+  "title": "Localization Plural Rules",
+  "summary": "Count-based singular/plural selector paired with a locale code normalizer and RTL hint checker.",
+  "category": "core",
+  "category_slug": "localization-plural",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "plural_selector.py",
+  "files": [
+    "plural_selector.py",
+    "locale_meta.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "plural",
+    "rtl",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop plural_selector.py and locale_meta.py into your project. Smoke test: python3 plural_selector.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

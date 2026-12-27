@@ -1,0 +1,31 @@
+{
+  "id": "vfx-spring-damper-html5-spring-damper",
+  "title": "Critical Spring Damper (HTML5)",
+  "summary": "Analytical critically damped spring interpolator for smooth UI motion, camera follow, and hit recoil.",
+  "category": "core",
+  "category_slug": "vfx-spring-damper",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "spring_damper.js",
+  "files": [
+    "spring_damper.js",
+    "spring_vec2.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-spring-damper"
+  ],
+  "tags": [
+    "vfx",
+    "spring",
+    "damper",
+    "motion",
+    "html5"
+  ],
+  "setup": "Use spring_damper.js alongside spring_vec2.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

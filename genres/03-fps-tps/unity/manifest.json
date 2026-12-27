@@ -1,0 +1,35 @@
+{
+  "id": "fps-tps-unity-shooter-baseline",
+  "title": "First Person Controller and Hitscan Weapon",
+  "summary": "Unity C# CharacterController FPS movement rig with mouse look and sprint plus a raycast hitscan weapon component with magazine reload.",
+  "category": "genre",
+  "category_slug": "03-fps-tps",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "FpsPlayerController.cs",
+  "files": [
+    "FpsPlayerController.cs",
+    "HitscanWeapon.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager",
+    "ui-hud"
+  ],
+  "tags": [
+    "3d",
+    "csharp",
+    "fps",
+    "hitscan",
+    "shooter",
+    "tps",
+    "unity"
+  ],
+  "setup": "Attach FpsPlayerController to a CharacterController GameObject and HitscanWeapon to the child Camera. Uses legacy Input Manager.",
+  "author": "Swarm No Mistakes"
+}

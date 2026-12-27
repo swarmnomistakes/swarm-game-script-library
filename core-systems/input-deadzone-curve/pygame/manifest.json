@@ -1,0 +1,34 @@
+{
+  "id": "input-deadzone-curve-pygame-deadzone-curve",
+  "title": "Analog Deadzone Curve",
+  "summary": "Radial and axial analog stick deadzone processor with outer saturation clamping, sensitivity exponent curves, slew-rate smoothing, and digital threshold flags.",
+  "category": "core",
+  "category_slug": "input-deadzone-curve",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "deadzone_curve.py",
+  "files": [
+    "deadzone_curve.py",
+    "stick_math.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "analog",
+    "curve",
+    "deadzone",
+    "gamepad",
+    "input",
+    "pygame",
+    "python",
+    "stick"
+  ],
+  "setup": "Configure inner/outer deadzone and exponent, then pass raw (x, y) stick coordinates into process(x, y, dt).",
+  "author": "Swarm No Mistakes"
+}

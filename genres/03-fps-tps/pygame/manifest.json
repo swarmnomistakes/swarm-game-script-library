@@ -1,0 +1,35 @@
+{
+  "id": "fps-tps-pygame-raycast-shooter",
+  "title": "First Person Raycast Shooter Baseline",
+  "summary": "Pygame 2.5D raycast movement and rendering engine paired with a hitscan weapon module and a headless smoke test.",
+  "category": "genre",
+  "category_slug": "03-fps-tps",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "fps_raycaster.py",
+  "files": [
+    "fps_raycaster.py",
+    "hitscan_weapon.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "fps",
+    "hitscan",
+    "pygame",
+    "python",
+    "raycaster",
+    "shooter"
+  ],
+  "setup": "pip install pygame-ce. Headless check: SDL_VIDEODRIVER=dummy python fps_raycaster.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

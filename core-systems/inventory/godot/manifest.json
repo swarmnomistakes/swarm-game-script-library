@@ -1,0 +1,32 @@
+{
+  "id": "inventory-godot-stack-manager",
+  "title": "Stackable Inventory System",
+  "summary": "Godot 4 resource based item definition and slot inventory manager with stack merging, split stacks, and change signals.",
+  "category": "core",
+  "category_slug": "inventory",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "inventory_manager.gd",
+  "files": [
+    "item_data.gd",
+    "inventory_manager.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "inventory",
+    "items",
+    "slots",
+    "stacks"
+  ],
+  "setup": "Attach inventory_manager.gd to a player Node and create SwarmItemData resources for items.",
+  "author": "Swarm No Mistakes"
+}

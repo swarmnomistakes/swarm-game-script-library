@@ -1,0 +1,30 @@
+{
+  "id": "dialogue-graph-html5-branching-dialogue",
+  "title": "Branching Dialogue Graph",
+  "summary": "Node-based dialogue graph runner with conditional choice filtering and flag evaluation.",
+  "category": "core",
+  "category_slug": "dialogue-graph",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "dialogue_runner.js",
+  "files": [
+    "dialogue_runner.js",
+    "dialogue_conditions.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "dialogue",
+    "branching",
+    "narrative",
+    "choices",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop dialogue_runner.js and dialogue_conditions.js into your project.",
+  "author": "Swarm No Mistakes"
+}

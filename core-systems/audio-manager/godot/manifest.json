@@ -1,0 +1,29 @@
+{
+  "id": "audio-manager-godot-bus-pool",
+  "title": "Pooled Audio Manager",
+  "summary": "Godot 4 audio manager with pooled SFX AudioStreamPlayers, music crossfade slot, pitch jitter, and bus volume controls.",
+  "category": "core",
+  "category_slug": "audio-manager",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "audio_manager.gd",
+  "files": [
+    "audio_manager.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "gdscript",
+    "godot",
+    "music",
+    "pool",
+    "sfx"
+  ],
+  "setup": "Add audio_manager.gd as an Autoload singleton and call play_sfx / play_music.",
+  "author": "Swarm No Mistakes"
+}

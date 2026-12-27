@@ -1,0 +1,31 @@
+{
+  "id": "replay-input-log-html5-input-log",
+  "title": "Replay Input Logger (HTML5)",
+  "summary": "Frame-indexed input recorder with run-length encoding for compact deterministic replays.",
+  "category": "core",
+  "category_slug": "replay-input-log",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "input_recorder.js",
+  "files": [
+    "input_recorder.js",
+    "input_rle.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-input-log"
+  ],
+  "tags": [
+    "replay",
+    "input",
+    "recorder",
+    "rle",
+    "html5"
+  ],
+  "setup": "Use input_recorder.js alongside input_rle.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

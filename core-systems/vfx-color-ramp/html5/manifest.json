@@ -1,0 +1,31 @@
+{
+  "id": "vfx-color-ramp-html5-color-ramp",
+  "title": "Multi-Stop Color Ramp (HTML5)",
+  "summary": "Linear multi-stop gradient ramp evaluator and color luminance helper for particles and shaders.",
+  "category": "core",
+  "category_slug": "vfx-color-ramp",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "color_ramp.js",
+  "files": [
+    "color_ramp.js",
+    "color_blend.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-color-ramp"
+  ],
+  "tags": [
+    "vfx",
+    "color",
+    "gradient",
+    "shader",
+    "html5"
+  ],
+  "setup": "Use color_ramp.js alongside color_blend.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

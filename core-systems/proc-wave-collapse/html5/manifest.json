@@ -1,0 +1,31 @@
+{
+  "id": "proc-wave-collapse-html5-wfc-lite",
+  "title": "Adjacency Tile Solver (HTML5)",
+  "summary": "Lightweight wave-function-collapse inspired tile entropy solver using adjacency constraint sets.",
+  "category": "core",
+  "category_slug": "proc-wave-collapse",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "tile_solver.js",
+  "files": [
+    "tile_solver.js",
+    "adjacency_rules.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-wave-collapse"
+  ],
+  "tags": [
+    "procedural",
+    "wfc",
+    "tilemap",
+    "solver",
+    "html5"
+  ],
+  "setup": "Use tile_solver.js alongside adjacency_rules.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "replay-playback-ctrl-unity-playback-ctrl",
+  "title": "Replay Playback Controller (Unity)",
+  "summary": "Fixed-step replay scrubber supporting pause, variable speed scaling, and bounded frame seeking.",
+  "category": "core",
+  "category_slug": "replay-playback-ctrl",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "PlaybackController.cs",
+  "files": [
+    "PlaybackController.cs",
+    "TimelineBounds.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-playback-ctrl"
+  ],
+  "tags": [
+    "replay",
+    "playback",
+    "seek",
+    "timeline",
+    "unity"
+  ],
+  "setup": "Use PlaybackController.cs alongside TimelineBounds.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

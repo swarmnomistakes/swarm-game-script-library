@@ -1,0 +1,31 @@
+{
+  "id": "audio-manager-pygame-mixer",
+  "title": "Pygame Mixer Audio Manager",
+  "summary": "Pygame mixer wrapper managing named SFX channels, volume scaling, mute toggle, and headless fallback for automated smoke tests.",
+  "category": "core",
+  "category_slug": "audio-manager",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "audio_manager.py",
+  "files": [
+    "audio_manager.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "mixer",
+    "music",
+    "pygame",
+    "python",
+    "sfx"
+  ],
+  "setup": "pip install pygame-ce, then import AudioManager. Headless check: SDL_VIDEODRIVER=dummy python audio_manager.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

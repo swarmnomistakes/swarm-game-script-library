@@ -1,0 +1,35 @@
+{
+  "id": "strategy-rts-unity-selection-and-pathing",
+  "title": "RTS Unit Selection and Grid AStar Pathfinding",
+  "summary": "Unity C# RTS box selection and command dispatcher paired with a standalone 2D grid AStar pathfinder.",
+  "category": "genre",
+  "category_slug": "11-strategy-rts",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "RtsSelectionController.cs",
+  "files": [
+    "RtsSelectionController.cs",
+    "GridAStarPathfinder.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "astar",
+    "csharp",
+    "pathfinding",
+    "rts",
+    "selection",
+    "strategy",
+    "unity"
+  ],
+  "setup": "Attach RtsSelectionController and GridAStarPathfinder to a manager GameObject. Uses legacy Input Manager.",
+  "author": "Swarm No Mistakes"
+}

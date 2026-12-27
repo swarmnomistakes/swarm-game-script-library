@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-unity-sliding-tile",
+  "title": "Sliding Tile Puzzle Baseline",
+  "summary": "Unity C# sliding tile puzzle controller with guaranteed solvable shuffle, move counter, and board change and solve events.",
+  "category": "genre",
+  "category_slug": "08-puzzle",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SlidingTilePuzzle.cs",
+  "files": [
+    "SlidingTilePuzzle.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "csharp",
+    "puzzle",
+    "sliding puzzle",
+    "tiles",
+    "unity"
+  ],
+  "setup": "Attach SlidingTilePuzzle to a manager GameObject and connect UI buttons to TryMoveTile(index). No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

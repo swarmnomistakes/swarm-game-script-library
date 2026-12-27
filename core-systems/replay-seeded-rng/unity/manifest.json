@@ -1,0 +1,31 @@
+{
+  "id": "replay-seeded-rng-unity-seeded-rng",
+  "title": "Deterministic Seeded PRNG (Unity)",
+  "summary": "Portable 32-bit LCG deterministic random generator with exact state snapshot save and restore.",
+  "category": "core",
+  "category_slug": "replay-seeded-rng",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SeededRng.cs",
+  "files": [
+    "SeededRng.cs",
+    "RngState.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-seeded-rng"
+  ],
+  "tags": [
+    "replay",
+    "rng",
+    "deterministic",
+    "seed",
+    "unity"
+  ],
+  "setup": "Use SeededRng.cs alongside RngState.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

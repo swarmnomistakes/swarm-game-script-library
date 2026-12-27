@@ -1,0 +1,31 @@
+{
+  "id": "procedural-sfx-unity-adsr-synth",
+  "title": "Procedural SFX Envelope and Osc",
+  "summary": "ADSR amplitude envelope evaluator paired with pure sine/square/triangle/saw waveform sample builders.",
+  "category": "core",
+  "category_slug": "procedural-sfx",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "AdsrEnvelope.cs",
+  "files": [
+    "AdsrEnvelope.cs",
+    "OscillatorMath.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "procedural",
+    "sfx",
+    "adsr",
+    "synth",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop AdsrEnvelope.cs and OscillatorMath.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

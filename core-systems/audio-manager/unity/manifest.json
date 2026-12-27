@@ -1,0 +1,29 @@
+{
+  "id": "audio-manager-unity-sfx-pool",
+  "title": "Pooled Audio Manager",
+  "summary": "Unity C# pooled SFX AudioSource manager with background music playback, pitch variance, mute toggle, and master volume scaling.",
+  "category": "core",
+  "category_slug": "audio-manager",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "AudioManager.cs",
+  "files": [
+    "AudioManager.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "csharp",
+    "music",
+    "pool",
+    "sfx",
+    "unity"
+  ],
+  "setup": "Attach AudioManager to a persistent GameObject. Uses Unity AudioSource (no Input System dependency).",
+  "author": "Swarm No Mistakes"
+}

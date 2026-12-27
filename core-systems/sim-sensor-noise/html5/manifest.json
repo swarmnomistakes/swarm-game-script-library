@@ -1,0 +1,32 @@
+{
+  "id": "sim-sensor-noise-html5-sensor-noise",
+  "title": "Sensor Noise Emulator",
+  "summary": "Deterministic seeded sensor noise emulator applying Gaussian jitter, bias drift, dropouts, quantization steps, and hard range clamps.",
+  "category": "core",
+  "category_slug": "sim-sensor-noise",
+  "engine": "html5",
+  "engine_version": "ES6+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sensor_noise.js",
+  "files": [
+    "sensor_noise.js",
+    "noise_prng.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "deterministic",
+    "gaussian",
+    "html5",
+    "javascript",
+    "noise",
+    "robotics",
+    "sensor",
+    "simulation"
+  ],
+  "setup": "Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(value, dt).",
+  "author": "Swarm No Mistakes"
+}

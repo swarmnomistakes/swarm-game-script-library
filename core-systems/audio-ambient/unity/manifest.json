@@ -1,0 +1,30 @@
+{
+  "id": "audio-ambient-unity-ambient-drone",
+  "title": "Ambient Audio Crossfade Params",
+  "summary": "Smooth ambient layer crossfader paired with a noise-free LFO modulation helper.",
+  "category": "core",
+  "category_slug": "audio-ambient",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "AmbientLayerFader.cs",
+  "files": [
+    "AmbientLayerFader.cs",
+    "LfoModulator.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "ambient",
+    "lfo",
+    "crossfade",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop AmbientLayerFader.cs and LfoModulator.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

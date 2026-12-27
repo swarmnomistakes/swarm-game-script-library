@@ -1,0 +1,32 @@
+{
+  "id": "top-down-rpg-godot-player-controller",
+  "title": "Top Down RPG Player Controller",
+  "summary": "Godot 4 CharacterBody2D 8 direction RPG controller with normalized diagonals, facing vector, and interactable raycast query.",
+  "category": "genre",
+  "category_slug": "02-top-down-rpg",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "top_down_rpg_controller.gd",
+  "files": [
+    "top_down_rpg_controller.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "inventory"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "interact",
+    "movement",
+    "rpg",
+    "top down"
+  ],
+  "setup": "Attach top_down_rpg_controller.gd to a CharacterBody2D with a CollisionShape2D child.",
+  "author": "Swarm No Mistakes"
+}

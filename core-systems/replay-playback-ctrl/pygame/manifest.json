@@ -1,0 +1,33 @@
+{
+  "id": "replay-playback-ctrl-pygame-playback-ctrl",
+  "title": "Replay Playback Controller (Pygame)",
+  "summary": "Fixed-step replay scrubber supporting pause, variable speed scaling, and bounded frame seeking.",
+  "category": "core",
+  "category_slug": "replay-playback-ctrl",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "playback_controller.py",
+  "files": [
+    "playback_controller.py",
+    "timeline_bounds.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "replay-playback-ctrl"
+  ],
+  "tags": [
+    "replay",
+    "playback",
+    "seek",
+    "timeline",
+    "pygame"
+  ],
+  "setup": "Use playback_controller.py alongside timeline_bounds.py in your pygame project. Run headless check: python3 playback_controller.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

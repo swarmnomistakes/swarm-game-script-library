@@ -1,0 +1,30 @@
+{
+  "id": "localization-table-godot-string-table",
+  "title": "Localization String Table",
+  "summary": "Key-based localization lookup with fallback locale resolution and placeholder token formatting.",
+  "category": "core",
+  "category_slug": "localization-table",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "localization_table.gd",
+  "files": [
+    "localization_table.gd",
+    "locale_formatter.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "translation",
+    "strings",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop localization_table.gd and locale_formatter.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

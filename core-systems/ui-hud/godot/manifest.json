@@ -1,0 +1,32 @@
+{
+  "id": "ui-hud-godot-hud-controller",
+  "title": "HUD and Pause Controller",
+  "summary": "Godot 4 CanvasLayer HUD controller managing health bar updates, score counter, timed toast notifications, and pause menu toggling.",
+  "category": "core",
+  "category_slug": "ui-hud",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "hud_controller.gd",
+  "files": [
+    "hud_controller.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "health bar",
+    "hud",
+    "pause",
+    "score",
+    "ui"
+  ],
+  "setup": "Attach hud_controller.gd to a CanvasLayer and assign optional health bar, score label, and pause panel paths.",
+  "author": "Swarm No Mistakes"
+}

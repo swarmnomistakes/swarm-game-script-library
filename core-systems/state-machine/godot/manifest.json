@@ -1,0 +1,30 @@
+{
+  "id": "state-machine-godot-fsm",
+  "title": "Node Finite State Machine",
+  "summary": "Godot 4 finite state machine with reusable base state class, clean enter and exit hooks, physics tick forwarding, and transition signals.",
+  "category": "core",
+  "category_slug": "state-machine",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_machine.gd",
+  "files": [
+    "state_base.gd",
+    "state_machine.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "fsm",
+    "gdscript",
+    "godot",
+    "state machine",
+    "states"
+  ],
+  "setup": "Attach state_machine.gd to a Node and add child Nodes extending SwarmStateBase.",
+  "author": "Swarm No Mistakes"
+}

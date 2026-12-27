@@ -1,0 +1,30 @@
+{
+  "id": "dialogue-typewriter-godot-typewriter-reveal",
+  "title": "Dialogue Typewriter Reveal",
+  "summary": "Character-by-character text reveal timer paired with a bounded dialogue transcript log.",
+  "category": "core",
+  "category_slug": "dialogue-typewriter",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "typewriter_reveal.gd",
+  "files": [
+    "typewriter_reveal.gd",
+    "dialogue_history.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "dialogue",
+    "typewriter",
+    "text",
+    "history",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop typewriter_reveal.gd and dialogue_history.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

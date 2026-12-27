@@ -1,0 +1,33 @@
+{
+  "id": "procedural-sfx-pygame-adsr-synth",
+  "title": "Procedural SFX Envelope and Osc",
+  "summary": "ADSR amplitude envelope evaluator paired with pure sine/square/triangle/saw waveform sample builders.",
+  "category": "core",
+  "category_slug": "procedural-sfx",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "adsr_envelope.py",
+  "files": [
+    "adsr_envelope.py",
+    "oscillator_math.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "procedural",
+    "sfx",
+    "adsr",
+    "synth",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop adsr_envelope.py and oscillator_math.py into your project. Smoke test: python3 adsr_envelope.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

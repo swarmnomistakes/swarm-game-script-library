@@ -1,0 +1,31 @@
+{
+  "id": "vfx-spring-damper-unity-spring-damper",
+  "title": "Critical Spring Damper (Unity)",
+  "summary": "Analytical critically damped spring interpolator for smooth UI motion, camera follow, and hit recoil.",
+  "category": "core",
+  "category_slug": "vfx-spring-damper",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SpringDamper.cs",
+  "files": [
+    "SpringDamper.cs",
+    "SpringVec2.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-spring-damper"
+  ],
+  "tags": [
+    "vfx",
+    "spring",
+    "damper",
+    "motion",
+    "unity"
+  ],
+  "setup": "Use SpringDamper.cs alongside SpringVec2.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

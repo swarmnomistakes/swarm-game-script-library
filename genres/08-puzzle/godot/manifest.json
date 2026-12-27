@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-godot-sliding-tile",
+  "title": "Sliding Tile Puzzle Baseline",
+  "summary": "Godot 4 sliding tile puzzle logic node with guaranteed solvable shuffle via valid moves, move counter, and solved signal.",
+  "category": "genre",
+  "category_slug": "08-puzzle",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sliding_puzzle.gd",
+  "files": [
+    "sliding_puzzle.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "puzzle",
+    "sliding puzzle",
+    "tiles"
+  ],
+  "setup": "Attach sliding_puzzle.gd to a Node, call shuffle_board(), and invoke try_move_tile(index).",
+  "author": "Swarm No Mistakes"
+}

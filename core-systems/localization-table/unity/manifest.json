@@ -1,0 +1,30 @@
+{
+  "id": "localization-table-unity-string-table",
+  "title": "Localization String Table",
+  "summary": "Key-based localization lookup with fallback locale resolution and placeholder token formatting.",
+  "category": "core",
+  "category_slug": "localization-table",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "LocalizationTable.cs",
+  "files": [
+    "LocalizationTable.cs",
+    "LocaleFormatter.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "translation",
+    "strings",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop LocalizationTable.cs and LocaleFormatter.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

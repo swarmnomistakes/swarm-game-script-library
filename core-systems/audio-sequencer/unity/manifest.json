@@ -1,0 +1,30 @@
+{
+  "id": "audio-sequencer-unity-step-sequencer",
+  "title": "Audio Step Sequencer",
+  "summary": "BPM-locked step sequencer ticker paired with a reusable boolean/velocity pattern track.",
+  "category": "core",
+  "category_slug": "audio-sequencer",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "StepSequencer.cs",
+  "files": [
+    "StepSequencer.cs",
+    "BeatPattern.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "sequencer",
+    "bpm",
+    "music",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop StepSequencer.cs and BeatPattern.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

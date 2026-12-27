@@ -1,0 +1,30 @@
+{
+  "id": "camera-rig-godot-camera-shake",
+  "title": "Camera Follow and Shake Rig",
+  "summary": "Smooth damped camera follow math paired with a trauma-based screen shake offset generator.",
+  "category": "core",
+  "category_slug": "camera-rig",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "camera_follow.gd",
+  "files": [
+    "camera_follow.gd",
+    "camera_shake.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "camera",
+    "follow",
+    "shake",
+    "juice",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop camera_follow.gd and camera_shake.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

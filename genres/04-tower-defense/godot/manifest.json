@@ -1,0 +1,33 @@
+{
+  "id": "tower-defense-godot-wave-and-tower",
+  "title": "Tower Defense Wave Spawner and Targeting",
+  "summary": "Godot 4 tower defense wave spawner with scaling enemy counts and a modular tower targeting script supporting closest and strongest priorities.",
+  "category": "genre",
+  "category_slug": "04-tower-defense",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "wave_spawner.gd",
+  "files": [
+    "wave_spawner.gd",
+    "tower_targeting.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "spawner",
+    "targeting",
+    "tower defense",
+    "waves"
+  ],
+  "setup": "Attach wave_spawner.gd to a spawner Node2D and tower_targeting.gd to tower prefabs.",
+  "author": "Swarm No Mistakes"
+}

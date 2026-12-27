@@ -1,0 +1,33 @@
+{
+  "id": "card-deckbuilder-html5-deck-and-turn",
+  "title": "Deckbuilder Deck Manager and Turn Resolver",
+  "summary": "Dependency free JavaScript deckbuilder pile manager with deterministic shuffle option plus an energy and block combat turn resolver.",
+  "category": "genre",
+  "category_slug": "07-card-deckbuilder",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "deck_manager.js",
+  "files": [
+    "deck_manager.js",
+    "card_turn_resolver.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "card",
+    "deckbuilder",
+    "hand",
+    "html5",
+    "javascript",
+    "turn based"
+  ],
+  "setup": "Include deck_manager.js and card_turn_resolver.js and drive turns from your UI or Node test.",
+  "author": "Swarm No Mistakes"
+}

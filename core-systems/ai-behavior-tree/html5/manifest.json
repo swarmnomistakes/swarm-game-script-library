@@ -1,0 +1,30 @@
+{
+  "id": "ai-behavior-tree-html5-bt-runner",
+  "title": "Behavior Tree Runner",
+  "summary": "Composite behavior tree node runner (Sequence, Selector, Inverter) paired with a typed key-value Blackboard.",
+  "category": "core",
+  "category_slug": "ai-behavior-tree",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "behavior_tree_runner.js",
+  "files": [
+    "behavior_tree_runner.js",
+    "ai_blackboard.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "behavior tree",
+    "blackboard",
+    "fsm",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop behavior_tree_runner.js and ai_blackboard.js into your project.",
+  "author": "Swarm No Mistakes"
+}

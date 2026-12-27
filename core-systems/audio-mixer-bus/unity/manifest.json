@@ -1,0 +1,30 @@
+{
+  "id": "audio-mixer-bus-unity-mixer-fader",
+  "title": "Audio Mixer Bus and Ducking",
+  "summary": "Linear-to-dB gain converter paired with a smooth sidechain/voiceover ducking envelope.",
+  "category": "core",
+  "category_slug": "audio-mixer-bus",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "MixerDucking.cs",
+  "files": [
+    "MixerDucking.cs",
+    "DbConverter.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "mixer",
+    "ducking",
+    "volume",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop MixerDucking.cs and DbConverter.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "replay-checksum-hash-godot-state-hash",
+  "title": "Deterministic State Checksum (Godot)",
+  "summary": "FNV-1a 32-bit simulation state checksum hasher for replay desync detection across runs.",
+  "category": "core",
+  "category_slug": "replay-checksum-hash",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_checksum.gd",
+  "files": [
+    "state_checksum.gd",
+    "checksum_compare.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-checksum-hash"
+  ],
+  "tags": [
+    "replay",
+    "checksum",
+    "hash",
+    "determinism",
+    "godot"
+  ],
+  "setup": "Use state_checksum.gd alongside checksum_compare.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "racing-html5-arcade-vehicle",
+  "title": "Arcade Vehicle Physics and Lap Tracker",
+  "summary": "Plain JavaScript 2D arcade racing car physics module with lateral drift damping plus a sequential checkpoint and lap timer tracker.",
+  "category": "genre",
+  "category_slug": "06-racing",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "arcade_vehicle.js",
+  "files": [
+    "arcade_vehicle.js",
+    "lap_tracker.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "checkpoints",
+    "html5",
+    "javascript",
+    "laps",
+    "racing",
+    "vehicle"
+  ],
+  "setup": "Include arcade_vehicle.js and lap_tracker.js and update both inside your animation loop.",
+  "author": "Swarm No Mistakes"
+}

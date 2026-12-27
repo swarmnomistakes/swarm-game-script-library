@@ -1,0 +1,32 @@
+{
+  "id": "tower-defense-html5-wave-and-tower",
+  "title": "Tower Defense Wave Spawner and Targeting",
+  "summary": "Dependency free JavaScript tower defense wave spawner and range based tower targeting engine compatible with Canvas and Node.",
+  "category": "genre",
+  "category_slug": "04-tower-defense",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "wave_spawner.js",
+  "files": [
+    "wave_spawner.js",
+    "tower_targeting.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "html5",
+    "javascript",
+    "targeting",
+    "tower defense",
+    "waves"
+  ],
+  "setup": "Include wave_spawner.js and tower_targeting.js and tick them inside your animation loop.",
+  "author": "Swarm No Mistakes"
+}

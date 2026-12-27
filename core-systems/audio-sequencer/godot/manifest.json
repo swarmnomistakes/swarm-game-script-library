@@ -1,0 +1,30 @@
+{
+  "id": "audio-sequencer-godot-step-sequencer",
+  "title": "Audio Step Sequencer",
+  "summary": "BPM-locked step sequencer ticker paired with a reusable boolean/velocity pattern track.",
+  "category": "core",
+  "category_slug": "audio-sequencer",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "step_sequencer.gd",
+  "files": [
+    "step_sequencer.gd",
+    "beat_pattern.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "sequencer",
+    "bpm",
+    "music",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop step_sequencer.gd and beat_pattern.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "save-load-html5-slot-manager",
+  "title": "Versioned Save Slot Manager",
+  "summary": "Dependency free JavaScript save slot manager using localStorage in browsers with an automatic in memory fallback for Node and private browsing.",
+  "category": "core",
+  "category_slug": "save-load",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "save_slot_manager.js",
+  "files": [
+    "save_slot_manager.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "html5",
+    "javascript",
+    "json",
+    "load",
+    "localstorage",
+    "save",
+    "slots"
+  ],
+  "setup": "Include save_slot_manager.js and instantiate new SwarmSaveSlotManager({ namespace: 'my_game' }).",
+  "author": "Swarm No Mistakes"
+}

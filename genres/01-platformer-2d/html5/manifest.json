@@ -1,0 +1,32 @@
+{
+  "id": "platformer-2d-html5-player-controller",
+  "title": "2D Platformer Player Controller",
+  "summary": "Plain JavaScript 2D platformer physics controller with AABB platform resolution, coyote time, jump buffering, and variable jump height.",
+  "category": "genre",
+  "category_slug": "01-platformer-2d",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "platformer_controller.js",
+  "files": [
+    "platformer_controller.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager"
+  ],
+  "tags": [
+    "2d",
+    "coyote time",
+    "html5",
+    "javascript",
+    "jump",
+    "platformer"
+  ],
+  "setup": "Include platformer_controller.js and call step(input, platforms, dt) each frame.",
+  "author": "Swarm No Mistakes"
+}

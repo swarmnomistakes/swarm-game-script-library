@@ -1,0 +1,31 @@
+{
+  "id": "vfx-sdf-shapes-html5-sdf-shapes",
+  "title": "2D SDF Shape Math (HTML5)",
+  "summary": "Signed distance field primitives (circle, box, rounded box) plus polynomial smooth union.",
+  "category": "core",
+  "category_slug": "vfx-sdf-shapes",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sdf_primitives.js",
+  "files": [
+    "sdf_primitives.js",
+    "sdf_ops.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-sdf-shapes"
+  ],
+  "tags": [
+    "vfx",
+    "sdf",
+    "shader",
+    "geometry",
+    "html5"
+  ],
+  "setup": "Use sdf_primitives.js alongside sdf_ops.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

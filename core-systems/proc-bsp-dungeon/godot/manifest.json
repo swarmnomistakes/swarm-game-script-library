@@ -1,0 +1,31 @@
+{
+  "id": "proc-bsp-dungeon-godot-bsp-dungeon",
+  "title": "BSP Dungeon Splitter (Godot)",
+  "summary": "Seeded binary space partition generator producing non-overlapping dungeon rooms and L-shaped corridors.",
+  "category": "core",
+  "category_slug": "proc-bsp-dungeon",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "bsp_dungeon.gd",
+  "files": [
+    "bsp_dungeon.gd",
+    "corridor_carver.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-bsp-dungeon"
+  ],
+  "tags": [
+    "procedural",
+    "dungeon",
+    "bsp",
+    "map",
+    "godot"
+  ],
+  "setup": "Use bsp_dungeon.gd alongside corridor_carver.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

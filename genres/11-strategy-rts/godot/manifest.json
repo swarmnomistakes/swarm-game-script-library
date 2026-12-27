@@ -1,0 +1,35 @@
+{
+  "id": "strategy-rts-godot-selection-and-pathing",
+  "title": "RTS Unit Selection and Grid AStar Pathfinding",
+  "summary": "Godot 4 RTS box selection and move command controller paired with a 2D grid AStar pathfinder.",
+  "category": "genre",
+  "category_slug": "11-strategy-rts",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "rts_unit_selection.gd",
+  "files": [
+    "rts_unit_selection.gd",
+    "grid_astar_pathfinder.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "astar",
+    "gdscript",
+    "godot",
+    "pathfinding",
+    "rts",
+    "selection",
+    "strategy"
+  ],
+  "setup": "Attach rts_unit_selection.gd to a Node2D and grid_astar_pathfinder.gd to your map Node.",
+  "author": "Swarm No Mistakes"
+}

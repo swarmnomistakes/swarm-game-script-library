@@ -1,0 +1,33 @@
+{
+  "id": "tower-defense-unity-wave-and-tower",
+  "title": "Tower Defense Wave Spawner and Targeting",
+  "summary": "Unity C# wave spawner with scaling counts and a tower targeting component supporting range filtering, cooldown firing, and enemy tag scanning.",
+  "category": "genre",
+  "category_slug": "04-tower-defense",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "WaveSpawner.cs",
+  "files": [
+    "WaveSpawner.cs",
+    "TowerTargeting.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "csharp",
+    "spawner",
+    "targeting",
+    "tower defense",
+    "unity",
+    "waves"
+  ],
+  "setup": "Attach WaveSpawner to a spawn point and TowerTargeting to tower prefabs. No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

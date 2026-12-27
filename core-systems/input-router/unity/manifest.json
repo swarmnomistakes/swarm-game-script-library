@@ -1,0 +1,29 @@
+{
+  "id": "input-router-unity-action-router",
+  "title": "Unified Input Action Router",
+  "summary": "Unity C# input router wrapping legacy Input Manager axes and keys with configurable deadzone, action buffering, and rebindable key map.",
+  "category": "core",
+  "category_slug": "input-router",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "InputRouter.cs",
+  "files": [
+    "InputRouter.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "buffer",
+    "csharp",
+    "input",
+    "rebind",
+    "router",
+    "unity"
+  ],
+  "setup": "Attach InputRouter to a persistent GameObject. Uses legacy Input Manager axes and KeyCode bindings.",
+  "author": "Swarm No Mistakes"
+}

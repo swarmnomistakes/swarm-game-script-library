@@ -1,0 +1,30 @@
+{
+  "id": "audio-ambient-html5-ambient-drone",
+  "title": "Ambient Audio Crossfade Params",
+  "summary": "Smooth ambient layer crossfader paired with a noise-free LFO modulation helper.",
+  "category": "core",
+  "category_slug": "audio-ambient",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ambient_layer_fader.js",
+  "files": [
+    "ambient_layer_fader.js",
+    "lfo_modulator.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "ambient",
+    "lfo",
+    "crossfade",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop ambient_layer_fader.js and lfo_modulator.js into your project.",
+  "author": "Swarm No Mistakes"
+}

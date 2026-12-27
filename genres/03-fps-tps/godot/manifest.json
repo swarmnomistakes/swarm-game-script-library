@@ -1,0 +1,35 @@
+{
+  "id": "fps-tps-godot-shooter-baseline",
+  "title": "First Person Controller and Hitscan Weapon",
+  "summary": "Godot 4 CharacterBody3D first person movement controller with mouse look, sprint, jump, and a modular hitscan weapon module with ammo and reload.",
+  "category": "genre",
+  "category_slug": "03-fps-tps",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "fps_controller.gd",
+  "files": [
+    "fps_controller.gd",
+    "hitscan_weapon.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager",
+    "ui-hud"
+  ],
+  "tags": [
+    "3d",
+    "fps",
+    "gdscript",
+    "godot",
+    "hitscan",
+    "shooter",
+    "tps"
+  ],
+  "setup": "Attach fps_controller.gd to a CharacterBody3D and hitscan_weapon.gd to the Camera3D child.",
+  "author": "Swarm No Mistakes"
+}

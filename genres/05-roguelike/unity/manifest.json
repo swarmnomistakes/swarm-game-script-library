@@ -1,0 +1,31 @@
+{
+  "id": "roguelike-unity-grid-dungeon",
+  "title": "Turn Based Grid Roguelike Baseline",
+  "summary": "Unity C# turn based grid roguelike with deterministic map generation, bump attacks, and chasing enemies.",
+  "category": "genre",
+  "category_slug": "05-roguelike",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "GridRoguelikeBaseline.cs",
+  "files": [
+    "GridRoguelikeBaseline.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "csharp",
+    "grid",
+    "procedural",
+    "roguelike",
+    "turn based",
+    "unity"
+  ],
+  "setup": "Attach GridRoguelikeBaseline to a manager GameObject and call GenerateFloor() and StepPlayer(). No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

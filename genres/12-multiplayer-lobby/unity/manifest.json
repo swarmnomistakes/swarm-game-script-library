@@ -1,0 +1,33 @@
+{
+  "id": "multiplayer-lobby-unity-state-and-sync",
+  "title": "Multiplayer Lobby State and Session Sync Hook",
+  "summary": "Unity C# transport agnostic lobby state controller with host migration, ready checks, and JSON packet sync hooks.",
+  "category": "genre",
+  "category_slug": "12-multiplayer-lobby",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "LobbyStateManager.cs",
+  "files": [
+    "LobbyStateManager.cs",
+    "SessionSyncHook.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "csharp",
+    "lobby",
+    "multiplayer",
+    "ready",
+    "sync",
+    "unity"
+  ],
+  "setup": "Attach LobbyStateManager and SessionSyncHook to a Lobby GameObject. Transport agnostic; no Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "audio-manager-html5-webaudio",
+  "title": "Web Audio Synth and Bus Manager",
+  "summary": "Zero dependency HTML5 Web Audio API manager with master and SFX gain buses, mute state, and procedural tone playback for clicks and chimes.",
+  "category": "core",
+  "category_slug": "audio-manager",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "audio_manager.js",
+  "files": [
+    "audio_manager.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "html5",
+    "javascript",
+    "sfx",
+    "synth",
+    "webaudio"
+  ],
+  "setup": "Include audio_manager.js, call unlock() on a user click, then call playTone().",
+  "author": "Swarm No Mistakes"
+}

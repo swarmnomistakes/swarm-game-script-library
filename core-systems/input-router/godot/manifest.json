@@ -1,0 +1,30 @@
+{
+  "id": "input-router-godot-action-router",
+  "title": "Unified Input Action Router",
+  "summary": "Godot 4 input router providing normalized movement vectors, deadzone clamping, action buffering, and device switch signals.",
+  "category": "core",
+  "category_slug": "input-router",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "input_router.gd",
+  "files": [
+    "input_router.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "buffer",
+    "gamepad",
+    "gdscript",
+    "godot",
+    "input",
+    "keyboard",
+    "router"
+  ],
+  "setup": "Add input_router.gd as an Autoload and query get_move_vector() or consume_buffered_action().",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "vfx-sdf-shapes-unity-sdf-shapes",
+  "title": "2D SDF Shape Math (Unity)",
+  "summary": "Signed distance field primitives (circle, box, rounded box) plus polynomial smooth union.",
+  "category": "core",
+  "category_slug": "vfx-sdf-shapes",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SdfPrimitives.cs",
+  "files": [
+    "SdfPrimitives.cs",
+    "SdfOps.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-sdf-shapes"
+  ],
+  "tags": [
+    "vfx",
+    "sdf",
+    "shader",
+    "geometry",
+    "unity"
+  ],
+  "setup": "Use SdfPrimitives.cs alongside SdfOps.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

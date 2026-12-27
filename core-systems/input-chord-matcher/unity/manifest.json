@@ -1,0 +1,34 @@
+{
+  "id": "input-chord-matcher-unity-chord-matcher",
+  "title": "Chord Combo Matcher",
+  "summary": "Multi-button simultaneous chord and ordered sequence combo matcher with tolerance windows, longest-match priority, and per-combo cooldowns.",
+  "category": "core",
+  "category_slug": "input-chord-matcher",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ChordMatcher.cs",
+  "files": [
+    "ChordMatcher.cs",
+    "ComboToken.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "chord",
+    "combo",
+    "csharp",
+    "gesture",
+    "input",
+    "matcher",
+    "sequence",
+    "unity"
+  ],
+  "setup": "Register chord or sequence definitions, record button presses via press(token, time), and read matched combo ids.",
+  "author": "Swarm No Mistakes"
+}

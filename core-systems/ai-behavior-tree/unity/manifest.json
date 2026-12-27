@@ -1,0 +1,30 @@
+{
+  "id": "ai-behavior-tree-unity-bt-runner",
+  "title": "Behavior Tree Runner",
+  "summary": "Composite behavior tree node runner (Sequence, Selector, Inverter) paired with a typed key-value Blackboard.",
+  "category": "core",
+  "category_slug": "ai-behavior-tree",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "BehaviorTreeRunner.cs",
+  "files": [
+    "BehaviorTreeRunner.cs",
+    "AiBlackboard.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "behavior tree",
+    "blackboard",
+    "fsm",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop BehaviorTreeRunner.cs and AiBlackboard.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

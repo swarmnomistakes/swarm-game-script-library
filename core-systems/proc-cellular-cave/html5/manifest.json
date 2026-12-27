@@ -1,0 +1,31 @@
+{
+  "id": "proc-cellular-cave-html5-cell-cave",
+  "title": "Cellular Automata Cave (HTML5)",
+  "summary": "Deterministic cellular automata cave generator with configurable fill ratio and smoothing passes.",
+  "category": "core",
+  "category_slug": "proc-cellular-cave",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "cellular_cave.js",
+  "files": [
+    "cellular_cave.js",
+    "cave_rules.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-cellular-cave"
+  ],
+  "tags": [
+    "procedural",
+    "cave",
+    "cellular",
+    "terrain",
+    "html5"
+  ],
+  "setup": "Use cellular_cave.js alongside cave_rules.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

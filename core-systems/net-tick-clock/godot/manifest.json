@@ -1,0 +1,31 @@
+{
+  "id": "net-tick-clock-godot-tick-clock",
+  "title": "Fixed Tick Network Clock (Godot)",
+  "summary": "Deterministic fixed-timestep accumulator and drift smoother for lockstep or server-authoritative loops.",
+  "category": "core",
+  "category_slug": "net-tick-clock",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "tick_clock.gd",
+  "files": [
+    "tick_clock.gd",
+    "tick_smoother.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-tick-clock"
+  ],
+  "tags": [
+    "networking",
+    "tick",
+    "timestep",
+    "clock",
+    "godot"
+  ],
+  "setup": "Use tick_clock.gd alongside tick_smoother.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

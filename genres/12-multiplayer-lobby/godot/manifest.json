@@ -1,0 +1,33 @@
+{
+  "id": "multiplayer-lobby-godot-state-and-sync",
+  "title": "Multiplayer Lobby State and Session Sync Hook",
+  "summary": "Godot 4 transport agnostic multiplayer lobby manager with room codes, ready checks, host assignment, and serializable session sync hooks.",
+  "category": "genre",
+  "category_slug": "12-multiplayer-lobby",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "lobby_state_manager.gd",
+  "files": [
+    "lobby_state_manager.gd",
+    "session_sync_hook.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "lobby",
+    "multiplayer",
+    "ready",
+    "sync"
+  ],
+  "setup": "Attach lobby_state_manager.gd and session_sync_hook.gd to a lobby Node and wire to your transport.",
+  "author": "Swarm No Mistakes"
+}

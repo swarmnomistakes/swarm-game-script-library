@@ -1,0 +1,30 @@
+{
+  "id": "save-load-unity-slot-manager",
+  "title": "Versioned Save Slot Manager",
+  "summary": "Unity C# JSON save slot manager using Application.persistentDataPath with schema version checks, backup files, and slot metadata listing.",
+  "category": "core",
+  "category_slug": "save-load",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SaveSlotManager.cs",
+  "files": [
+    "SaveSlotManager.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "csharp",
+    "json",
+    "load",
+    "save",
+    "serialization",
+    "slots",
+    "unity"
+  ],
+  "setup": "Attach SaveSlotManager to a persistent GameObject. Uses System.IO and JsonUtility (no Input System required).",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "card-deckbuilder-pygame-deck-and-turn",
+  "title": "Deckbuilder Deck Manager and Turn Resolver",
+  "summary": "Python card deck manager with reshuffle recycling and an energy and block turn combat resolver with headless smoke tests.",
+  "category": "genre",
+  "category_slug": "07-card-deckbuilder",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "deck_manager.py",
+  "files": [
+    "deck_manager.py",
+    "card_turn_resolver.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "card",
+    "deckbuilder",
+    "hand",
+    "pygame",
+    "python",
+    "turn based"
+  ],
+  "setup": "Import DeckManager and CardTurnResolver. Headless check: python deck_manager.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

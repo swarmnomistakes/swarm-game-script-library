@@ -1,0 +1,30 @@
+{
+  "id": "ai-pathfinding-html5-grid-astar",
+  "title": "Grid A* Pathfinding",
+  "summary": "4-direction A* grid pathfinder with Manhattan heuristic and obstacle lookup helper.",
+  "category": "core",
+  "category_slug": "ai-pathfinding",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "grid_astar.js",
+  "files": [
+    "grid_astar.js",
+    "grid_heuristic.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "pathfinding",
+    "astar",
+    "grid",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop grid_astar.js and grid_heuristic.js into your project.",
+  "author": "Swarm No Mistakes"
+}

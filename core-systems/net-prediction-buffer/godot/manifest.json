@@ -1,0 +1,31 @@
+{
+  "id": "net-prediction-buffer-godot-pred-buf",
+  "title": "Client Prediction Ring Buffer (Godot)",
+  "summary": "Fixed-size input/state ring buffer for client-side prediction and server reconciliation rollbacks.",
+  "category": "core",
+  "category_slug": "net-prediction-buffer",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "prediction_buffer.gd",
+  "files": [
+    "prediction_buffer.gd",
+    "reconcile_helper.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-prediction-buffer"
+  ],
+  "tags": [
+    "networking",
+    "prediction",
+    "reconciliation",
+    "rollback",
+    "godot"
+  ],
+  "setup": "Use prediction_buffer.gd alongside reconcile_helper.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

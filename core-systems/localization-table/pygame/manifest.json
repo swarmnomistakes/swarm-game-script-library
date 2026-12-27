@@ -1,0 +1,32 @@
+{
+  "id": "localization-table-pygame-string-table",
+  "title": "Localization String Table",
+  "summary": "Key-based localization lookup with fallback locale resolution and placeholder token formatting.",
+  "category": "core",
+  "category_slug": "localization-table",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "localization_table.py",
+  "files": [
+    "localization_table.py",
+    "locale_formatter.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "translation",
+    "strings",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop localization_table.py and locale_formatter.py into your project. Smoke test: python3 localization_table.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

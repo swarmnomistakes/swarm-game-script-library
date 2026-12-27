@@ -1,0 +1,32 @@
+{
+  "id": "inventory-unity-stack-manager",
+  "title": "Stackable Inventory System",
+  "summary": "Unity C# ScriptableObject item definition and slot based inventory controller with stack merging, removal, and change events.",
+  "category": "core",
+  "category_slug": "inventory",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "InventoryManager.cs",
+  "files": [
+    "ItemDefinition.cs",
+    "InventoryManager.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load"
+  ],
+  "tags": [
+    "csharp",
+    "inventory",
+    "items",
+    "slots",
+    "stacks",
+    "unity"
+  ],
+  "setup": "Attach InventoryManager to a GameObject and create ItemDefinition assets. No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "roguelike-godot-grid-dungeon",
+  "title": "Turn Based Grid Roguelike Baseline",
+  "summary": "Godot 4 procedural dungeon generator with turn based player movement, bump combat, and enemy chase steps.",
+  "category": "genre",
+  "category_slug": "05-roguelike",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "grid_roguelike.gd",
+  "files": [
+    "grid_roguelike.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "gdscript",
+    "godot",
+    "grid",
+    "procedural",
+    "roguelike",
+    "turn based"
+  ],
+  "setup": "Attach grid_roguelike.gd to a Node, call generate_floor(), and drive turns with step_player().",
+  "author": "Swarm No Mistakes"
+}

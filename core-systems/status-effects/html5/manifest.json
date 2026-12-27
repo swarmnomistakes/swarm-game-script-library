@@ -1,0 +1,30 @@
+{
+  "id": "status-effects-html5-buff-stacker",
+  "title": "Status Effect Stacker",
+  "summary": "Timed buff/debuff manager supporting stack caps and periodic DOT/HOT tick callbacks.",
+  "category": "core",
+  "category_slug": "status-effects",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "status_effect_tracker.js",
+  "files": [
+    "status_effect_tracker.js",
+    "effect_definition.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "combat",
+    "buff",
+    "debuff",
+    "status",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop status_effect_tracker.js and effect_definition.js into your project.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "survival-crafting-godot-vitals-and-crafting",
+  "title": "Survival Vitals and Crafting System",
+  "summary": "Godot 4 hunger, thirst, health, and day night clock manager paired with a recipe based crafting resolver.",
+  "category": "genre",
+  "category_slug": "09-survival-crafting",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "survival_vitals.gd",
+  "files": [
+    "survival_vitals.gd",
+    "crafting_system.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "inventory",
+    "save-load",
+    "ui-hud"
+  ],
+  "tags": [
+    "crafting",
+    "gdscript",
+    "godot",
+    "recipes",
+    "survival",
+    "vitals"
+  ],
+  "setup": "Attach survival_vitals.gd and crafting_system.gd to your player or world manager Node.",
+  "author": "Swarm No Mistakes"
+}

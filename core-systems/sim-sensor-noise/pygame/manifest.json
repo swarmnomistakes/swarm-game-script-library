@@ -1,0 +1,32 @@
+{
+  "id": "sim-sensor-noise-pygame-sensor-noise",
+  "title": "Sensor Noise Emulator",
+  "summary": "Deterministic seeded sensor noise emulator applying Gaussian jitter, bias drift, dropouts, quantization steps, and hard range clamps.",
+  "category": "core",
+  "category_slug": "sim-sensor-noise",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sensor_noise.py",
+  "files": [
+    "sensor_noise.py",
+    "noise_prng.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "deterministic",
+    "gaussian",
+    "noise",
+    "pygame",
+    "python",
+    "robotics",
+    "sensor",
+    "simulation"
+  ],
+  "setup": "Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(value, dt).",
+  "author": "Swarm No Mistakes"
+}
