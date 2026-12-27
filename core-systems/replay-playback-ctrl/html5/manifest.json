@@ -1,0 +1,31 @@
+{
+  "id": "replay-playback-ctrl-html5-playback-ctrl",
+  "title": "Replay Playback Controller (HTML5)",
+  "summary": "Fixed-step replay scrubber supporting pause, variable speed scaling, and bounded frame seeking.",
+  "category": "core",
+  "category_slug": "replay-playback-ctrl",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "playback_controller.js",
+  "files": [
+    "playback_controller.js",
+    "timeline_bounds.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-playback-ctrl"
+  ],
+  "tags": [
+    "replay",
+    "playback",
+    "seek",
+    "timeline",
+    "html5"
+  ],
+  "setup": "Use playback_controller.js alongside timeline_bounds.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

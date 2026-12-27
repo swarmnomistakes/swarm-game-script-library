@@ -1,0 +1,30 @@
+{
+  "id": "ai-perception-html5-vision-cone",
+  "title": "AI Vision Cone and Threat Memory",
+  "summary": "FOV angle/distance perception check paired with a decaying threat memory table.",
+  "category": "core",
+  "category_slug": "ai-perception",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "vision_cone.js",
+  "files": [
+    "vision_cone.js",
+    "threat_memory.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "perception",
+    "fov",
+    "threat",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop vision_cone.js and threat_memory.js into your project.",
+  "author": "Swarm No Mistakes"
+}

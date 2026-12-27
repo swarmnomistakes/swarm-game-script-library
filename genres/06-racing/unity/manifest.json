@@ -1,0 +1,33 @@
+{
+  "id": "racing-unity-arcade-vehicle",
+  "title": "Arcade Vehicle Controller and Lap Tracker",
+  "summary": "Unity C# 2D Rigidbody2D top down arcade car controller with lateral grip plus a sequential checkpoint and lap timer tracker.",
+  "category": "genre",
+  "category_slug": "06-racing",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ArcadeVehicle2D.cs",
+  "files": [
+    "ArcadeVehicle2D.cs",
+    "LapCheckpointTracker.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "checkpoints",
+    "csharp",
+    "laps",
+    "racing",
+    "unity",
+    "vehicle"
+  ],
+  "setup": "Attach ArcadeVehicle2D to a Rigidbody2D GameObject and LapCheckpointTracker to a manager. Uses legacy Input Manager.",
+  "author": "Swarm No Mistakes"
+}

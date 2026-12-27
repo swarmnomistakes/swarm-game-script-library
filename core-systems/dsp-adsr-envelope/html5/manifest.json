@@ -1,0 +1,34 @@
+{
+  "id": "dsp-adsr-envelope-html5-adsr-envelope",
+  "title": "ADSR Envelope Generator",
+  "summary": "Sample-accurate attack-decay-sustain-release envelope generator with linear or exponential curves, smooth retriggering, and gate-off release from the current level.",
+  "category": "core",
+  "category_slug": "dsp-adsr-envelope",
+  "engine": "html5",
+  "engine_version": "ES6+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "adsr_envelope.js",
+  "files": [
+    "adsr_envelope.js",
+    "adsr_curve.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "audio-manager"
+  ],
+  "tags": [
+    "adsr",
+    "audio",
+    "dsp",
+    "envelope",
+    "html5",
+    "javascript",
+    "procedural",
+    "synth"
+  ],
+  "setup": "Call trigger() on note-on, gateOff() on note-off, and step() once per audio sample to obtain gain in [0, 1].",
+  "author": "Swarm No Mistakes"
+}

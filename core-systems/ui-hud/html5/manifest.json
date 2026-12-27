@@ -1,0 +1,32 @@
+{
+  "id": "ui-hud-html5-canvas-hud",
+  "title": "Canvas HUD Overlay",
+  "summary": "Dependency free HTML5 Canvas HUD renderer drawing health bars, score counters, timed toast notifications, and pause overlays.",
+  "category": "core",
+  "category_slug": "ui-hud",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "hud_overlay.js",
+  "files": [
+    "hud_overlay.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "canvas",
+    "health bar",
+    "html5",
+    "hud",
+    "javascript",
+    "pause",
+    "ui"
+  ],
+  "setup": "Include hud_overlay.js and call hud.tick(dt) and hud.draw(ctx, canvas.width, canvas.height).",
+  "author": "Swarm No Mistakes"
+}

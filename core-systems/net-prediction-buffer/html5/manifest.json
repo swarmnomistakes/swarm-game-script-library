@@ -1,0 +1,31 @@
+{
+  "id": "net-prediction-buffer-html5-pred-buf",
+  "title": "Client Prediction Ring Buffer (HTML5)",
+  "summary": "Fixed-size input/state ring buffer for client-side prediction and server reconciliation rollbacks.",
+  "category": "core",
+  "category_slug": "net-prediction-buffer",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "prediction_buffer.js",
+  "files": [
+    "prediction_buffer.js",
+    "reconcile_helper.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-prediction-buffer"
+  ],
+  "tags": [
+    "networking",
+    "prediction",
+    "reconciliation",
+    "rollback",
+    "html5"
+  ],
+  "setup": "Use prediction_buffer.js alongside reconcile_helper.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

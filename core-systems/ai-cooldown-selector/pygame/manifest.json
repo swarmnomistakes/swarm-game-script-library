@@ -1,0 +1,32 @@
+{
+  "id": "ai-cooldown-selector-pygame-cooldown-selector",
+  "title": "Cooldown Weighted Selector",
+  "summary": "Seeded deterministic selector combining dynamic weights, per-option cooldown timers, repeat-decay penalties, and eligibility predicates.",
+  "category": "core",
+  "category_slug": "ai-cooldown-selector",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "cooldown_selector.py",
+  "files": [
+    "cooldown_selector.py",
+    "weighted_pool.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "cooldown",
+    "deterministic",
+    "pygame",
+    "python",
+    "rng",
+    "selector",
+    "weighted"
+  ],
+  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "author": "Swarm No Mistakes"
+}

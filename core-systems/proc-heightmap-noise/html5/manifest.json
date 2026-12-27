@@ -1,0 +1,31 @@
+{
+  "id": "proc-heightmap-noise-html5-heightmap",
+  "title": "Seeded Heightmap Noise (HTML5)",
+  "summary": "Portable value-noise 2D generator with fractal octave blending for terrain heightmaps.",
+  "category": "core",
+  "category_slug": "proc-heightmap-noise",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "heightmap_noise.js",
+  "files": [
+    "heightmap_noise.js",
+    "value_hash.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-heightmap-noise"
+  ],
+  "tags": [
+    "procedural",
+    "noise",
+    "heightmap",
+    "terrain",
+    "html5"
+  ],
+  "setup": "Use heightmap_noise.js alongside value_hash.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

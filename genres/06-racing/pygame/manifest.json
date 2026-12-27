@@ -1,0 +1,33 @@
+{
+  "id": "racing-pygame-arcade-vehicle",
+  "title": "Arcade Vehicle Physics and Lap Tracker",
+  "summary": "Python 2D arcade car physics with drift grip and a sequential checkpoint and lap timer module with headless smoke tests.",
+  "category": "genre",
+  "category_slug": "06-racing",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "arcade_vehicle.py",
+  "files": [
+    "arcade_vehicle.py",
+    "lap_tracker.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "checkpoints",
+    "laps",
+    "pygame",
+    "python",
+    "racing",
+    "vehicle"
+  ],
+  "setup": "Import ArcadeVehicle and LapTracker. Headless check: python arcade_vehicle.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

@@ -19,7 +19,7 @@ core-systems/<system-slug>/<engine>/<script files>
 ```
 
 1. Genre slugs (exact): `01-platformer-2d`, `02-top-down-rpg`, `03-fps-tps`, `04-tower-defense`, `05-roguelike`, `06-racing`, `07-card-deckbuilder`, `08-puzzle`, `09-survival-crafting`, `10-idle-clicker`, `11-strategy-rts`, `12-multiplayer-lobby`.
-2. Core system slugs (exact): `save-load`, `inventory`, `audio-manager`, `input-router`, `state-machine`, `ui-hud`.
+2. Core system slugs (exact): `save-load`, `inventory`, `audio-manager`, `input-router`, `state-machine`, `ui-hud`, `ai-behavior-tree`, `ai-pathfinding`, `ai-perception`, `ai-steering`, `audio-ambient`, `audio-mixer-bus`, `audio-sequencer`, `camera-rig`, `combat-hitbox`, `dialogue-graph`, `dialogue-typewriter`, `localization-plural`, `localization-table`, `object-pooling`, `procedural-sfx`, `status-effects`, `net-snapshot-buffer`, `net-delta-compress`, `net-tick-clock`, `net-prediction-buffer`, `proc-bsp-dungeon`, `proc-cellular-cave`, `proc-heightmap-noise`, `proc-wave-collapse`, `vfx-easing-curves`, `vfx-color-ramp`, `vfx-sdf-shapes`, `vfx-spring-damper`, `replay-input-log`, `replay-checksum-hash`, `replay-seeded-rng`, `replay-playback-ctrl`, `sim-pid-controller`, `sim-kalman-1d`, `sim-waypoint-follower`, `sim-sensor-noise`, `dsp-adsr-envelope`, `dsp-biquad-filter`, `dsp-beat-scheduler`, `dsp-limiter-clipper`, `ai-utility-curve`, `ai-goap-planner`, `ai-cooldown-selector`, `ai-blackboard-cache`, `input-buffer-queue`, `input-charge-detector`, `input-chord-matcher`, `input-deadzone-curve`.
 3. Engine folder names (exact): `godot`, `unity`, `html5`, `pygame`.
 4. One pack per genre (or core system) per engine. If a pack needs more than one file, put all of them in the same engine folder and list every one in `files`.
 5. File names: GDScript snake_case `.gd`, Unity PascalCase `.cs` matching the class name, JavaScript snake_case `.js`, Python snake_case `.py`. No spaces, no subfolders inside an engine folder.
@@ -113,4 +113,4 @@ C# and JavaScript use `//` comments (JavaScript may use a `/* */` block).
 
 1. Core systems first (save-load, inventory, audio-manager, input-router, state-machine, ui-hud), one pack per engine.
 2. Then each of the 12 genres, one pack per engine, starting with the genre's main controller or game loop.
-3. Batch size: up to 8 packs per zip so each batch can be checked quickly.
+3. Batch size (mega-pack rule): always deliver work in large batches. Each drop in Send-to-Grok is one single zipped mega-pack containing 100+ scripts or multiple full genre packs, never one file or a small batch at a time, so Grok Bot does not burn usage credits. Grok Bot checks every pack inside the mega-pack on import (section 6).

@@ -1,0 +1,33 @@
+{
+  "id": "card-deckbuilder-unity-deck-and-turn",
+  "title": "Deckbuilder Deck Manager and Turn Resolver",
+  "summary": "Unity C# card deck manager with Fisher Yates shuffle and discard recycling plus an energy and block combat turn resolver.",
+  "category": "genre",
+  "category_slug": "07-card-deckbuilder",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "DeckManager.cs",
+  "files": [
+    "DeckManager.cs",
+    "CardTurnResolver.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "card",
+    "csharp",
+    "deckbuilder",
+    "hand",
+    "turn based",
+    "unity"
+  ],
+  "setup": "Attach DeckManager and CardTurnResolver to a CombatManager GameObject. No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

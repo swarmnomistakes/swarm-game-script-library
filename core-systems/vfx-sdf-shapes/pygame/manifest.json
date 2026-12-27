@@ -1,0 +1,33 @@
+{
+  "id": "vfx-sdf-shapes-pygame-sdf-shapes",
+  "title": "2D SDF Shape Math (Pygame)",
+  "summary": "Signed distance field primitives (circle, box, rounded box) plus polynomial smooth union.",
+  "category": "core",
+  "category_slug": "vfx-sdf-shapes",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sdf_primitives.py",
+  "files": [
+    "sdf_primitives.py",
+    "sdf_ops.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "vfx-sdf-shapes"
+  ],
+  "tags": [
+    "vfx",
+    "sdf",
+    "shader",
+    "geometry",
+    "pygame"
+  ],
+  "setup": "Use sdf_primitives.py alongside sdf_ops.py in your pygame project. Run headless check: python3 sdf_primitives.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

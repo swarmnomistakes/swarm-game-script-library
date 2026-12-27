@@ -1,0 +1,32 @@
+{
+  "id": "sim-kalman-1d-godot-kalman-1d",
+  "title": "Kalman 1D Filter",
+  "summary": "Scalar Kalman filter estimating smooth state values from noisy measurements with process/measurement variance tuning and innovation residual tracking.",
+  "category": "core",
+  "category_slug": "sim-kalman-1d",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "kalman_1d.gd",
+  "files": [
+    "kalman_1d.gd",
+    "kalman_state.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "filter",
+    "gdscript",
+    "godot",
+    "kalman",
+    "math",
+    "robotics",
+    "simulation",
+    "smoothing"
+  ],
+  "setup": "Initialize with process noise q and measurement noise r, then call update(measurement) each sample step.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sim-waypoint-follower-pygame-waypoint-follower",
+  "title": "Kinematic Waypoint Follower",
+  "summary": "Pure-pursuit style 2D waypoint follower with lookahead distance, arrival tolerance, loop or ping-pong routing, and turn-rate clamping.",
+  "category": "core",
+  "category_slug": "sim-waypoint-follower",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "waypoint_follower.py",
+  "files": [
+    "waypoint_follower.py",
+    "waypoint_math.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "kinematics",
+    "path",
+    "pygame",
+    "python",
+    "robotics",
+    "simulation",
+    "steering",
+    "waypoint"
+  ],
+  "setup": "Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.",
+  "author": "Swarm No Mistakes"
+}

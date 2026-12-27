@@ -1,0 +1,34 @@
+{
+  "id": "idle-clicker-html5-economy-and-prestige",
+  "title": "Idle Clicker Economy and Prestige Calculator",
+  "summary": "Dependency free JavaScript incremental clicker economy with exponential generator pricing plus offline progress and prestige math.",
+  "category": "genre",
+  "category_slug": "10-idle-clicker",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "clicker_economy.js",
+  "files": [
+    "clicker_economy.js",
+    "offline_prestige.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load",
+    "ui-hud"
+  ],
+  "tags": [
+    "clicker",
+    "economy",
+    "html5",
+    "idle",
+    "incremental",
+    "javascript",
+    "prestige"
+  ],
+  "setup": "Include clicker_economy.js and offline_prestige.js and tick the economy in your game loop.",
+  "author": "Swarm No Mistakes"
+}

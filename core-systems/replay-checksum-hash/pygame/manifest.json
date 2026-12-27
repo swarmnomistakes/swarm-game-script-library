@@ -1,0 +1,33 @@
+{
+  "id": "replay-checksum-hash-pygame-state-hash",
+  "title": "Deterministic State Checksum (Pygame)",
+  "summary": "FNV-1a 32-bit simulation state checksum hasher for replay desync detection across runs.",
+  "category": "core",
+  "category_slug": "replay-checksum-hash",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_checksum.py",
+  "files": [
+    "state_checksum.py",
+    "checksum_compare.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "replay-checksum-hash"
+  ],
+  "tags": [
+    "replay",
+    "checksum",
+    "hash",
+    "determinism",
+    "pygame"
+  ],
+  "setup": "Use state_checksum.py alongside checksum_compare.py in your pygame project. Run headless check: python3 state_checksum.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

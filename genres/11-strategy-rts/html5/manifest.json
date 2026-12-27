@@ -1,0 +1,35 @@
+{
+  "id": "strategy-rts-html5-selection-and-pathing",
+  "title": "RTS Unit Selection and Grid AStar Pathfinding",
+  "summary": "Dependency free JavaScript RTS marquee unit selection and command controller paired with a 2D grid AStar pathfinder.",
+  "category": "genre",
+  "category_slug": "11-strategy-rts",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "rts_selection.js",
+  "files": [
+    "rts_selection.js",
+    "grid_astar.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "astar",
+    "html5",
+    "javascript",
+    "pathfinding",
+    "rts",
+    "selection",
+    "strategy"
+  ],
+  "setup": "Include rts_selection.js and grid_astar.js to handle box selection, formation moves, and grid AStar paths.",
+  "author": "Swarm No Mistakes"
+}

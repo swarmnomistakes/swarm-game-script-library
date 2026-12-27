@@ -1,0 +1,31 @@
+{
+  "id": "net-tick-clock-html5-tick-clock",
+  "title": "Fixed Tick Network Clock (HTML5)",
+  "summary": "Deterministic fixed-timestep accumulator and drift smoother for lockstep or server-authoritative loops.",
+  "category": "core",
+  "category_slug": "net-tick-clock",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "tick_clock.js",
+  "files": [
+    "tick_clock.js",
+    "tick_smoother.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-tick-clock"
+  ],
+  "tags": [
+    "networking",
+    "tick",
+    "timestep",
+    "clock",
+    "html5"
+  ],
+  "setup": "Use tick_clock.js alongside tick_smoother.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

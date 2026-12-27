@@ -1,0 +1,32 @@
+{
+  "id": "sim-waypoint-follower-html5-waypoint-follower",
+  "title": "Kinematic Waypoint Follower",
+  "summary": "Pure-pursuit style 2D waypoint follower with lookahead distance, arrival tolerance, loop or ping-pong routing, and turn-rate clamping.",
+  "category": "core",
+  "category_slug": "sim-waypoint-follower",
+  "engine": "html5",
+  "engine_version": "ES6+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "waypoint_follower.js",
+  "files": [
+    "waypoint_follower.js",
+    "waypoint_math.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "html5",
+    "javascript",
+    "kinematics",
+    "path",
+    "robotics",
+    "simulation",
+    "steering",
+    "waypoint"
+  ],
+  "setup": "Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.",
+  "author": "Swarm No Mistakes"
+}

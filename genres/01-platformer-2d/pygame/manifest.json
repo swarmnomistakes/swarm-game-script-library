@@ -1,0 +1,32 @@
+{
+  "id": "platformer-2d-pygame-player-controller",
+  "title": "2D Platformer Player Controller",
+  "summary": "Python 2D platformer physics controller with AABB floor landing, coyote time, jump buffering, variable jump height, and a headless smoke test.",
+  "category": "genre",
+  "category_slug": "01-platformer-2d",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "platformer_controller.py",
+  "files": [
+    "platformer_controller.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "audio-manager"
+  ],
+  "tags": [
+    "2d",
+    "coyote time",
+    "jump",
+    "platformer",
+    "pygame",
+    "python"
+  ],
+  "setup": "Import PlatformerPlayer. Headless check: python platformer_controller.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ai-utility-curve-godot-utility-curve",
+  "title": "Utility Curve Evaluator",
+  "summary": "Normalized response curve evaluator supporting linear, quadratic, exponential, logistic, inverse, and step curves with compensated multiplicative action scoring.",
+  "category": "core",
+  "category_slug": "ai-utility-curve",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "utility_curve.gd",
+  "files": [
+    "utility_curve.gd",
+    "response_curves.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "ai",
+    "curves",
+    "decision",
+    "gdscript",
+    "godot",
+    "npc",
+    "scoring",
+    "utility"
+  ],
+  "setup": "Register actions with named considerations and response curves, then call select_best(context) to rank decisions.",
+  "author": "Swarm No Mistakes"
+}

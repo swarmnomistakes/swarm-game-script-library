@@ -1,0 +1,32 @@
+{
+  "id": "ui-hud-unity-hud-controller",
+  "title": "HUD and Pause Controller",
+  "summary": "Unity C# HUD controller managing health fill ratio, score counter, timed banner messages, and Escape key pause state with Time.timeScale.",
+  "category": "core",
+  "category_slug": "ui-hud",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "HudController.cs",
+  "files": [
+    "HudController.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "csharp",
+    "health bar",
+    "hud",
+    "pause",
+    "score",
+    "ui",
+    "unity"
+  ],
+  "setup": "Attach HudController to a UI Canvas and link optional Slider, Text, and Pause Panel. Uses legacy Input Manager.",
+  "author": "Swarm No Mistakes"
+}

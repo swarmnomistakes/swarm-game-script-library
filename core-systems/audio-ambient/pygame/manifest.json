@@ -1,0 +1,32 @@
+{
+  "id": "audio-ambient-pygame-ambient-drone",
+  "title": "Ambient Audio Crossfade Params",
+  "summary": "Smooth ambient layer crossfader paired with a noise-free LFO modulation helper.",
+  "category": "core",
+  "category_slug": "audio-ambient",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ambient_layer_fader.py",
+  "files": [
+    "ambient_layer_fader.py",
+    "lfo_modulator.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "ambient",
+    "lfo",
+    "crossfade",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop ambient_layer_fader.py and lfo_modulator.py into your project. Smoke test: python3 ambient_layer_fader.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

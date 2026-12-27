@@ -1,0 +1,34 @@
+{
+  "id": "survival-crafting-html5-vitals-and-crafting",
+  "title": "Survival Vitals and Crafting System",
+  "summary": "Plain JavaScript survival vitals and day cycle simulation paired with a recipe based crafting resolver for browsers and Node.",
+  "category": "genre",
+  "category_slug": "09-survival-crafting",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "survival_vitals.js",
+  "files": [
+    "survival_vitals.js",
+    "crafting_system.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "inventory",
+    "save-load",
+    "ui-hud"
+  ],
+  "tags": [
+    "crafting",
+    "html5",
+    "javascript",
+    "recipes",
+    "survival",
+    "vitals"
+  ],
+  "setup": "Include survival_vitals.js and crafting_system.js and call tick(dt) and craft(id, bag).",
+  "author": "Swarm No Mistakes"
+}

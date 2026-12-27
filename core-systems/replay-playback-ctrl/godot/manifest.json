@@ -1,0 +1,31 @@
+{
+  "id": "replay-playback-ctrl-godot-playback-ctrl",
+  "title": "Replay Playback Controller (Godot)",
+  "summary": "Fixed-step replay scrubber supporting pause, variable speed scaling, and bounded frame seeking.",
+  "category": "core",
+  "category_slug": "replay-playback-ctrl",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "playback_controller.gd",
+  "files": [
+    "playback_controller.gd",
+    "timeline_bounds.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-playback-ctrl"
+  ],
+  "tags": [
+    "replay",
+    "playback",
+    "seek",
+    "timeline",
+    "godot"
+  ],
+  "setup": "Use playback_controller.gd alongside timeline_bounds.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

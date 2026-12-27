@@ -1,0 +1,30 @@
+{
+  "id": "combat-hitbox-godot-damage-packet",
+  "title": "Combat Damage and I-Frames",
+  "summary": "Typed damage packet calculator with armor mitigation paired with an invulnerability frame timer.",
+  "category": "core",
+  "category_slug": "combat-hitbox",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "damage_calculator.gd",
+  "files": [
+    "damage_calculator.gd",
+    "iframe_timer.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "combat",
+    "hitbox",
+    "damage",
+    "iframes",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop damage_calculator.gd and iframe_timer.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

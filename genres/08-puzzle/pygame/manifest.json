@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-pygame-sliding-tile",
+  "title": "Sliding Tile Puzzle Baseline",
+  "summary": "Python sliding tile puzzle engine with guaranteed solvable shuffle, move counter, solve detection, and a headless smoke test.",
+  "category": "genre",
+  "category_slug": "08-puzzle",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "sliding_puzzle.py",
+  "files": [
+    "sliding_puzzle.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "ui-hud"
+  ],
+  "tags": [
+    "puzzle",
+    "pygame",
+    "python",
+    "sliding puzzle",
+    "tiles"
+  ],
+  "setup": "Import SlidingPuzzle. Headless check: python sliding_puzzle.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "localization-plural-godot-plural-rules",
+  "title": "Localization Plural Rules",
+  "summary": "Count-based singular/plural selector paired with a locale code normalizer and RTL hint checker.",
+  "category": "core",
+  "category_slug": "localization-plural",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "plural_selector.gd",
+  "files": [
+    "plural_selector.gd",
+    "locale_meta.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "plural",
+    "rtl",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop plural_selector.gd and locale_meta.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

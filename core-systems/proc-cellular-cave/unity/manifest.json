@@ -1,0 +1,31 @@
+{
+  "id": "proc-cellular-cave-unity-cell-cave",
+  "title": "Cellular Automata Cave (Unity)",
+  "summary": "Deterministic cellular automata cave generator with configurable fill ratio and smoothing passes.",
+  "category": "core",
+  "category_slug": "proc-cellular-cave",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "CellularCave.cs",
+  "files": [
+    "CellularCave.cs",
+    "CaveRules.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-cellular-cave"
+  ],
+  "tags": [
+    "procedural",
+    "cave",
+    "cellular",
+    "terrain",
+    "unity"
+  ],
+  "setup": "Use CellularCave.cs alongside CaveRules.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

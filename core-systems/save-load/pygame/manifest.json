@@ -1,0 +1,30 @@
+{
+  "id": "save-load-pygame-slot-manager",
+  "title": "Versioned Save Slot Manager",
+  "summary": "Python JSON save slot manager with atomic temp file writes, backup rotation, schema versioning, and a headless smoke test.",
+  "category": "core",
+  "category_slug": "save-load",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "save_slot_manager.py",
+  "files": [
+    "save_slot_manager.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "json",
+    "load",
+    "pygame",
+    "python",
+    "save",
+    "serialization",
+    "slots"
+  ],
+  "setup": "Import SaveSlotManager in Python 3.9+. Headless check: python save_slot_manager.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

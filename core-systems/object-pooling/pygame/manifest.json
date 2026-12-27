@@ -1,0 +1,32 @@
+{
+  "id": "object-pooling-pygame-object-pool",
+  "title": "Generic Object Pool",
+  "summary": "Reusable object pool with acquire/release helpers and TTL auto-recycle tracking.",
+  "category": "core",
+  "category_slug": "object-pooling",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "object_pool.py",
+  "files": [
+    "object_pool.py",
+    "pool_ttl_tracker.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "performance",
+    "pooling",
+    "memory",
+    "gc",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop object_pool.py and pool_ttl_tracker.py into your project. Smoke test: python3 object_pool.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

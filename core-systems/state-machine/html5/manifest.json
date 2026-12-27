@@ -1,0 +1,29 @@
+{
+  "id": "state-machine-html5-fsm",
+  "title": "Modular Finite State Machine",
+  "summary": "Plain JavaScript finite state machine with reusable state base class, guarded transitions, transition history, and Node compatibility.",
+  "category": "core",
+  "category_slug": "state-machine",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_machine.js",
+  "files": [
+    "state_base.js",
+    "state_machine.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "fsm",
+    "html5",
+    "javascript",
+    "state machine",
+    "states"
+  ],
+  "setup": "Include state_base.js and state_machine.js, register states, and call transition() and update(dt).",
+  "author": "Swarm No Mistakes"
+}

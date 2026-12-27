@@ -1,0 +1,31 @@
+{
+  "id": "proc-cellular-cave-godot-cell-cave",
+  "title": "Cellular Automata Cave (Godot)",
+  "summary": "Deterministic cellular automata cave generator with configurable fill ratio and smoothing passes.",
+  "category": "core",
+  "category_slug": "proc-cellular-cave",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "cellular_cave.gd",
+  "files": [
+    "cellular_cave.gd",
+    "cave_rules.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-cellular-cave"
+  ],
+  "tags": [
+    "procedural",
+    "cave",
+    "cellular",
+    "terrain",
+    "godot"
+  ],
+  "setup": "Use cellular_cave.gd alongside cave_rules.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

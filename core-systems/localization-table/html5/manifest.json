@@ -1,0 +1,30 @@
+{
+  "id": "localization-table-html5-string-table",
+  "title": "Localization String Table",
+  "summary": "Key-based localization lookup with fallback locale resolution and placeholder token formatting.",
+  "category": "core",
+  "category_slug": "localization-table",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "localization_table.js",
+  "files": [
+    "localization_table.js",
+    "locale_formatter.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "translation",
+    "strings",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop localization_table.js and locale_formatter.js into your project.",
+  "author": "Swarm No Mistakes"
+}

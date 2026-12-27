@@ -1,0 +1,34 @@
+{
+  "id": "input-buffer-queue-godot-input-buffer-queue",
+  "title": "Coyote and Input Buffer Queue",
+  "summary": "Fixed-window action input buffer paired with coyote-time grace tracking for responsive jump, dash, and attack frame consumption.",
+  "category": "core",
+  "category_slug": "input-buffer-queue",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "input_buffer_queue.gd",
+  "files": [
+    "input_buffer_queue.gd",
+    "coyote_timer.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "buffer",
+    "coyote time",
+    "feel",
+    "gdscript",
+    "godot",
+    "input",
+    "platformer",
+    "queue"
+  ],
+  "setup": "Call push(action) on press, update(dt, grounded) each tick, and consume(action) when your state allows execution.",
+  "author": "Swarm No Mistakes"
+}

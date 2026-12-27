@@ -1,0 +1,32 @@
+{
+  "id": "top-down-rpg-pygame-player-controller",
+  "title": "Top Down RPG Player Controller",
+  "summary": "Python 8 direction top down RPG controller with diagonal normalization, XP leveling, proximity interaction, and a headless smoke test.",
+  "category": "genre",
+  "category_slug": "02-top-down-rpg",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "top_down_rpg_controller.py",
+  "files": [
+    "top_down_rpg_controller.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router",
+    "inventory"
+  ],
+  "tags": [
+    "interact",
+    "movement",
+    "pygame",
+    "python",
+    "rpg",
+    "top down"
+  ],
+  "setup": "Import TopDownRpgPlayer. Headless check: python top_down_rpg_controller.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

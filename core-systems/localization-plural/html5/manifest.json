@@ -1,0 +1,30 @@
+{
+  "id": "localization-plural-html5-plural-rules",
+  "title": "Localization Plural Rules",
+  "summary": "Count-based singular/plural selector paired with a locale code normalizer and RTL hint checker.",
+  "category": "core",
+  "category_slug": "localization-plural",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "plural_selector.js",
+  "files": [
+    "plural_selector.js",
+    "locale_meta.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "plural",
+    "rtl",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop plural_selector.js and locale_meta.js into your project.",
+  "author": "Swarm No Mistakes"
+}

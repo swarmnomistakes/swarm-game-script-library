@@ -1,0 +1,34 @@
+{
+  "id": "idle-clicker-unity-economy-and-prestige",
+  "title": "Idle Clicker Economy and Prestige Calculator",
+  "summary": "Unity C# incremental clicker economy with geometric generator cost scaling plus an offline earnings and prestige reset calculator.",
+  "category": "genre",
+  "category_slug": "10-idle-clicker",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ClickerEconomy.cs",
+  "files": [
+    "ClickerEconomy.cs",
+    "OfflinePrestigeCalculator.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load",
+    "ui-hud"
+  ],
+  "tags": [
+    "clicker",
+    "csharp",
+    "economy",
+    "idle",
+    "incremental",
+    "prestige",
+    "unity"
+  ],
+  "setup": "Attach ClickerEconomy and OfflinePrestigeCalculator to a GameManager. No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

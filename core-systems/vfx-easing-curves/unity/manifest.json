@@ -1,0 +1,31 @@
+{
+  "id": "vfx-easing-curves-unity-easing-lib",
+  "title": "Easing Curve Library (Unity)",
+  "summary": "Standard cubic, quintic, elastic, and bounce easing functions for UI animations and VFX timing.",
+  "category": "core",
+  "category_slug": "vfx-easing-curves",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "EasingCurves.cs",
+  "files": [
+    "EasingCurves.cs",
+    "BounceCurves.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-easing-curves"
+  ],
+  "tags": [
+    "vfx",
+    "easing",
+    "animation",
+    "math",
+    "unity"
+  ],
+  "setup": "Use EasingCurves.cs alongside BounceCurves.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

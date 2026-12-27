@@ -1,0 +1,32 @@
+{
+  "id": "inventory-html5-stack-manager",
+  "title": "Stackable Inventory System",
+  "summary": "Plain JavaScript item registry and slot based inventory manager with stack merging, weight tracking, and JSON export.",
+  "category": "core",
+  "category_slug": "inventory",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "inventory_manager.js",
+  "files": [
+    "item_registry.js",
+    "inventory_manager.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load"
+  ],
+  "tags": [
+    "html5",
+    "inventory",
+    "items",
+    "javascript",
+    "slots",
+    "stacks"
+  ],
+  "setup": "Include item_registry.js and inventory_manager.js and instantiate SwarmInventoryManager.",
+  "author": "Swarm No Mistakes"
+}

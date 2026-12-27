@@ -1,0 +1,31 @@
+{
+  "id": "net-prediction-buffer-unity-pred-buf",
+  "title": "Client Prediction Ring Buffer (Unity)",
+  "summary": "Fixed-size input/state ring buffer for client-side prediction and server reconciliation rollbacks.",
+  "category": "core",
+  "category_slug": "net-prediction-buffer",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "PredictionBuffer.cs",
+  "files": [
+    "PredictionBuffer.cs",
+    "ReconcileHelper.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-prediction-buffer"
+  ],
+  "tags": [
+    "networking",
+    "prediction",
+    "reconciliation",
+    "rollback",
+    "unity"
+  ],
+  "setup": "Use PredictionBuffer.cs alongside ReconcileHelper.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

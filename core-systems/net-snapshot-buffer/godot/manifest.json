@@ -1,0 +1,31 @@
+{
+  "id": "net-snapshot-buffer-godot-snapshot-buf",
+  "title": "Network Snapshot Buffer (Godot)",
+  "summary": "Timestamped circular snapshot buffer with linear state interpolation for smooth remote entity playback.",
+  "category": "core",
+  "category_slug": "net-snapshot-buffer",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "snapshot_buffer.gd",
+  "files": [
+    "snapshot_buffer.gd",
+    "snapshot_lerp.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-snapshot-buffer"
+  ],
+  "tags": [
+    "networking",
+    "snapshot",
+    "interpolation",
+    "sync",
+    "godot"
+  ],
+  "setup": "Use snapshot_buffer.gd alongside snapshot_lerp.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

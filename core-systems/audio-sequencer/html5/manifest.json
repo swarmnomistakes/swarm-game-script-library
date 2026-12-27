@@ -1,0 +1,30 @@
+{
+  "id": "audio-sequencer-html5-step-sequencer",
+  "title": "Audio Step Sequencer",
+  "summary": "BPM-locked step sequencer ticker paired with a reusable boolean/velocity pattern track.",
+  "category": "core",
+  "category_slug": "audio-sequencer",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "step_sequencer.js",
+  "files": [
+    "step_sequencer.js",
+    "beat_pattern.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "sequencer",
+    "bpm",
+    "music",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop step_sequencer.js and beat_pattern.js into your project.",
+  "author": "Swarm No Mistakes"
+}

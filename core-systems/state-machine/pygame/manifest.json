@@ -1,0 +1,29 @@
+{
+  "id": "state-machine-pygame-fsm",
+  "title": "Modular Finite State Machine",
+  "summary": "Python finite state machine with abstract State base class, lifecycle hooks, transition log, and a headless smoke test.",
+  "category": "core",
+  "category_slug": "state-machine",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_machine.py",
+  "files": [
+    "state_base.py",
+    "state_machine.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "fsm",
+    "pygame",
+    "python",
+    "state machine",
+    "states"
+  ],
+  "setup": "Import StateBase and StateMachine. Headless check: python state_machine.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

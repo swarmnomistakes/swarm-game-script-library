@@ -1,0 +1,31 @@
+{
+  "id": "net-tick-clock-unity-tick-clock",
+  "title": "Fixed Tick Network Clock (Unity)",
+  "summary": "Deterministic fixed-timestep accumulator and drift smoother for lockstep or server-authoritative loops.",
+  "category": "core",
+  "category_slug": "net-tick-clock",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "TickClock.cs",
+  "files": [
+    "TickClock.cs",
+    "TickSmoother.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-tick-clock"
+  ],
+  "tags": [
+    "networking",
+    "tick",
+    "timestep",
+    "clock",
+    "unity"
+  ],
+  "setup": "Use TickClock.cs alongside TickSmoother.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

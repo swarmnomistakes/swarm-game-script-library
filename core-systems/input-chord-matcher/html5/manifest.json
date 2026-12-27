@@ -1,0 +1,34 @@
+{
+  "id": "input-chord-matcher-html5-chord-matcher",
+  "title": "Chord Combo Matcher",
+  "summary": "Multi-button simultaneous chord and ordered sequence combo matcher with tolerance windows, longest-match priority, and per-combo cooldowns.",
+  "category": "core",
+  "category_slug": "input-chord-matcher",
+  "engine": "html5",
+  "engine_version": "ES6+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "chord_matcher.js",
+  "files": [
+    "chord_matcher.js",
+    "combo_token.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "input-router"
+  ],
+  "tags": [
+    "chord",
+    "combo",
+    "gesture",
+    "html5",
+    "input",
+    "javascript",
+    "matcher",
+    "sequence"
+  ],
+  "setup": "Register chord or sequence definitions, record button presses via press(token, time), and read matched combo ids.",
+  "author": "Swarm No Mistakes"
+}

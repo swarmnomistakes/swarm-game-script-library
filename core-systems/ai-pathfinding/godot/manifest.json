@@ -1,0 +1,30 @@
+{
+  "id": "ai-pathfinding-godot-grid-astar",
+  "title": "Grid A* Pathfinding",
+  "summary": "4-direction A* grid pathfinder with Manhattan heuristic and obstacle lookup helper.",
+  "category": "core",
+  "category_slug": "ai-pathfinding",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "grid_astar.gd",
+  "files": [
+    "grid_astar.gd",
+    "grid_heuristic.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "pathfinding",
+    "astar",
+    "grid",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop grid_astar.gd and grid_heuristic.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

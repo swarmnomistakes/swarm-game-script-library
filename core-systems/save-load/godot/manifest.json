@@ -1,0 +1,30 @@
+{
+  "id": "save-load-godot-slot-manager",
+  "title": "Versioned Save Slot Manager",
+  "summary": "Godot 4 JSON save and load manager supporting multiple slots, schema version validation, atomic backup writes, and save signals.",
+  "category": "core",
+  "category_slug": "save-load",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "save_slot_manager.gd",
+  "files": [
+    "save_slot_manager.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "gdscript",
+    "godot",
+    "json",
+    "load",
+    "save",
+    "serialization",
+    "slots"
+  ],
+  "setup": "Add save_slot_manager.gd as an Autoload or attach to a persistent Node and call save_slot / load_slot.",
+  "author": "Swarm No Mistakes"
+}

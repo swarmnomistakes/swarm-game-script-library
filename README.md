@@ -7,12 +7,15 @@ Every script is a clean, ready to use starting point. Pick a genre, pick an engi
 ## What is inside
 
 1. **12 game genres** in `genres/`: 2D Platformer, Top Down RPG, FPS and TPS, Tower Defense, Roguelike, Racing, Card and Deckbuilder, Puzzle, Survival and Crafting, Idle and Clicker, Strategy and RTS, Multiplayer Lobby.
-2. **6 shared core systems** in `core-systems/`: Save and Load, Inventory, Audio Manager, Input Router, State Machine, UI and HUD.
+2. **54 shared core systems** in `core-systems/`: Save and Load, Inventory, Audio Manager, Input Router, State Machine, UI and HUD, plus AI, audio, camera, combat, dialogue, localization, networking, procedural generation, replay, VFX math, simulation, DSP, and input helpers.
 3. **4 engines**: Godot (GDScript), Unity (C#), HTML5 (JavaScript), Python (Pygame).
-4. **Bot readable index**: [`catalog.json`](catalog.json) and [`llms.txt`](llms.txt).
-5. **Database schema**: [`schema/d1-schema.sql`](schema/d1-schema.sql) for a free Cloudflare D1 database, seeded by [`schema/d1-seed.sql`](schema/d1-seed.sql).
+4. **264 script packs** and **496 script files**, with every genre and core system available on all 4 engines.
+5. **Bot readable index**: [`catalog.json`](catalog.json) and [`llms.txt`](llms.txt).
+6. **Database schema**: [`schema/d1-schema.sql`](schema/d1-schema.sql) for a free Cloudflare D1 database, seeded by [`schema/d1-seed.sql`](schema/d1-seed.sql).
 
 ## Starter baselines available now
+
+Every genre and core system has a baseline pack for Godot, Unity, HTML5, and Pygame. A few starter examples:
 
 | Genre | Engine | Script |
 | --- | --- | --- |

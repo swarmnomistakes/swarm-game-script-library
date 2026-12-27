@@ -1,0 +1,32 @@
+{
+  "id": "sim-kalman-1d-pygame-kalman-1d",
+  "title": "Kalman 1D Filter",
+  "summary": "Scalar Kalman filter estimating smooth state values from noisy measurements with process/measurement variance tuning and innovation residual tracking.",
+  "category": "core",
+  "category_slug": "sim-kalman-1d",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "kalman_1d.py",
+  "files": [
+    "kalman_1d.py",
+    "kalman_state.py"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "filter",
+    "kalman",
+    "math",
+    "pygame",
+    "python",
+    "robotics",
+    "simulation",
+    "smoothing"
+  ],
+  "setup": "Initialize with process noise q and measurement noise r, then call update(measurement) each sample step.",
+  "author": "Swarm No Mistakes"
+}

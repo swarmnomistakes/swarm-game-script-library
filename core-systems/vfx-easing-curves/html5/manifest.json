@@ -1,0 +1,31 @@
+{
+  "id": "vfx-easing-curves-html5-easing-lib",
+  "title": "Easing Curve Library (HTML5)",
+  "summary": "Standard cubic, quintic, elastic, and bounce easing functions for UI animations and VFX timing.",
+  "category": "core",
+  "category_slug": "vfx-easing-curves",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "easing_curves.js",
+  "files": [
+    "easing_curves.js",
+    "bounce_curves.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-easing-curves"
+  ],
+  "tags": [
+    "vfx",
+    "easing",
+    "animation",
+    "math",
+    "html5"
+  ],
+  "setup": "Use easing_curves.js alongside bounce_curves.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

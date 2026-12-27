@@ -1,0 +1,31 @@
+{
+  "id": "net-snapshot-buffer-unity-snapshot-buf",
+  "title": "Network Snapshot Buffer (Unity)",
+  "summary": "Timestamped circular snapshot buffer with linear state interpolation for smooth remote entity playback.",
+  "category": "core",
+  "category_slug": "net-snapshot-buffer",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "SnapshotBuffer.cs",
+  "files": [
+    "SnapshotBuffer.cs",
+    "SnapshotLerp.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-snapshot-buffer"
+  ],
+  "tags": [
+    "networking",
+    "snapshot",
+    "interpolation",
+    "sync",
+    "unity"
+  ],
+  "setup": "Use SnapshotBuffer.cs alongside SnapshotLerp.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

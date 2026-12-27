@@ -1,0 +1,33 @@
+{
+  "id": "net-tick-clock-pygame-tick-clock",
+  "title": "Fixed Tick Network Clock (Pygame)",
+  "summary": "Deterministic fixed-timestep accumulator and drift smoother for lockstep or server-authoritative loops.",
+  "category": "core",
+  "category_slug": "net-tick-clock",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "tick_clock.py",
+  "files": [
+    "tick_clock.py",
+    "tick_smoother.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [
+    "net-tick-clock"
+  ],
+  "tags": [
+    "networking",
+    "tick",
+    "timestep",
+    "clock",
+    "pygame"
+  ],
+  "setup": "Use tick_clock.py alongside tick_smoother.py in your pygame project. Run headless check: python3 tick_clock.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

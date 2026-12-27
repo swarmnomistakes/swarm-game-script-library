@@ -1,0 +1,31 @@
+{
+  "id": "roguelike-html5-grid-dungeon",
+  "title": "Turn Based Grid Roguelike Baseline",
+  "summary": "Dependency free JavaScript turn based grid roguelike with seeded dungeon generation, bump combat, chasing enemies, and Node compatibility.",
+  "category": "genre",
+  "category_slug": "05-roguelike",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "grid_roguelike.js",
+  "files": [
+    "grid_roguelike.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "grid",
+    "html5",
+    "javascript",
+    "procedural",
+    "roguelike",
+    "turn based"
+  ],
+  "setup": "Include grid_roguelike.js, instantiate SwarmGridRoguelike, and advance turns with step(dx, dy).",
+  "author": "Swarm No Mistakes"
+}

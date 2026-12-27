@@ -1,0 +1,32 @@
+{
+  "id": "sim-waypoint-follower-unity-waypoint-follower",
+  "title": "Kinematic Waypoint Follower",
+  "summary": "Pure-pursuit style 2D waypoint follower with lookahead distance, arrival tolerance, loop or ping-pong routing, and turn-rate clamping.",
+  "category": "core",
+  "category_slug": "sim-waypoint-follower",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "WaypointFollower.cs",
+  "files": [
+    "WaypointFollower.cs",
+    "WaypointMath.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "csharp",
+    "kinematics",
+    "path",
+    "robotics",
+    "simulation",
+    "steering",
+    "unity",
+    "waypoint"
+  ],
+  "setup": "Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.",
+  "author": "Swarm No Mistakes"
+}

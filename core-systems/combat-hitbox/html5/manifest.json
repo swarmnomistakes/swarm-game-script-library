@@ -1,0 +1,30 @@
+{
+  "id": "combat-hitbox-html5-damage-packet",
+  "title": "Combat Damage and I-Frames",
+  "summary": "Typed damage packet calculator with armor mitigation paired with an invulnerability frame timer.",
+  "category": "core",
+  "category_slug": "combat-hitbox",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "damage_calculator.js",
+  "files": [
+    "damage_calculator.js",
+    "iframe_timer.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "combat",
+    "hitbox",
+    "damage",
+    "iframes",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop damage_calculator.js and iframe_timer.js into your project.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "localization-plural-unity-plural-rules",
+  "title": "Localization Plural Rules",
+  "summary": "Count-based singular/plural selector paired with a locale code normalizer and RTL hint checker.",
+  "category": "core",
+  "category_slug": "localization-plural",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "PluralSelector.cs",
+  "files": [
+    "PluralSelector.cs",
+    "LocaleMeta.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "localization",
+    "i18n",
+    "plural",
+    "rtl",
+    "unity",
+    "csharp"
+  ],
+  "setup": "Drop PluralSelector.cs and LocaleMeta.cs into your project.",
+  "author": "Swarm No Mistakes"
+}

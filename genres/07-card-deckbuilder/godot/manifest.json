@@ -1,0 +1,33 @@
+{
+  "id": "card-deckbuilder-godot-deck-and-turn",
+  "title": "Deckbuilder Deck Manager and Turn Resolver",
+  "summary": "Godot 4 draw, hand, and discard pile manager with automatic reshuffling plus an energy based card play and turn resolver.",
+  "category": "genre",
+  "category_slug": "07-card-deckbuilder",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "deck_manager.gd",
+  "files": [
+    "deck_manager.gd",
+    "card_turn_resolver.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine",
+    "ui-hud"
+  ],
+  "tags": [
+    "card",
+    "deckbuilder",
+    "gdscript",
+    "godot",
+    "hand",
+    "turn based"
+  ],
+  "setup": "Attach deck_manager.gd and card_turn_resolver.gd to a combat Node and connect their signals.",
+  "author": "Swarm No Mistakes"
+}

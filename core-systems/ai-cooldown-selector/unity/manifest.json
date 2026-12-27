@@ -1,0 +1,32 @@
+{
+  "id": "ai-cooldown-selector-unity-cooldown-selector",
+  "title": "Cooldown Weighted Selector",
+  "summary": "Seeded deterministic selector combining dynamic weights, per-option cooldown timers, repeat-decay penalties, and eligibility predicates.",
+  "category": "core",
+  "category_slug": "ai-cooldown-selector",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "CooldownSelector.cs",
+  "files": [
+    "CooldownSelector.cs",
+    "WeightedPool.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "cooldown",
+    "csharp",
+    "deterministic",
+    "rng",
+    "selector",
+    "unity",
+    "weighted"
+  ],
+  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "author": "Swarm No Mistakes"
+}

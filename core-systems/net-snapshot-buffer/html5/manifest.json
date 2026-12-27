@@ -1,0 +1,31 @@
+{
+  "id": "net-snapshot-buffer-html5-snapshot-buf",
+  "title": "Network Snapshot Buffer (HTML5)",
+  "summary": "Timestamped circular snapshot buffer with linear state interpolation for smooth remote entity playback.",
+  "category": "core",
+  "category_slug": "net-snapshot-buffer",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "snapshot_buffer.js",
+  "files": [
+    "snapshot_buffer.js",
+    "snapshot_lerp.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-snapshot-buffer"
+  ],
+  "tags": [
+    "networking",
+    "snapshot",
+    "interpolation",
+    "sync",
+    "html5"
+  ],
+  "setup": "Use snapshot_buffer.js alongside snapshot_lerp.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

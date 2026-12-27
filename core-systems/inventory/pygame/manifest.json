@@ -1,0 +1,32 @@
+{
+  "id": "inventory-pygame-stack-manager",
+  "title": "Stackable Inventory System",
+  "summary": "Python dataclass item registry and stackable slot inventory manager with serialization and a headless smoke test.",
+  "category": "core",
+  "category_slug": "inventory",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "inventory_manager.py",
+  "files": [
+    "item_registry.py",
+    "inventory_manager.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "save-load"
+  ],
+  "tags": [
+    "inventory",
+    "items",
+    "pygame",
+    "python",
+    "slots",
+    "stacks"
+  ],
+  "setup": "Import InventoryManager and ItemRegistry. Headless check: python inventory_manager.py --smoke-test.",
+  "author": "Swarm No Mistakes"
+}

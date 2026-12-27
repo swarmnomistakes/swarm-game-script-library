@@ -1,0 +1,31 @@
+{
+  "id": "net-delta-compress-unity-delta-comp",
+  "title": "Delta State Compressor (Unity)",
+  "summary": "Sparse dictionary delta encoder and decoder that transmits only changed numeric fields above epsilon.",
+  "category": "core",
+  "category_slug": "net-delta-compress",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "DeltaEncoder.cs",
+  "files": [
+    "DeltaEncoder.cs",
+    "DeltaQuantize.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "net-delta-compress"
+  ],
+  "tags": [
+    "networking",
+    "delta",
+    "compression",
+    "quantization",
+    "unity"
+  ],
+  "setup": "Use DeltaEncoder.cs alongside DeltaQuantize.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

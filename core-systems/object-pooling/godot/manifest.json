@@ -1,0 +1,30 @@
+{
+  "id": "object-pooling-godot-object-pool",
+  "title": "Generic Object Pool",
+  "summary": "Reusable object pool with acquire/release helpers and TTL auto-recycle tracking.",
+  "category": "core",
+  "category_slug": "object-pooling",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "object_pool.gd",
+  "files": [
+    "object_pool.gd",
+    "pool_ttl_tracker.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "performance",
+    "pooling",
+    "memory",
+    "gc",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop object_pool.gd and pool_ttl_tracker.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

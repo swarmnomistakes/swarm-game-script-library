@@ -1,0 +1,30 @@
+{
+  "id": "audio-mixer-bus-godot-mixer-fader",
+  "title": "Audio Mixer Bus and Ducking",
+  "summary": "Linear-to-dB gain converter paired with a smooth sidechain/voiceover ducking envelope.",
+  "category": "core",
+  "category_slug": "audio-mixer-bus",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "mixer_ducking.gd",
+  "files": [
+    "mixer_ducking.gd",
+    "db_converter.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "mixer",
+    "ducking",
+    "volume",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop mixer_ducking.gd and db_converter.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "vfx-color-ramp-unity-color-ramp",
+  "title": "Multi-Stop Color Ramp (Unity)",
+  "summary": "Linear multi-stop gradient ramp evaluator and color luminance helper for particles and shaders.",
+  "category": "core",
+  "category_slug": "vfx-color-ramp",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ColorRamp.cs",
+  "files": [
+    "ColorRamp.cs",
+    "ColorBlend.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "vfx-color-ramp"
+  ],
+  "tags": [
+    "vfx",
+    "color",
+    "gradient",
+    "shader",
+    "unity"
+  ],
+  "setup": "Use ColorRamp.cs alongside ColorBlend.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

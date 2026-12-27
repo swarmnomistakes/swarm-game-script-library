@@ -1,0 +1,32 @@
+{
+  "id": "sim-waypoint-follower-godot-waypoint-follower",
+  "title": "Kinematic Waypoint Follower",
+  "summary": "Pure-pursuit style 2D waypoint follower with lookahead distance, arrival tolerance, loop or ping-pong routing, and turn-rate clamping.",
+  "category": "core",
+  "category_slug": "sim-waypoint-follower",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "waypoint_follower.gd",
+  "files": [
+    "waypoint_follower.gd",
+    "waypoint_math.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "gdscript",
+    "godot",
+    "kinematics",
+    "path",
+    "robotics",
+    "simulation",
+    "steering",
+    "waypoint"
+  ],
+  "setup": "Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.",
+  "author": "Swarm No Mistakes"
+}

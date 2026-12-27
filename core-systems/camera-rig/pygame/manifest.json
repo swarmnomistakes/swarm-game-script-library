@@ -1,0 +1,32 @@
+{
+  "id": "camera-rig-pygame-camera-shake",
+  "title": "Camera Follow and Shake Rig",
+  "summary": "Smooth damped camera follow math paired with a trauma-based screen shake offset generator.",
+  "category": "core",
+  "category_slug": "camera-rig",
+  "engine": "pygame",
+  "engine_version": "pygame 2 or pygame-ce 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "camera_follow.py",
+  "files": [
+    "camera_follow.py",
+    "camera_shake.py"
+  ],
+  "dependencies": [
+    "pygame-ce>=2.0"
+  ],
+  "core_systems": [],
+  "tags": [
+    "camera",
+    "follow",
+    "shake",
+    "juice",
+    "pygame",
+    "python"
+  ],
+  "setup": "Drop camera_follow.py and camera_shake.py into your project. Smoke test: python3 camera_follow.py --smoke-test",
+  "author": "Swarm No Mistakes"
+}

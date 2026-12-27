@@ -1,0 +1,34 @@
+{
+  "id": "sim-pid-controller-unity-pid-controller",
+  "title": "PID Controller",
+  "summary": "Closed-loop proportional-integral-derivative controller with anti-windup clamping, derivative-on-measurement filtering, and setpoint ramping for simulation and robotics control.",
+  "category": "core",
+  "category_slug": "sim-pid-controller",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "PidController.cs",
+  "files": [
+    "PidController.cs",
+    "PidGains.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "anti windup",
+    "control",
+    "csharp",
+    "math",
+    "pid",
+    "robotics",
+    "simulation",
+    "unity"
+  ],
+  "setup": "Configure Kp, Ki, Kd gains and output limits, then call update(setpoint, measurement, dt) each fixed tick.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "state-machine-unity-fsm",
+  "title": "Modular Finite State Machine",
+  "summary": "Unity C# finite state machine with IGameState interface, state registration, lifecycle hooks, and state change events.",
+  "category": "core",
+  "category_slug": "state-machine",
+  "engine": "unity",
+  "engine_version": "2021.3 LTS or newer",
+  "language": "csharp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "StateMachine.cs",
+  "files": [
+    "GameStateBase.cs",
+    "StateMachine.cs"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "csharp",
+    "fsm",
+    "state machine",
+    "states",
+    "unity"
+  ],
+  "setup": "Attach StateMachine to a GameObject and register GameStateBase subclasses. No Input System dependency.",
+  "author": "Swarm No Mistakes"
+}

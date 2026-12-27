@@ -1,0 +1,31 @@
+{
+  "id": "replay-checksum-hash-html5-state-hash",
+  "title": "Deterministic State Checksum (HTML5)",
+  "summary": "FNV-1a 32-bit simulation state checksum hasher for replay desync detection across runs.",
+  "category": "core",
+  "category_slug": "replay-checksum-hash",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "state_checksum.js",
+  "files": [
+    "state_checksum.js",
+    "checksum_compare.js"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-checksum-hash"
+  ],
+  "tags": [
+    "replay",
+    "checksum",
+    "hash",
+    "determinism",
+    "html5"
+  ],
+  "setup": "Use state_checksum.js alongside checksum_compare.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

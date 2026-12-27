@@ -1,0 +1,34 @@
+{
+  "id": "ai-blackboard-cache-pygame-blackboard-cache",
+  "title": "Blackboard State Cache",
+  "summary": "Scoped key-value AI blackboard with per-key TTL expiration, dirty-key change tracking, numeric counters, and plain dictionary snapshot export.",
+  "category": "core",
+  "category_slug": "ai-blackboard-cache",
+  "engine": "pygame",
+  "engine_version": "Python 3.9+ / pygame 2",
+  "language": "python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "blackboard_cache.py",
+  "files": [
+    "blackboard_cache.py",
+    "blackboard_entry.py"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "state-machine"
+  ],
+  "tags": [
+    "ai",
+    "blackboard",
+    "cache",
+    "memory",
+    "pygame",
+    "python",
+    "state",
+    "ttl"
+  ],
+  "setup": "Write agent facts via set_value(key, value, ttl), call tick(dt) to expire stale keys, and poll drain_dirty() for changes.",
+  "author": "Swarm No Mistakes"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "replay-input-log-godot-input-log",
+  "title": "Replay Input Logger (Godot)",
+  "summary": "Frame-indexed input recorder with run-length encoding for compact deterministic replays.",
+  "category": "core",
+  "category_slug": "replay-input-log",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "input_recorder.gd",
+  "files": [
+    "input_recorder.gd",
+    "input_rle.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "replay-input-log"
+  ],
+  "tags": [
+    "replay",
+    "input",
+    "recorder",
+    "rle",
+    "godot"
+  ],
+  "setup": "Use input_recorder.gd alongside input_rle.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

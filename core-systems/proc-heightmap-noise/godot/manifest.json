@@ -1,0 +1,31 @@
+{
+  "id": "proc-heightmap-noise-godot-heightmap",
+  "title": "Seeded Heightmap Noise (Godot)",
+  "summary": "Portable value-noise 2D generator with fractal octave blending for terrain heightmaps.",
+  "category": "core",
+  "category_slug": "proc-heightmap-noise",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "heightmap_noise.gd",
+  "files": [
+    "heightmap_noise.gd",
+    "value_hash.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [
+    "proc-heightmap-noise"
+  ],
+  "tags": [
+    "procedural",
+    "noise",
+    "heightmap",
+    "terrain",
+    "godot"
+  ],
+  "setup": "Use heightmap_noise.gd alongside value_hash.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "author": "Swarm No Mistakes"
+}

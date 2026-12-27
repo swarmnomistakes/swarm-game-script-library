@@ -1,0 +1,30 @@
+{
+  "id": "camera-rig-html5-camera-shake",
+  "title": "Camera Follow and Shake Rig",
+  "summary": "Smooth damped camera follow math paired with a trauma-based screen shake offset generator.",
+  "category": "core",
+  "category_slug": "camera-rig",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "camera_follow.js",
+  "files": [
+    "camera_follow.js",
+    "camera_shake.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "camera",
+    "follow",
+    "shake",
+    "juice",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop camera_follow.js and camera_shake.js into your project.",
+  "author": "Swarm No Mistakes"
+}

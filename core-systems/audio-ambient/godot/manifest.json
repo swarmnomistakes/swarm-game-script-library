@@ -1,0 +1,30 @@
+{
+  "id": "audio-ambient-godot-ambient-drone",
+  "title": "Ambient Audio Crossfade Params",
+  "summary": "Smooth ambient layer crossfader paired with a noise-free LFO modulation helper.",
+  "category": "core",
+  "category_slug": "audio-ambient",
+  "engine": "godot",
+  "engine_version": "4.x",
+  "language": "gdscript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "ambient_layer_fader.gd",
+  "files": [
+    "ambient_layer_fader.gd",
+    "lfo_modulator.gd"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "audio",
+    "ambient",
+    "lfo",
+    "crossfade",
+    "godot",
+    "gdscript"
+  ],
+  "setup": "Drop ambient_layer_fader.gd and lfo_modulator.gd into your project.",
+  "author": "Swarm No Mistakes"
+}

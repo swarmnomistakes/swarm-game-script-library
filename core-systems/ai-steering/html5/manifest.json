@@ -1,0 +1,31 @@
+{
+  "id": "ai-steering-html5-steering-forces",
+  "title": "AI Steering Forces",
+  "summary": "2D seek, flee, arrive, and separation steering vector helpers for autonomous agents.",
+  "category": "core",
+  "category_slug": "ai-steering",
+  "engine": "html5",
+  "engine_version": "Modern browsers, Node 18+",
+  "language": "javascript",
+  "version": "1.0.0",
+  "license": "MIT",
+  "status": "baseline",
+  "entry": "steering_forces.js",
+  "files": [
+    "steering_forces.js",
+    "flock_separation.js"
+  ],
+  "dependencies": [],
+  "core_systems": [],
+  "tags": [
+    "ai",
+    "steering",
+    "seek",
+    "arrive",
+    "separation",
+    "html5",
+    "javascript"
+  ],
+  "setup": "Drop steering_forces.js and flock_separation.js into your project.",
+  "author": "Swarm No Mistakes"
+}
