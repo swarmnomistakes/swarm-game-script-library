@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "bsp_dungeon.py",
@@ -28,6 +28,6 @@
     "map",
     "pygame"
   ],
-  "setup": "Use bsp_dungeon.py alongside corridor_carver.py in your pygame project. Run headless check: python3 bsp_dungeon.py --smoke-test",
+  "setup": "Copy bsp_dungeon.py, corridor_carver.py into your Python project, `from bsp_dungeon import generate_rooms`, or run `python3 bsp_dungeon.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

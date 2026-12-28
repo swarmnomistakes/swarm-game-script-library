@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "adsr_envelope.js",
@@ -26,6 +26,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop adsr_envelope.js and oscillator_math.js into your project.",
+  "setup": "Include adsr_envelope.js, oscillator_math.js via <script> tags or `const { evaluateAdsr } = require('./adsr_envelope.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

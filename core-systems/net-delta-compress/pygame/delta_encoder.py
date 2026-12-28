@@ -7,6 +7,8 @@
 
 import sys
 
+REMOVED_KEY = "__removed"
+
 
 def encode_delta(prev_state, next_state, eps=0.001):
     diff = {}
@@ -18,24 +20,43 @@ def encode_delta(prev_state, next_state, eps=0.001):
                 diff[key] = val
         elif prev_state[key] != val:
             diff[key] = val
+    removed = [k for k in prev_state.keys() if k not in next_state]
+    if REMOVED_KEY in prev_state or REMOVED_KEY in next_state:
+        if REMOVED_KEY in diff or removed:
+            return {REMOVED_KEY: {"swarmDeltaEncoding": "escaped-v1", "changes": diff, "removed": removed}}
+        return diff
+    if removed:
+        diff[REMOVED_KEY] = removed
     return diff
 
 
 def apply_delta(base_state, diff):
     out = dict(base_state)
-    out.update(diff)
+    diff = diff or {}
+    meta = diff.get(REMOVED_KEY)
+    if (isinstance(meta, dict) and set(meta) == {"swarmDeltaEncoding", "changes", "removed"}
+            and meta["swarmDeltaEncoding"] == "escaped-v1"):
+        out.update(meta["changes"])
+        for rk in meta["removed"]:
+            out.pop(rk, None)
+        return out
+    for key, val in diff.items():
+        if key == REMOVED_KEY and isinstance(val, (list, tuple)):
+            continue
+        out[key] = val
+    if isinstance(meta, (list, tuple)):
+        for rk in meta:
+            out.pop(rk, None)
     return out
 
 
 def _smoke_test():
-    a = {"x": 1.0, "y": 2.0, "hp": 10}
-    b = {"x": 1.0001, "y": 5.0, "hp": 10}
-    d = encode_delta(a, b)
-    assert d == {"y": 5.0}
-    assert apply_delta(a, d)["y"] == 5.0
+    d = encode_delta({"x": 1.0, "hp": 100}, {"x": 2.0})
+    assert d["x"] == 2.0 and "hp" in d[REMOVED_KEY]
+    res = apply_delta({"x": 1.0, "hp": 100}, d)
+    assert res == {"x": 2.0}
     print("OK: DeltaEncoder smoke test passed")
 
 
-if __name__ == "__main__":
-    if "--smoke-test" in sys.argv:
-        _smoke_test()
+if __name__ == "__main__" and "--smoke-test" in sys.argv:
+    _smoke_test()

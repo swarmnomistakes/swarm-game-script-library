@@ -11,4 +11,6 @@
     return cellOpts.filter((item) => allowed.has(item));
   }
   root.AdjacencyRules = { filterAllowed };
+  if (typeof module !== "undefined" && module.exports) module.exports = { filterAllowed };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

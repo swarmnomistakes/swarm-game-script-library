@@ -10,6 +10,9 @@
   class MixerDucking {
     constructor(speed = 6) { this.current = 1; this.target = 1; this.speed = speed; }
     setDucked(d, level = 0.35) { this.target = d ? level : 1; }
+    processSidechain(inputLevel, threshold = 0.25, duckLevel = 0.35) {
+      this.setDucked(inputLevel >= threshold, duckLevel);
+    }
     tick(dt) {
       const diff = this.target - this.current;
       const step = this.speed * dt;

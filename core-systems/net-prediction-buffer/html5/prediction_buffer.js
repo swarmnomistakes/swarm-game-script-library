@@ -15,7 +15,7 @@
     record(tick, input, state) {
       this.entries.set(tick, { input, state });
       const cutoff = tick - this.maxHistory;
-      for (const k of this.entries.keys()) {
+      for (const k of Array.from(this.entries.keys())) {
         if (k < cutoff) this.entries.delete(k);
       }
     }
@@ -23,8 +23,20 @@
       return Array.from(this.entries.entries())
         .filter(([t]) => t > ackTick)
         .sort((a, b) => a[0] - b[0])
-        .map(([tick, v]) => ({ tick, input: v.input }));
+        .map(([tick, entry]) => ({ tick, input: entry.input }));
+    }
+    reconcile(ackTick, authoritativeState, simulateStep) {
+      for (const k of Array.from(this.entries.keys())) {
+        if (k <= ackTick) this.entries.delete(k);
+      }
+      let state = authoritativeState;
+      for (const item of this.pendingAfter(ackTick)) {
+        state = simulateStep(state, item.input, item.tick);
+        this.entries.set(item.tick, { input: item.input, state });
+      }
+      return state;
     }
   }
   root.PredictionBuffer = PredictionBuffer;
+  if (typeof module !== "undefined" && module.exports) module.exports = { PredictionBuffer };
 })(typeof globalThis !== "undefined" ? globalThis : window);

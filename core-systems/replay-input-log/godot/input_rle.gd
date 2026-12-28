@@ -22,3 +22,12 @@ static func encode(frames: Array[int]) -> Array[Dictionary]:
 			run = 1
 	out.append({"m": cur, "n": run})
 	return out
+
+static func decode(runs: Array[Dictionary]) -> Array[int]:
+	var out: Array[int] = []
+	for item in runs:
+		var m: int = int(item.get("m", 0))
+		var n: int = int(item.get("n", 0))
+		for _i in range(maxi(0, n)):
+			out.append(m)
+	return out

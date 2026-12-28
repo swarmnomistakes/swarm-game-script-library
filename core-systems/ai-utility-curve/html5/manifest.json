@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "utility_curve.js",
@@ -29,6 +29,6 @@
     "scoring",
     "utility"
   ],
-  "setup": "Register actions with named considerations and response curves, then call select_best(context) to rank decisions.",
+  "setup": "Register actions with registerAction(name, considerations), then call selectBest(context) to rank decisions. Curve evaluation uses evaluate(x, kind, slope, exponent, midpoint); the exponential curve is (exp(k * v) - 1) / (exp(k) - 1), with k equal to the greater of 0.01 and slope * 4 and v clamped to [0, 1]. Unknown curve names throw RangeError.",
   "author": "Swarm No Mistakes"
 }

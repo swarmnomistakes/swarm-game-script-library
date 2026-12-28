@@ -3,7 +3,7 @@
 //
 // Setup:
 //   1. Include inventory_manager.js in a script tag or require it in Node.
-//   2. Instantiate new SwarmInventoryManager({ slotCount: 20 }) and call addItem / removeItem.
+//   2. Instantiate new SwarmInventoryManager({ slotCount: 20, registry }) and call addItem, removeItem, getTotalWeight, or toJSON.
 
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
@@ -80,6 +80,48 @@
       let total = 0;
       for (let i = 0; i < this.slots.length; i += 1) if (this.slots[i].itemId === itemId) total += this.slots[i].qty;
       return total;
+    }
+
+    getTotalWeight() {
+      let total = 0;
+      for (let i = 0; i < this.slots.length; i += 1) {
+        const s = this.slots[i];
+        if (!s.itemId || s.qty <= 0) continue;
+        let unitWeight = 0;
+        if (this.registry && typeof this.registry.get === "function") {
+          const def = this.registry.get(s.itemId);
+          if (def && typeof def.weight === "number") unitWeight = def.weight;
+        }
+        total += unitWeight * s.qty;
+      }
+      return total;
+    }
+
+    toJSON() {
+      const data = {
+        slotCount: this.slotCount,
+        totalWeight: this.getTotalWeight(),
+        slots: this.slots.map(function (s) {
+          return { itemId: s.itemId, qty: s.qty, maxStack: s.maxStack };
+        })
+      };
+      // JSON.stringify passes the property key; direct calls retain the string result.
+      return arguments.length > 0 ? data : JSON.stringify(data);
+    }
+
+    fromJSON(rawJson) {
+      const parsed = typeof rawJson === "string" ? JSON.parse(rawJson) : rawJson;
+      if (!parsed || !Array.isArray(parsed.slots)) return false;
+      this.slotCount = Math.max(1, Number(parsed.slotCount || parsed.slots.length));
+      this.slots = Array.from({ length: this.slotCount }, function (_, idx) {
+        const src = parsed.slots[idx];
+        if (src && src.itemId && Number(src.qty) > 0) {
+          return { itemId: String(src.itemId), qty: Math.floor(Number(src.qty)), maxStack: Math.max(1, Number(src.maxStack || 99)) };
+        }
+        return { itemId: "", qty: 0, maxStack: 99 };
+      });
+      this._emit();
+      return true;
     }
   }
 

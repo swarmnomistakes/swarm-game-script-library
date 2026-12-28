@@ -12,6 +12,9 @@ public static class GridAstar
 {
     public static List<Vector2Int> FindPath(Vector2Int start, Vector2Int goal, int width, int height, HashSet<Vector2Int> blocked)
     {
+        if (width <= 0 || height <= 0) return new List<Vector2Int>();
+        if (GridHeuristic.IsBlocked(start, width, height, blocked) || GridHeuristic.IsBlocked(goal, width, height, blocked))
+            return new List<Vector2Int>();
         List<Vector2Int> open = new List<Vector2Int> { start };
         Dictionary<Vector2Int, Vector2Int> cameFrom = new Dictionary<Vector2Int, Vector2Int>();
         Dictionary<Vector2Int, int> gScore = new Dictionary<Vector2Int, int> { { start, 0 } };
@@ -29,20 +32,21 @@ public static class GridAstar
             if (cur == goal)
             {
                 List<Vector2Int> path = new List<Vector2Int> { cur };
-                while (cameFrom.ContainsKey(cur)) { cur = cameFrom[cur]; path.Insert(0, cur); }
+                while (cameFrom.ContainsKey(cur)) { cur = cameFrom[cur]; path.Add(cur); }
+                path.Reverse();
                 return path;
             }
-            List<Vector2Int> nbs = GridHeuristic.Neighbors4(cur, width, height);
-            for (int i = 0; i < nbs.Count; i++)
+            List<Vector2Int> neighbors = GridHeuristic.Neighbors4(cur, width, height);
+            for (int i = 0; i < neighbors.Count; i++)
             {
-                Vector2Int n = nbs[i];
-                if (blocked != null && blocked.Contains(n)) continue;
-                int tent = gScore[cur] + 1;
-                int prev = gScore.ContainsKey(n) ? gScore[n] : int.MaxValue;
-                if (tent < prev)
+                Vector2Int n = neighbors[i];
+                if (GridHeuristic.IsBlocked(n, width, height, blocked)) continue;
+                int ng = gScore[cur] + 1;
+                int existing;
+                if (!gScore.TryGetValue(n, out existing) || ng < existing)
                 {
                     cameFrom[n] = cur;
-                    gScore[n] = tent;
+                    gScore[n] = ng;
                     if (!open.Contains(n)) open.Add(n);
                 }
             }

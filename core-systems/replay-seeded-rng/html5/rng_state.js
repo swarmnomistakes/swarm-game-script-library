@@ -9,4 +9,6 @@
   function save(rng) { return rng.state >>> 0; }
   function restore(rng, saved) { rng.state = saved >>> 0; }
   root.RngState = { save, restore };
+  if (typeof module !== "undefined" && module.exports) module.exports = { save, restore };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

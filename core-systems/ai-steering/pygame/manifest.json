@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "steering_forces.py",
@@ -28,6 +28,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop steering_forces.py and flock_separation.py into your project. Smoke test: python3 steering_forces.py --smoke-test",
+  "setup": "Copy steering_forces.py, flock_separation.py into your Python project, `from steering_forces import seek`, or run `python3 steering_forces.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "color_ramp.py",
@@ -28,6 +28,6 @@
     "shader",
     "pygame"
   ],
-  "setup": "Use color_ramp.py alongside color_blend.py in your pygame project. Run headless check: python3 color_ramp.py --smoke-test",
+  "setup": "Copy color_ramp.py, color_blend.py into your Python project, `from color_ramp import sample_ramp`, or run `python3 color_ramp.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

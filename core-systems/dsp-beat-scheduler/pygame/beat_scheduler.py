@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.
+#   1. Register step events with schedule(tick, label) and call poll(current_time, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.
 #   2. Zero external dependencies and zero network calls.
 
 import sys

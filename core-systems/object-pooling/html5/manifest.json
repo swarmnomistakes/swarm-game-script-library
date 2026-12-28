@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "object_pool.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop object_pool.js and pool_ttl_tracker.js into your project.",
+  "setup": "Include object_pool.js, pool_ttl_tracker.js via <script> tags or `const { ObjectPool } = require('./object_pool.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

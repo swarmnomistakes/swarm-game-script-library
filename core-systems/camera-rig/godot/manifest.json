@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "camera_follow.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop camera_follow.gd and camera_shake.gd into your project.",
+  "setup": "Drop camera_follow.gd, camera_shake.gd into your Godot 4 project and reference `CameraFollow` directly (e.g., `var inst = CameraFollow.new()` or static calls on `CameraFollow`).",
   "author": "Swarm No Mistakes"
 }

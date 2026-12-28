@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Configure Kp, Ki, Kd gains and output limits, then call update(setpoint, measurement, dt) each fixed tick.
+#   1. Configure Kp, Ki, Kd gains, output limits, and optional setpoint ramping, then call update(setpoint, measurement, dt) each fixed tick. Call reset() to restore the initial state.
 #   2. Zero external dependencies and zero network calls.
 
 class_name PidGains

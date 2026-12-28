@@ -7,9 +7,11 @@
 (function (root) {
   "use strict";
   function formatTokens(tpl, vars = {}) {
-    let out = String(tpl || "");
-    for (const [k, v] of Object.entries(vars)) out = out.replaceAll("{" + k + "}", String(v));
-    return out;
+    const str = String(tpl || "");
+    const map = vars || {};
+    return str.replace(/\{([^{}]+)\}/g, (match, key) =>
+      Object.prototype.hasOwnProperty.call(map, key) ? String(map[key]) : match
+    );
   }
   root.SwarmLocaleFormatter = { formatTokens };
   if (typeof module !== "undefined" && module.exports) module.exports = { formatTokens };

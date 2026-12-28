@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "LobbyStateManager.cs",
@@ -28,6 +28,6 @@
     "sync",
     "unity"
   ],
-  "setup": "Attach LobbyStateManager and SessionSyncHook to a Lobby GameObject. Transport agnostic; no Input System dependency.",
+  "setup": "Attach LobbyStateManager and SessionSyncHook to a Lobby GameObject. Transport agnostic; no Input System dependency. Each SessionSyncHook generates a unique sender ID automatically; set an explicit unique ID only if you need a stable sender identity.",
   "author": "Swarm No Mistakes"
 }

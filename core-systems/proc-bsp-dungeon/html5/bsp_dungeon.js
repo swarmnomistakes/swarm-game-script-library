@@ -16,8 +16,9 @@
     };
   }
   function generateRooms(width, height, minSize = 8, seed = 42) {
+    if (width < 6 || height < 6 || minSize < 4) return [];
     const rng = mulberry32(seed);
-    const leaves = [{ x: 1, y: 1, w: Math.max(4, width - 2), h: Math.max(4, height - 2) }];
+    const leaves = [{ x: 1, y: 1, w: width - 2, h: height - 2 }];
     let i = 0;
     while (i < leaves.length) {
       const r = leaves[i];
@@ -29,9 +30,17 @@
         const cut = minSize + Math.floor(rng() * (r.w - minSize * 2 + 1));
         leaves[i] = { x: r.x, y: r.y, w: cut, h: r.h };
         leaves.push({ x: r.x + cut, y: r.y, w: r.w - cut, h: r.h });
-      } else i += 1;
+      } else {
+        i += 1;
+      }
     }
-    return leaves;
+    return leaves.map((leaf) => ({
+      x: leaf.x + 1,
+      y: leaf.y + 1,
+      w: Math.max(2, leaf.w - 2),
+      h: Math.max(2, leaf.h - 2)
+    }));
   }
   root.BspDungeon = { generateRooms };
+  if (typeof module !== "undefined" && module.exports) module.exports = { generateRooms };
 })(typeof globalThis !== "undefined" ? globalThis : window);

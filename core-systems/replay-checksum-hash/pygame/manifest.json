@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "state_checksum.py",
@@ -28,6 +28,6 @@
     "determinism",
     "pygame"
   ],
-  "setup": "Use state_checksum.py alongside checksum_compare.py in your pygame project. Run headless check: python3 state_checksum.py --smoke-test",
+  "setup": "Copy state_checksum.py, checksum_compare.py into your Python project, `from state_checksum import fnv1a_32`, or run `python3 state_checksum.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

@@ -7,5 +7,11 @@
 import math
 
 
-def is_settled(pos, target, eps=0.001):
-    return math.hypot(pos[0] - target[0], pos[1] - target[1]) <= eps
+def step_spring_vec2(pos, target, vel, smooth_time, dt, step_fn):
+    nx, nvx = step_fn(pos[0], target[0], vel[0], smooth_time, dt)
+    ny, nvy = step_fn(pos[1], target[1], vel[1], smooth_time, dt)
+    return (nx, ny), (nvx, nvy)
+
+
+def is_settled(pos, target, vel=(0.0, 0.0), eps=0.001, vel_eps=0.01):
+    return math.hypot(pos[0] - target[0], pos[1] - target[1]) <= eps and math.hypot(vel[0], vel[1]) <= vel_eps

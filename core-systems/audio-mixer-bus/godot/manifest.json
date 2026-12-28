@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "mixer_ducking.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop mixer_ducking.gd and db_converter.gd into your project.",
+  "setup": "Drop mixer_ducking.gd, db_converter.gd into your Godot 4 project and reference `MixerDucking` directly (e.g., `var inst = MixerDucking.new()` or static calls on `MixerDucking`).",
   "author": "Swarm No Mistakes"
 }

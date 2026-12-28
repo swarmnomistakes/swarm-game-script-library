@@ -10,14 +10,14 @@
   function stepSpring(current, target, velocity, smoothTime, dt) {
     const st = Math.max(0.0001, smoothTime);
     const omega = 2 / st;
-    const x = omega * dt;
-    const exp = 1 / (1 + x + 0.48 * x * x + 0.235 * x * x * x);
+    const expTerm = Math.exp(-omega * dt);
     const change = current - target;
     const temp = (velocity + omega * change) * dt;
     return {
-      value: target + (change + temp) * exp,
-      velocity: (velocity - omega * temp) * exp,
+      value: target + (change + temp) * expTerm,
+      velocity: (velocity - omega * temp) * expTerm,
     };
   }
   root.SpringDamper = { stepSpring };
+  if (typeof module !== "undefined" && module.exports) module.exports = { stepSpring };
 })(typeof globalThis !== "undefined" ? globalThis : window);

@@ -11,6 +11,14 @@ import sys
 
 def find_path(start, goal, width, height, blocked=None):
     blocked = set(blocked or ())
+    if width <= 0 or height <= 0:
+        return []
+    if not (0 <= start[0] < width and 0 <= start[1] < height):
+        return []
+    if not (0 <= goal[0] < width and 0 <= goal[1] < height):
+        return []
+    if start in blocked or goal in blocked:
+        return []
     open_heap = [(0, start)]
     came = {}
     g = {start: 0}
@@ -27,17 +35,18 @@ def find_path(start, goal, width, height, blocked=None):
             nx, ny = cur[0] + dx, cur[1] + dy
             if not (0 <= nx < width and 0 <= ny < height) or (nx, ny) in blocked:
                 continue
-            nxt = (nx, ny)
-            tent = g[cur] + 1
-            if tent < g.get(nxt, 10**9):
-                came[nxt] = cur
-                g[nxt] = tent
-                h = abs(nx - goal[0]) + abs(ny - goal[1])
-                heapq.heappush(open_heap, (tent + h, nxt))
+            ng = g[cur] + 1
+            if ng < g.get((nx, ny), 10**9):
+                came[(nx, ny)] = cur
+                g[(nx, ny)] = ng
+                f = ng + abs(nx - goal[0]) + abs(ny - goal[1])
+                heapq.heappush(open_heap, (f, (nx, ny)))
     return []
 
 
 if __name__ == "__main__" and "--smoke-test" in sys.argv:
-    p = find_path((0, 0), (2, 2), 5, 5, {(1, 0), (1, 1)})
-    assert p[0] == (0, 0) and p[-1] == (2, 2)
+    p = find_path((0, 0), (2, 2), 4, 4, {(1, 0), (1, 1)})
+    assert p and p[0] == (0, 0) and p[-1] == (2, 2)
+    assert find_path((-1, 0), (2, 2), 4, 4) == []
+    assert find_path((0, 0), (2, 2), 4, 4, {(2, 2)}) == []
     print("grid_astar smoke test ok")

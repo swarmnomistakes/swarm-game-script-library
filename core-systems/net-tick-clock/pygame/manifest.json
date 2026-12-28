@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "tick_clock.py",
@@ -28,6 +28,6 @@
     "clock",
     "pygame"
   ],
-  "setup": "Use tick_clock.py alongside tick_smoother.py in your pygame project. Run headless check: python3 tick_clock.py --smoke-test",
+  "setup": "Copy tick_clock.py, tick_smoother.py into your Python project, `from tick_clock import TickClock`, or run `python3 tick_clock.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

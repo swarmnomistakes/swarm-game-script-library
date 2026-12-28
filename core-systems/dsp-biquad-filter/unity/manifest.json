@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "BiquadFilter.cs",
@@ -29,6 +29,6 @@
     "lowpass",
     "unity"
   ],
-  "setup": "Configure filter type, cutoff Hz, Q, and sample rate, then pass PCM samples through process(sample).",
+  "setup": "Configure the filter with Configure(mode, cutoffHz, q, sampleRate), then pass PCM samples through Process(x).",
   "author": "Swarm No Mistakes"
 }

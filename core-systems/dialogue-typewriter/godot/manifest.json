@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "typewriter_reveal.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop typewriter_reveal.gd and dialogue_history.gd into your project.",
+  "setup": "Drop typewriter_reveal.gd, dialogue_history.gd into your Godot 4 project and reference `TypewriterReveal` directly (e.g., `var inst = TypewriterReveal.new()` or static calls on `TypewriterReveal`).",
   "author": "Swarm No Mistakes"
 }

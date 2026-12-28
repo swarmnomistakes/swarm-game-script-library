@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "mixer_ducking.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop mixer_ducking.js and db_converter.js into your project.",
+  "setup": "Include mixer_ducking.js, db_converter.js via <script> tags or `const { MixerDucking } = require('./mixer_ducking.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

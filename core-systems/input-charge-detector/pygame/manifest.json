@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "Python 3.9+ / pygame 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "charge_detector.py",
@@ -29,6 +29,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Pass normalized stick or d-pad axes into update(x, y, dt) and check consume_charge_release(direction) for specials.",
+  "setup": "Pass normalized stick or d-pad axes into update(x, y, dt) and check consume_charge_release(direction) for eight-way charge moves. A brief neutral input preserves an unfinished charge within the configured grace window.",
   "author": "Swarm No Mistakes"
 }

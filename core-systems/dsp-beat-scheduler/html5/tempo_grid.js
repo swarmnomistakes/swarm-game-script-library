@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.
+//   1. Register step events with schedule(tick, label) and call poll(currentTime, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.
 //   2. Zero external dependencies and zero network calls.
 
 (function (root) {
@@ -15,12 +15,16 @@
   }
   TempoGrid.prototype.secondsPerTick = function () { return (60 / this.bpm) / this.ppq; };
   TempoGrid.prototype.tickToSeconds = function (tick) {
-    var base = tick * this.secondsPerTick();
-    var halfBeat = this.ppq * 0.5;
-    if (this.swing > 0 && Math.abs((tick % this.ppq) - halfBeat) < 1e-6) {
-      base += this.swing * halfBeat * this.secondsPerTick();
+    var beatSec = 60 / this.bpm;
+    var beatIdx = Math.floor(tick / this.ppq);
+    var frac = (tick - beatIdx * this.ppq) / this.ppq;
+    var swungFrac = frac;
+    if (this.swing > 0) {
+      swungFrac = frac <= 0.5
+        ? frac * (1 + this.swing)
+        : 0.5 * (1 + this.swing) + (frac - 0.5) * (1 - this.swing);
     }
-    return base;
+    return (beatIdx + swungFrac) * beatSec;
   };
   TempoGrid.prototype.formatPosition = function (tick) {
     var t = Math.max(0, Math.floor(tick));

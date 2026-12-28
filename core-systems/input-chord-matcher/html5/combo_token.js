@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Register chord or sequence definitions, record button presses via press(token, time), and read matched combo ids.
+//   1. Register chords with registerChord(comboId, tokens, windowSec, cooldownSec) or sequences with registerSequence(comboId, sequence, windowSec, cooldownSec), then record button presses via press(token, timestamp) and read matched combo ids. Returns an array containing the longest matched combo id, or an empty array when nothing matches.
 //   2. Zero external dependencies and zero network calls.
 
 (function (root) {

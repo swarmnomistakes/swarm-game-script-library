@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "typewriter_reveal.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop typewriter_reveal.py and dialogue_history.py into your project. Smoke test: python3 typewriter_reveal.py --smoke-test",
+  "setup": "Copy typewriter_reveal.py, dialogue_history.py into your Python project, `from typewriter_reveal import TypewriterReveal`, or run `python3 typewriter_reveal.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

@@ -22,4 +22,18 @@ public static class EasingCurves
         const float c3 = c1 + 1f;
         return 1f + c3 * Mathf.Pow(x - 1f, 3f) + c1 * Mathf.Pow(x - 1f, 2f);
     }
+
+    public static float InOutQuint(float t)
+    {
+        float x = Mathf.Clamp01(t);
+        return x < 0.5f ? 16f * Mathf.Pow(x, 5f) : 1f - Mathf.Pow(-2f * x + 2f, 5f) * 0.5f;
+    }
+
+    public static float OutElastic(float t)
+    {
+        float x = Mathf.Clamp01(t);
+        if (x == 0f || x == 1f) return x;
+        const float c4 = (2f * Mathf.PI) / 3f;
+        return Mathf.Pow(2f, -10f * x) * Mathf.Sin((x * 10f - 0.75f) * c4) + 1f;
+    }
 }

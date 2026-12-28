@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "BlackboardCache.cs",
@@ -29,6 +29,6 @@
     "ttl",
     "unity"
   ],
-  "setup": "Write agent facts via set_value(key, value, ttl), call tick(dt) to expire stale keys, and poll drain_dirty() for changes.",
+  "setup": "Write agent facts via SetValue(key, value, ttl, scope), update counters via Increment(key, amount, ttl, scope) and Decrement(key, amount, ttl, scope), call Tick(dt) to expire stale keys, and poll DrainDirty() for changes. Use SnapshotScopes() to read all named scopes separately. Combined snapshots keep unscoped values when a named scope has the same name.",
   "author": "Swarm No Mistakes"
 }

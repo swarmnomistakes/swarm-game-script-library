@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "heightmap_noise.py",
@@ -28,6 +28,6 @@
     "terrain",
     "pygame"
   ],
-  "setup": "Use heightmap_noise.py alongside value_hash.py in your pygame project. Run headless check: python3 heightmap_noise.py --smoke-test",
+  "setup": "Copy heightmap_noise.py, value_hash.py into your Python project, `from heightmap_noise import lattice`, or run `python3 heightmap_noise.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

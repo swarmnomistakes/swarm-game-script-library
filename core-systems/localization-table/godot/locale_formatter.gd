@@ -8,7 +8,22 @@ extends RefCounted
 class_name LocaleFormatter
 
 static func format_tokens(template: String, vars: Dictionary) -> String:
-	var out: String = template
-	for k in vars.keys():
-		out = out.replace("{" + str(k) + "}", str(vars[k]))
+	if vars.is_empty():
+		return template
+	var out: String = ""
+	var i: int = 0
+	var n: int = template.length()
+	var open_brace: String = "{"
+	var close_brace: String = "}"
+	while i < n:
+		if template[i] == open_brace:
+			var close: int = template.find(close_brace, i + 1)
+			if close != -1:
+				var key: String = template.substr(i + 1, close - i - 1)
+				if vars.has(key):
+					out += str(vars[key])
+					i = close + 1
+					continue
+		out += template[i]
+		i += 1
 	return out

@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "ArcadeVehicle2D.cs",

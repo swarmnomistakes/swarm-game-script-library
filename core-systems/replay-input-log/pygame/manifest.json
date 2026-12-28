@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "input_recorder.py",
@@ -28,6 +28,6 @@
     "rle",
     "pygame"
   ],
-  "setup": "Use input_recorder.py alongside input_rle.py in your pygame project. Run headless check: python3 input_recorder.py --smoke-test",
+  "setup": "Copy input_recorder.py, input_rle.py into your Python project, `from input_recorder import encode_rle`, or run `python3 input_recorder.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

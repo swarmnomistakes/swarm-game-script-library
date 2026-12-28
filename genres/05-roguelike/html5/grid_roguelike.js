@@ -26,22 +26,61 @@
       const cfg = options || {};
       this.width = Math.max(8, Number(cfg.width || 20));
       this.height = Math.max(8, Number(cfg.height || 14));
-      this.rng = mulberry32(Number(cfg.seed || 1337));
-      this.tiles = []; this.player = { x: 2, y: 2, hp: 20 }; this.enemies = []; this.turns = 0;
+      this.seed = Number(cfg.seed || 1337);
+      this.rng = mulberry32(this.seed);
+      this.tiles = []; this.rooms = []; this.player = { x: 2, y: 2, hp: 20 }; this.enemies = []; this.turns = 0;
       this.generate();
     }
 
-    generate() {
-      this.tiles = Array.from({ length: this.height }, (_, y) =>
-        Array.from({ length: this.width }, (_, x) => (x === 0 || y === 0 || x === this.width - 1 || y === this.height - 1) ? 1 : 0)
-      );
-      const walls = Math.floor(this.width * this.height * 0.12);
-      for (let i = 0; i < walls; i += 1) {
-        this.tiles[2 + Math.floor(this.rng() * (this.height - 4))][2 + Math.floor(this.rng() * (this.width - 4))] = 1;
+    _carveRoom(rx, ry, rw, rh) {
+      for (let y = ry; y < ry + rh; y += 1) {
+        for (let x = rx; x < rx + rw; x += 1) {
+          if (x > 0 && y > 0 && x < this.width - 1 && y < this.height - 1) this.tiles[y][x] = 0;
+        }
       }
-      this.player = { x: 2, y: 2, hp: 20 }; this.tiles[2][2] = 0;
-      const ex = this.width - 3, ey = this.height - 3;
-      this.tiles[ey][ex] = 0; this.enemies = [{ x: ex, y: ey, hp: 10 }]; this.turns = 0;
+      return { cx: Math.floor(rx + rw / 2), cy: Math.floor(ry + rh / 2), x: rx, y: ry, w: rw, h: rh };
+    }
+
+    _carveCorridor(x1, y1, x2, y2) {
+      let x = x1, y = y1;
+      while (x !== x2) {
+        this.tiles[y][x] = 0;
+        x += x < x2 ? 1 : -1;
+      }
+      while (y !== y2) {
+        this.tiles[y][x] = 0;
+        y += y < y2 ? 1 : -1;
+      }
+      this.tiles[y2][x2] = 0;
+    }
+
+    generate() {
+      // Fill with walls then carve connected seeded rooms + L-corridors
+      this.tiles = Array.from({ length: this.height }, () => Array.from({ length: this.width }, () => 1));
+      this.rooms = [];
+      const roomCount = Math.max(3, Math.min(6, Math.floor((this.width * this.height) / 50)));
+      for (let i = 0; i < roomCount; i += 1) {
+        const rw = 3 + Math.floor(this.rng() * Math.min(4, Math.max(1, this.width - 6)));
+        const rh = 3 + Math.floor(this.rng() * Math.min(3, Math.max(1, this.height - 6)));
+        const rx = 1 + Math.floor(this.rng() * Math.max(1, this.width - rw - 2));
+        const ry = 1 + Math.floor(this.rng() * Math.max(1, this.height - rh - 2));
+        const room = this._carveRoom(rx, ry, rw, rh);
+        if (this.rooms.length > 0) {
+          const prev = this.rooms[this.rooms.length - 1];
+          this._carveCorridor(prev.cx, prev.cy, room.cx, room.cy);
+        }
+        this.rooms.push(room);
+      }
+      const startRoom = this.rooms[0];
+      const endRoom = this.rooms[this.rooms.length - 1];
+      this.player = { x: startRoom.cx, y: startRoom.cy, hp: 20 };
+      let ex = endRoom.cx, ey = endRoom.cy;
+      if (ex === this.player.x && ey === this.player.y) {
+        ex = Math.min(this.width - 2, ex + 1);
+        this.tiles[ey][ex] = 0;
+      }
+      this.enemies = [{ x: ex, y: ey, hp: 10 }];
+      this.turns = 0;
     }
 
     isWalkable(x, y) { return x >= 0 && y >= 0 && x < this.width && y < this.height && this.tiles[y][x] === 0; }

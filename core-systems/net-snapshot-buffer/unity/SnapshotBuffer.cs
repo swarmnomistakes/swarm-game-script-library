@@ -20,7 +20,23 @@ public class SnapshotBuffer
 
     public void Push(float tickTime, Vector2 pos)
     {
-        _items.Add((tickTime, pos));
+        bool inserted = false;
+        for (int i = 0; i < _items.Count; i++)
+        {
+            if (_items[i].Time == tickTime)
+            {
+                _items[i] = (tickTime, pos);
+                inserted = true;
+                break;
+            }
+            if (tickTime < _items[i].Time)
+            {
+                _items.Insert(i, (tickTime, pos));
+                inserted = true;
+                break;
+            }
+        }
+        if (!inserted) _items.Add((tickTime, pos));
         while (_items.Count > Capacity) _items.RemoveAt(0);
     }
 

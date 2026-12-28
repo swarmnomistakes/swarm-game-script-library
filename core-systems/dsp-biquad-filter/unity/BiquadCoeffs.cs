@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Configure filter type, cutoff Hz, Q, and sample rate, then pass PCM samples through process(sample).
+//   1. Configure the filter with Configure(mode, cutoffHz, q, sampleRate), then pass PCM samples through Process(x).
 //   2. Zero external dependencies and zero network calls.
 
 using System;

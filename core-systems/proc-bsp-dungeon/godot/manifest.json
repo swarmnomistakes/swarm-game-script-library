@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "bsp_dungeon.gd",
@@ -26,6 +26,6 @@
     "map",
     "godot"
   ],
-  "setup": "Use bsp_dungeon.gd alongside corridor_carver.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop bsp_dungeon.gd, corridor_carver.gd into your Godot 4 project and reference `BspDungeon` directly.",
   "author": "Swarm No Mistakes"
 }

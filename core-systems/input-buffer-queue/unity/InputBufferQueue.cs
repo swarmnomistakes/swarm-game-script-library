@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Call push(action) on press, update(dt, grounded) each tick, and consume(action) when your state allows execution.
+//   1. Call Push(action) on press, Update(dt, grounded) each tick, and Consume(action) when your state allows execution.
 //   2. Zero external dependencies and zero network calls.
 
 using System;

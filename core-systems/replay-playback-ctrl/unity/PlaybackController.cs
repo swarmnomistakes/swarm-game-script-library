@@ -27,8 +27,8 @@ public class PlaybackController
     public int Step(float dt, float fps = 60f)
     {
         if (Paused || TotalFrames == 0) return CurrentFrame;
-        _cursor += dt * fps * Speed;
-        CurrentFrame = TimelineBounds.ClampFrame((int)_cursor, TotalFrames);
+        _cursor = Mathf.Clamp(_cursor + dt * fps * Speed, 0f, TotalFrames - 1);
+        CurrentFrame = TimelineBounds.ClampFrame(Mathf.FloorToInt(_cursor), TotalFrames);
         return CurrentFrame;
     }
 }

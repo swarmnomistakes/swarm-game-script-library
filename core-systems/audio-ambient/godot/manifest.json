@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "ambient_layer_fader.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop ambient_layer_fader.gd and lfo_modulator.gd into your project.",
+  "setup": "Drop ambient_layer_fader.gd, lfo_modulator.gd into your Godot 4 project and reference `AmbientLayerFader` directly (e.g., `var inst = AmbientLayerFader.new()` or static calls on `AmbientLayerFader`).",
   "author": "Swarm No Mistakes"
 }

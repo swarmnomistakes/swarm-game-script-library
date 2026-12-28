@@ -5,17 +5,21 @@
 // 1. Companion module for LocalizationTable.cs.
 
 using System.Collections.Generic;
+using System.Text.RegularExpressions;
 
 public static class LocaleFormatter
 {
+    private static readonly Regex TokenRegex = new Regex(@"\{([^{}]+)\}");
+
     public static string Format(string template, Dictionary<string, string> vars)
     {
         string output = template ?? "";
-        if (vars == null) return output;
-        foreach (KeyValuePair<string, string> kv in vars)
+        if (vars == null || vars.Count == 0) return output;
+        return TokenRegex.Replace(output, m =>
         {
-            output = output.Replace("{" + kv.Key + "}", kv.Value);
-        }
-        return output;
+            string key = m.Groups[1].Value;
+            string val;
+            return vars.TryGetValue(key, out val) ? val : m.Value;
+        });
     }
 }

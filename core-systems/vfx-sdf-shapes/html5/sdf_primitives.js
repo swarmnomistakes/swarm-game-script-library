@@ -15,5 +15,12 @@
     const dy = Math.abs(py) - by;
     return Math.hypot(Math.max(dx, 0), Math.max(dy, 0)) + Math.min(Math.max(dx, dy), 0);
   }
-  root.SdfPrimitives = { sdCircle, sdBox };
+  function sdfRoundedBox(px, py, bx, by, radius = 0) {
+    const r = Math.max(0, radius);
+    return sdBox(px, py, bx - r, by - r) - r;
+  }
+  root.SdfPrimitives = { sdCircle, sdBox, sdfRoundedBox };
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = { sdCircle, sdBox, sdfRoundedBox };
+  }
 })(typeof globalThis !== "undefined" ? globalThis : window);

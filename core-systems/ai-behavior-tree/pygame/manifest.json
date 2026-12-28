@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "behavior_tree_runner.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop behavior_tree_runner.py and ai_blackboard.py into your project. Smoke test: python3 behavior_tree_runner.py --smoke-test",
+  "setup": "Copy behavior_tree_runner.py, ai_blackboard.py into your Python project, `from behavior_tree_runner import run_sequence`, or run `python3 behavior_tree_runner.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

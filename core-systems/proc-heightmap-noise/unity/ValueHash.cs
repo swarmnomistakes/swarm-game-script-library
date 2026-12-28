@@ -12,9 +12,9 @@ public static class ValueHash
     {
         unchecked
         {
-            int h = ix * 374761393 + iy * 668265263 + seed * 1442695041;
-            h = (h ^ (h >> 13)) * 1274126177;
-            return (h & 0x7fffffff) / 2147483647f;
+            uint h = (uint)(ix * 374761393 + iy * 668265263 + seed * 1442695041);
+            h = (h ^ (h >> 13)) * 1274126177u;
+            return (h & 0x7fffffffu) / 2147483647f;
         }
     }
 

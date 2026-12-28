@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "CooldownSelector.cs",
@@ -27,6 +27,6 @@
     "unity",
     "weighted"
   ],
-  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "setup": "Add choices with Add(name, weight, cooldown, predicate), change them with SetWeight(name, weight) and SetPredicate(name, predicate), call Tick(dt) each frame, and call Pick() to choose an eligible action.",
   "author": "Swarm No Mistakes"
 }

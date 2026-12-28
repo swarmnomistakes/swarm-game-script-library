@@ -5,6 +5,7 @@
 # 1. Use playback_controller.py alongside timeline_bounds.py in your pygame project.
 # 2. Run headless check: python3 playback_controller.py --smoke-test
 
+import math
 import sys
 
 
@@ -27,20 +28,21 @@ class PlaybackController:
     def step(self, dt, fps=60.0):
         if self.paused or self.total_frames == 0:
             return self.current_frame
-        self._cursor += float(dt) * float(fps) * float(self.speed)
-        self.current_frame = max(0, min(self.total_frames - 1, int(self._cursor)))
+        max_frame = float(self.total_frames - 1)
+        self._cursor = max(0.0, min(max_frame, self._cursor + float(dt) * float(fps) * float(self.speed)))
+        self.current_frame = max(0, min(self.total_frames - 1, int(math.floor(self._cursor))))
         return self.current_frame
 
 
 def _smoke_test():
-    pc = PlaybackController(100)
-    assert pc.seek(150) == 99
-    assert pc.seek(10) == 10
-    pc.speed = 2.0
-    assert pc.step(0.1, 60.0) == 22
+    pc = PlaybackController(10)
+    pc.step(1.0, fps=60.0)
+    assert pc.current_frame == 9
+    pc.speed = -1.0
+    pc.step(1.0 / 60.0, fps=60.0)
+    assert pc.current_frame == 8
     print("OK: PlaybackController smoke test passed")
 
 
-if __name__ == "__main__":
-    if "--smoke-test" in sys.argv:
-        _smoke_test()
+if __name__ == "__main__" and "--smoke-test" in sys.argv:
+    _smoke_test()

@@ -16,4 +16,6 @@
     return pts;
   }
   root.CorridorCarver = { lPath };
+  if (typeof module !== "undefined" && module.exports) module.exports = { lPath };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

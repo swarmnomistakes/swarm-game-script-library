@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "delta_encoder.gd",
@@ -26,6 +26,6 @@
     "quantization",
     "godot"
   ],
-  "setup": "Use delta_encoder.gd alongside delta_quantize.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop delta_encoder.gd, delta_quantize.gd into your Godot 4 project and reference `DeltaEncoder` directly.",
   "author": "Swarm No Mistakes"
 }

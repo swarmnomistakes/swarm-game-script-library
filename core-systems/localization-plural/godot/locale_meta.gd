@@ -7,6 +7,16 @@
 extends RefCounted
 class_name LocaleMeta
 
+const RTL_LANGS: PackedStringArray = ["ar", "he", "fa", "ur", "iw", "ps", "sd", "ug", "yi"]
+
+static func normalize_locale(locale_code: String) -> String:
+	return locale_code.strip_edges().to_lower().replace("_", "-")
+
 static func is_rtl(locale_code: String) -> bool:
-	var norm: String = locale_code.to_lower().replace("_", "-")
-	return norm.begins_with("ar") or norm.begins_with("he") or norm.begins_with("fa") or norm.begins_with("ur")
+	var norm: String = normalize_locale(locale_code)
+	if norm == "":
+		return false
+	var parts: PackedStringArray = norm.split("-", false)
+	if parts.is_empty():
+		return false
+	return RTL_LANGS.has(parts[0])

@@ -26,4 +26,6 @@
     }
   }
   root.TickClock = TickClock;
+  if (typeof module !== "undefined" && module.exports) module.exports = { TickClock };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

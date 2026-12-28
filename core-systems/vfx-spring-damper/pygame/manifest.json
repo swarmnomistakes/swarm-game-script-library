@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "spring_damper.py",
@@ -28,6 +28,6 @@
     "motion",
     "pygame"
   ],
-  "setup": "Use spring_damper.py alongside spring_vec2.py in your pygame project. Run headless check: python3 spring_damper.py --smoke-test",
+  "setup": "Copy spring_damper.py, spring_vec2.py into your Python project, `from spring_damper import step_spring`, or run `python3 spring_damper.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

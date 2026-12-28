@@ -17,5 +17,13 @@
     out.push({ m: cur, n: run });
     return out;
   }
-  root.InputRle = { encode };
+  function decode(runs) {
+    const out = [];
+    for (const r of (runs || [])) {
+      for (let i = 0; i < (r.n | 0); i++) out.push(r.m | 0);
+    }
+    return out;
+  }
+  root.InputRle = { encode, decode };
+  if (typeof module !== "undefined" && module.exports) module.exports = { encode, decode };
 })(typeof globalThis !== "undefined" ? globalThis : window);

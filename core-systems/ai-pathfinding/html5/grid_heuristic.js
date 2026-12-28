@@ -7,6 +7,14 @@
 (function (root) {
   "use strict";
   function manhattan(a, b) { return Math.abs(a.x - b.x) + Math.abs(a.y - b.y); }
-  root.SwarmGridHeuristic = { manhattan };
-  if (typeof module !== "undefined" && module.exports) module.exports = { manhattan };
+  function inBounds(p, w, h) { return p && p.x >= 0 && p.y >= 0 && p.x < w && p.y < h; }
+  function isBlocked(p, w, h, blockedSet = new Set()) {
+    if (!inBounds(p, w, h)) return true;
+    return blockedSet.has(p.x + "," + p.y);
+  }
+  function isWalkable(p, w, h, blockedSet = new Set()) {
+    return !isBlocked(p, w, h, blockedSet);
+  }
+  root.SwarmGridHeuristic = { manhattan, inBounds, isBlocked, isWalkable };
+  if (typeof module !== "undefined" && module.exports) module.exports = { manhattan, inBounds, isBlocked, isWalkable };
 })(typeof globalThis !== "undefined" ? globalThis : this);

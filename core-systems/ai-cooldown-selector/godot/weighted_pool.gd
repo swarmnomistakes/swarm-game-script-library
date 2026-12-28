@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.
+#   1. Add choices with add_option(name, weight, cooldown, predicate), change them with set_weight(option_name, weight) and set_predicate(option_name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.
 #   2. Zero external dependencies and zero network calls.
 
 class_name WeightedPool
@@ -29,6 +29,6 @@ func pick_index(weights: Array[float]) -> int:
 	var acc: float = 0.0
 	for i in range(weights.size()):
 		acc += maxf(0.0, weights[i])
-		if acc >= target:
+		if acc >= target and weights[i] > 0.0:
 			return i
 	return weights.size() - 1

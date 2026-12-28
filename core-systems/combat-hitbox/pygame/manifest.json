@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "damage_calculator.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop damage_calculator.py and iframe_timer.py into your project. Smoke test: python3 damage_calculator.py --smoke-test",
+  "setup": "Copy damage_calculator.py, iframe_timer.py into your Python project, `from damage_calculator import DamageType`, or run `python3 damage_calculator.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "GridAstar.cs",
@@ -25,6 +25,6 @@
     "unity",
     "csharp"
   ],
-  "setup": "Drop GridAstar.cs and GridHeuristic.cs into your project.",
+  "setup": "Place GridAstar.cs, GridHeuristic.cs in Assets/Scripts/ and reference `GridAstar` from your C# gameplay scripts.",
   "author": "Swarm No Mistakes"
 }

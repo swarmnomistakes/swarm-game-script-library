@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "bsp_dungeon.js",
@@ -26,6 +26,6 @@
     "map",
     "html5"
   ],
-  "setup": "Use bsp_dungeon.js alongside corridor_carver.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Include via <script> tags or `const { generateRooms } = require('./bsp_dungeon.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

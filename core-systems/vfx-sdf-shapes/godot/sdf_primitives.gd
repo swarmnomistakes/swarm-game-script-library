@@ -14,3 +14,7 @@ static func sd_circle(p: Vector2, r: float) -> float:
 static func sd_box(p: Vector2, half_size: Vector2) -> float:
 	var d: Vector2 = p.abs() - half_size
 	return Vector2(maxf(d.x, 0.0), maxf(d.y, 0.0)).length() + minf(maxf(d.x, d.y), 0.0)
+
+static func rounded_box(p: Vector2, half_size: Vector2, radius: float) -> float:
+	var r: float = maxf(0.0, radius)
+	return sd_box(p, half_size - Vector2(r, r)) - r

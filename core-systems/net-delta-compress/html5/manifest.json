@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "delta_encoder.js",
@@ -26,6 +26,6 @@
     "quantization",
     "html5"
   ],
-  "setup": "Use delta_encoder.js alongside delta_quantize.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Include via <script> tags or `const { REMOVED_KEY } = require('./delta_encoder.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

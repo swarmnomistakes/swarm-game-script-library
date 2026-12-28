@@ -2,10 +2,12 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Define actions with preconditions, effects, and cost, then call plan(start_state, goal_state) to retrieve an ordered plan.
+//   1. Define actions with AddAction(name, cost, preconditions, effects), then call Plan(startState, goalState) to retrieve the lowest-cost plan or PlanWithStatus(startState, goalState) to also read the planning status.
 //   2. Zero external dependencies and zero network calls.
 
+using System;
 using System.Collections.Generic;
+using System.Text;
 
 namespace SwarmGameScriptLibrary
 {
@@ -37,6 +39,18 @@ namespace SwarmGameScriptLibrary
                 if (!state.TryGetValue(kv.Key, out val) || val != kv.Value) count++;
             }
             return count;
+        }
+        public static string Key(Dictionary<string, bool> state)
+        {
+            var keys = new List<string>(state.Keys);
+            keys.Sort(StringComparer.Ordinal);
+            var sb = new StringBuilder();
+            for (int i = 0; i < keys.Count; i++)
+            {
+                string k = keys[i];
+                sb.Append(k.Length).Append(':').Append(k).Append(state[k] ? '1' : '0');
+            }
+            return sb.ToString();
         }
     }
 }

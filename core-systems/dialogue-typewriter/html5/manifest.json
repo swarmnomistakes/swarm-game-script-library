@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "typewriter_reveal.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop typewriter_reveal.js and dialogue_history.js into your project.",
+  "setup": "Include typewriter_reveal.js, dialogue_history.js via <script> tags or `const { TypewriterReveal } = require('./typewriter_reveal.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

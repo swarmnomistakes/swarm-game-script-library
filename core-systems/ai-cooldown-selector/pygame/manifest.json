@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "Python 3.9+ / pygame 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "cooldown_selector.py",
@@ -27,6 +27,6 @@
     "selector",
     "weighted"
   ],
-  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "setup": "Add choices with add(name, weight, cooldown, predicate), change them with set_weight(name, weight) and set_predicate(name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.",
   "author": "Swarm No Mistakes"
 }

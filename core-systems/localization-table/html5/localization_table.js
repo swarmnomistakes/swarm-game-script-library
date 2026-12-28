@@ -12,9 +12,13 @@
     register(locale, map) { this.tables.set(locale, Object.assign({}, map)); }
     t(key, vars = {}) {
       const a = this.tables.get(this.active), f = this.tables.get(this.fallback);
-      let tpl = (a && a[key]) || (f && f[key]) || key;
-      for (const [k, v] of Object.entries(vars)) tpl = tpl.replaceAll("{" + k + "}", String(v));
-      return tpl;
+      const tpl = (a && Object.prototype.hasOwnProperty.call(a, key) ? a[key] : null) ||
+                  (f && Object.prototype.hasOwnProperty.call(f, key) ? f[key] : null) ||
+                  key;
+      const map = vars || {};
+      return String(tpl).replace(/\{([^{}]+)\}/g, (match, k) =>
+        Object.prototype.hasOwnProperty.call(map, k) ? String(map[k]) : match
+      );
     }
   }
   root.SwarmLocalizationTable = LocalizationTable;

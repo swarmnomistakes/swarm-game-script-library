@@ -6,10 +6,16 @@
 
 (function (root) {
   "use strict";
-  function isRtl(code = "") {
-    const n = String(code).toLowerCase().replaceAll("_", "-");
-    return n.startsWith("ar") || n.startsWith("he") || n.startsWith("fa") || n.startsWith("ur");
+  const RTL_LANGS = new Set(["ar", "he", "fa", "ur", "iw", "ps", "sd", "ug", "yi"]);
+  function normalizeLocale(code = "") {
+    return String(code || "").trim().toLowerCase().replaceAll("_", "-");
   }
-  root.SwarmLocaleMeta = { isRtl };
-  if (typeof module !== "undefined" && module.exports) module.exports = { isRtl };
+  function isRtl(code = "") {
+    const norm = normalizeLocale(code);
+    if (!norm) return false;
+    const primary = norm.split("-")[0];
+    return RTL_LANGS.has(primary);
+  }
+  root.SwarmLocaleMeta = { normalizeLocale, isRtl };
+  if (typeof module !== "undefined" && module.exports) module.exports = { normalizeLocale, isRtl };
 })(typeof globalThis !== "undefined" ? globalThis : this);

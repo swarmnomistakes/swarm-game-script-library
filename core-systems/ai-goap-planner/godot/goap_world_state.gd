@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Define actions with preconditions, effects, and cost, then call plan(start_state, goal_state) to retrieve an ordered plan.
+#   1. Define actions with add_action(name, cost, preconditions, effects), then call plan(start_state, goal_state) to retrieve the lowest-cost plan or plan_with_status(start_state, goal_state) to also read the planning status.
 #   2. Zero external dependencies and zero network calls.
 
 class_name GoapWorldState
@@ -26,3 +26,11 @@ static func mismatch_count(state: Dictionary, goal: Dictionary) -> int:
 		if state.get(k) != goal[k]:
 			count += 1
 	return count
+
+static func key(state: Dictionary) -> String:
+	var keys: Array = state.keys()
+	keys.sort_custom(func(a, b): return str(a) < str(b))
+	var parts: Array = []
+	for k in keys:
+		parts.append([k, state[k]])
+	return var_to_str(parts)

@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "mixer_ducking.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop mixer_ducking.py and db_converter.py into your project. Smoke test: python3 mixer_ducking.py --smoke-test",
+  "setup": "Copy mixer_ducking.py, db_converter.py into your Python project, `from mixer_ducking import MixerDucking`, or run `python3 mixer_ducking.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

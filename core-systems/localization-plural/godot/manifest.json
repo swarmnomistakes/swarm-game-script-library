@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "plural_selector.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop plural_selector.gd and locale_meta.gd into your project.",
+  "setup": "Drop plural_selector.gd, locale_meta.gd into your Godot 4 project and reference `PluralSelector` directly (e.g., `var inst = PluralSelector.new()` or static calls on `PluralSelector`).",
   "author": "Swarm No Mistakes"
 }

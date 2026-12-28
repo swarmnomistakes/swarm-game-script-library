@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "lobby_state_manager.py",
@@ -28,6 +28,6 @@
     "ready",
     "sync"
   ],
-  "setup": "Import LobbyStateManager and SessionSyncHook. Headless check: python lobby_state_manager.py --smoke-test.",
+  "setup": "Import LobbyStateManager and SessionSyncHook. Headless check: python lobby_state_manager.py --smoke-test. Each SessionSyncHook generates a unique sender ID automatically; set an explicit unique ID only if you need a stable sender identity.",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "dialogue_runner.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop dialogue_runner.js and dialogue_conditions.js into your project.",
+  "setup": "Include dialogue_runner.js, dialogue_conditions.js via <script> tags or `const { DialogueRunner } = require('./dialogue_runner.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

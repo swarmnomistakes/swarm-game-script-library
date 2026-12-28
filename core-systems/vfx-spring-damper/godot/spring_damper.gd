@@ -11,8 +11,7 @@ class_name SpringDamper
 static func step(current: float, target: float, velocity: float, smooth_time: float, dt: float) -> Vector2:
 	var st: float = maxf(0.0001, smooth_time)
 	var omega: float = 2.0 / st
-	var x: float = omega * dt
-	var exp_term: float = 1.0 / (1.0 + x + 0.48 * x * x + 0.235 * x * x * x)
+	var exp_term: float = exp(-omega * dt)
 	var change: float = current - target
 	var temp: float = (velocity + omega * change) * dt
 	var new_vel: float = (velocity - omega * temp) * exp_term

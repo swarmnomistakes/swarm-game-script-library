@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "beat_scheduler.js",
@@ -29,6 +29,6 @@
     "quantize",
     "scheduler"
   ],
-  "setup": "Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.",
+  "setup": "Register step events with schedule(tick, label) and call poll(currentTime, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.",
   "author": "Swarm No Mistakes"
 }

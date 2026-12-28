@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "input_recorder.gd",
@@ -26,6 +26,6 @@
     "rle",
     "godot"
   ],
-  "setup": "Use input_recorder.gd alongside input_rle.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop input_recorder.gd, input_rle.gd into your Godot 4 project and reference `InputRecorder` directly.",
   "author": "Swarm No Mistakes"
 }

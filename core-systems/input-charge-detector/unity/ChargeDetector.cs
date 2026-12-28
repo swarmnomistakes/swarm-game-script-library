@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Pass normalized stick or d-pad axes into update(x, y, dt) and check consume_charge_release(direction) for specials.
+//   1. Pass normalized stick or d-pad axes into Update(x, y, dt) and check ConsumeChargeRelease(direction) for eight-way charge moves. A brief neutral input preserves an unfinished charge within the configured grace window.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
@@ -12,40 +12,77 @@ namespace SwarmGameScriptLibrary
 {
     public sealed class ChargeDetector
     {
-        private readonly float _requiredHold;
-        private readonly float _releaseWindow;
-        private readonly float _threshold;
+        public float RequiredHold { get; set; }
+        public float ReleaseWindow { get; set; }
+        public float Threshold { get; set; }
+        public float NeutralGrace { get; set; }
         private string _holdDir = "neutral";
         private float _holdTime;
+        private float _neutralElapsed;
         private readonly Dictionary<string, float> _ready = new Dictionary<string, float>();
 
-        public ChargeDetector(float requiredHold = 0.55f, float releaseWindow = 0.2f, float threshold = 0.35f)
+        public ChargeDetector(float requiredHold = 0.55f, float releaseWindow = 0.2f, float threshold = 0.35f, float neutralGrace = 0.08f)
         {
-            _requiredHold = Math.Max(0.05f, requiredHold);
-            _releaseWindow = Math.Max(0.02f, releaseWindow);
-            _threshold = threshold;
+            RequiredHold = Math.Max(0.05f, requiredHold);
+            ReleaseWindow = Math.Max(0.02f, releaseWindow);
+            Threshold = threshold;
+            NeutralGrace = Math.Max(0f, neutralGrace);
         }
 
-        public void Update(float x, float y, float dt)
+        public string Update(float x, float y, float dt)
         {
-            float d = Math.Max(0.0f, dt);
-            string cur = DirectionQuantizer.ToCardinal(x, y, _threshold);
-            if (cur == _holdDir && cur != "neutral") _holdTime += d;
-            else
-            {
-                if (_holdTime >= _requiredHold && _holdDir != "neutral") _ready[_holdDir] = _releaseWindow;
-                _holdDir = cur;
-                _holdTime = cur != "neutral" ? d : 0.0f;
-            }
+            float d = Math.Max(0f, dt);
             var keys = new List<string>(_ready.Keys);
             for (int i = 0; i < keys.Count; i++)
             {
                 string k = keys[i];
                 _ready[k] -= d;
-                if (_ready[k] <= 0.0f) _ready.Remove(k);
+                if (_ready[k] <= 0f) _ready.Remove(k);
             }
+            string cur = DirectionQuantizer.ToSector8(x, y, Threshold);
+            if (cur == "neutral")
+            {
+                if (_holdDir != "neutral")
+                {
+                    if (_holdTime >= RequiredHold)
+                    {
+                        _ready[_holdDir] = ReleaseWindow;
+                        _holdDir = "neutral";
+                        _holdTime = 0f;
+                        _neutralElapsed = 0f;
+                    }
+                    else
+                    {
+                        _neutralElapsed += d;
+                        if (_neutralElapsed > NeutralGrace)
+                        {
+                            _holdDir = "neutral";
+                            _holdTime = 0f;
+                            _neutralElapsed = 0f;
+                        }
+                    }
+                }
+            }
+            else if (cur == _holdDir)
+            {
+                _neutralElapsed = 0f;
+                _holdTime += d;
+            }
+            else
+            {
+                if (_holdDir != "neutral" && _holdTime >= RequiredHold) _ready[_holdDir] = ReleaseWindow;
+                _holdDir = cur;
+                _holdTime = d;
+                _neutralElapsed = 0f;
+            }
+            return cur;
         }
 
-        public bool ConsumeChargeRelease(string direction) { return _ready.Remove(direction); }
+        public bool ConsumeChargeRelease(string direction)
+        {
+            float rem;
+            if (_ready.TryGetValue(direction, out rem) && rem > 0f) { _ready.Remove(direction); return true; }
+            return false;
+        }
     }
 }

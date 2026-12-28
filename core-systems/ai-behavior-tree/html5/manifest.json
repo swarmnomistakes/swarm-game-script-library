@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "behavior_tree_runner.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop behavior_tree_runner.js and ai_blackboard.js into your project.",
+  "setup": "Include behavior_tree_runner.js, ai_blackboard.js via <script> tags or `const { Status } = require('./behavior_tree_runner.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

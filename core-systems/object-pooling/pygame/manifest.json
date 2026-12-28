@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "object_pool.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop object_pool.py and pool_ttl_tracker.py into your project. Smoke test: python3 object_pool.py --smoke-test",
+  "setup": "Copy object_pool.py, pool_ttl_tracker.py into your Python project, `from object_pool import ObjectPool`, or run `python3 object_pool.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

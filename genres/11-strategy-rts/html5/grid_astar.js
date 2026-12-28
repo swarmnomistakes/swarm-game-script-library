@@ -20,9 +20,17 @@
       this.blocked = new Set();
     }
 
+    inBounds(x, y) {
+      return Number.isInteger(x) && Number.isInteger(y) && x >= 0 && y >= 0 && x < this.width && y < this.height;
+    }
+
     setBlocked(x, y, flag) { if (flag) this.blocked.add(keyOf(x, y)); else this.blocked.delete(keyOf(x, y)); }
 
     findPath(start, goal) {
+      if (!start || !goal) return [];
+      if (!this.inBounds(start.x, start.y) || !this.inBounds(goal.x, goal.y)) return [];
+      if (this.blocked.has(keyOf(start.x, start.y)) || this.blocked.has(keyOf(goal.x, goal.y))) return [];
+
       const open = [start];
       const closed = new Set();
       const cameFrom = new Map();
@@ -47,7 +55,7 @@
         closed.add(curK);
         for (let d = 0; d < dirs.length; d += 1) {
           const nx = cur.x + dirs[d][0], ny = cur.y + dirs[d][1], nk = keyOf(nx, ny);
-          if (nx < 0 || ny < 0 || nx >= this.width || ny >= this.height) continue;
+          if (!this.inBounds(nx, ny)) continue;
           if (this.blocked.has(nk) || closed.has(nk)) continue;
           const tg = gScore.get(curK) + 1;
           if (!gScore.has(nk) || tg < gScore.get(nk)) {

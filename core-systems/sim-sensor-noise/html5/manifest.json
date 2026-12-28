@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "sensor_noise.js",
@@ -27,6 +27,6 @@
     "sensor",
     "simulation"
   ],
-  "setup": "Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(value, dt).",
+  "setup": "Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(groundTruth, dt).",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "ambient_layer_fader.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop ambient_layer_fader.py and lfo_modulator.py into your project. Smoke test: python3 ambient_layer_fader.py --smoke-test",
+  "setup": "Copy ambient_layer_fader.py, lfo_modulator.py into your Python project, `from ambient_layer_fader import AmbientLayerFader`, or run `python3 ambient_layer_fader.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

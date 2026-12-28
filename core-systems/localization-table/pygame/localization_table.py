@@ -5,7 +5,10 @@
 # 1. Use localization_table.py alongside locale_formatter.py in your pygame project.
 # 2. Run headless check: python3 localization_table.py --smoke-test
 
+import re
 import sys
+
+_TOKEN_RE = re.compile(r"\{([^{}]+)\}")
 
 
 class LocalizationTable:
@@ -18,14 +21,14 @@ class LocalizationTable:
         self.tables[locale] = dict(mapping)
 
     def translate(self, key, **vars_map):
-        tpl = self.tables.get(self.active, {}).get(key) or self.tables.get(self.fallback, {}).get(key) or key
-        for k, v in vars_map.items():
-            tpl = tpl.replace("{" + k + "}", str(v))
-        return tpl
+        active_tbl = self.tables.get(self.active, {})
+        fallback_tbl = self.tables.get(self.fallback, {})
+        tpl = active_tbl.get(key) or fallback_tbl.get(key) or key
+        return _TOKEN_RE.sub(lambda m: str(vars_map[m.group(1)]) if m.group(1) in vars_map else m.group(0), str(tpl))
 
 
 if __name__ == "__main__" and "--smoke-test" in sys.argv:
     lt = LocalizationTable()
-    lt.register("en", {"hi": "Hello {name}"})
-    assert lt.translate("hi", name="Hero") == "Hello Hero"
+    lt.register("en", {"hi": "{a} {b}"})
+    assert lt.translate("hi", a="{b}", b="B") == "{b} B"
     print("localization_table smoke test ok")

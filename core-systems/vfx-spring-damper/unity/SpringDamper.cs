@@ -13,8 +13,7 @@ public static class SpringDamper
     {
         float st = Mathf.Max(0.0001f, smoothTime);
         float omega = 2f / st;
-        float x = omega * dt;
-        float expTerm = 1f / (1f + x + 0.48f * x * x + 0.235f * x * x * x);
+        float expTerm = Mathf.Exp(-omega * dt);
         float change = current - target;
         float temp = (velocity + omega * change) * dt;
         float newVel = (velocity - omega * temp) * expTerm;

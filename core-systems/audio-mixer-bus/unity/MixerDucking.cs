@@ -15,5 +15,9 @@ public class MixerDucking
 
     public MixerDucking() { CurrentGain = 1f; }
     public void SetDucked(bool ducked, float duckLevel) { targetGain = ducked ? duckLevel : 1f; }
+    public void ProcessSidechain(float inputLevel, float threshold = 0.25f, float duckLevel = 0.35f)
+    {
+        SetDucked(inputLevel >= threshold, duckLevel);
+    }
     public float Tick(float dt) { CurrentGain = Mathf.MoveTowards(CurrentGain, targetGain, speed * dt); return CurrentGain; }
 }

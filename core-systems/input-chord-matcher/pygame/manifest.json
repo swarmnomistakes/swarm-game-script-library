@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "Python 3.9+ / pygame 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "chord_matcher.py",
@@ -29,6 +29,6 @@
     "python",
     "sequence"
   ],
-  "setup": "Register chord or sequence definitions, record button presses via press(token, time), and read matched combo ids.",
+  "setup": "Register chords with register_chord(combo_id, tokens, window, cooldown) or sequences with register_sequence(combo_id, sequence, window, cooldown), then record button presses via press(token, timestamp) and read matched combo ids. Returns the matched combo id or None.",
   "author": "Swarm No Mistakes"
 }

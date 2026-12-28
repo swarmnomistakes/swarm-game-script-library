@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "DialogueRunner.cs",
@@ -25,6 +25,6 @@
     "unity",
     "csharp"
   ],
-  "setup": "Drop DialogueRunner.cs and DialogueConditions.cs into your project.",
+  "setup": "Place DialogueRunner.cs, DialogueConditions.cs in Assets/Scripts/ and reference `DialogueRunner` from your C# gameplay scripts.",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "chord_matcher.gd",
@@ -29,6 +29,6 @@
     "matcher",
     "sequence"
   ],
-  "setup": "Register chord or sequence definitions, record button presses via press(token, time), and read matched combo ids.",
+  "setup": "Register chords with register_chord(combo_id, tokens, window, cooldown) or sequences with register_sequence(combo_id, sequence, window, cooldown), then record button presses via press(token_name, timestamp) and read matched combo ids. Returns an array containing the longest matched combo id, or an empty array when nothing matches.",
   "author": "Swarm No Mistakes"
 }

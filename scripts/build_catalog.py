@@ -91,7 +91,7 @@ CORE_SYSTEMS = [
     ("dsp-beat-scheduler", "Beat Grid Scheduler", "Musical beat grid scheduler converting BPM, swing ratio, and PPQ resolution into lookahead quantized trigger events."),
     ("dsp-limiter-clipper", "Limiter and Soft Clipper", "Peak limiter with attack/release envelope, soft-knee hyperbolic tangent and cubic saturation clippers, and dBFS peak/RMS metering."),
     ("ai-utility-curve", "Utility Curve Evaluator", "Normalized response curve evaluator supporting linear, quadratic, exponential, logistic, inverse, and step curves with compensated multiplicative action scoring."),
-    ("ai-goap-planner", "GOAP Mini Planner", "Deterministic Goal-Oriented Action Planning A* solver finding lowest-cost action sequences from current world flags to desired goal states."),
+    ("ai-goap-planner", "GOAP Mini Planner", "Deterministic Goal-Oriented Action Planning uniform-cost (Dijkstra) solver finding lowest-cost action sequences from current world flags to desired goal states."),
     ("ai-cooldown-selector", "Cooldown Weighted Selector", "Seeded deterministic selector combining dynamic weights, per-option cooldown timers, repeat-decay penalties, and eligibility predicates."),
     ("ai-blackboard-cache", "Blackboard State Cache", "Scoped key-value AI blackboard with per-key TTL expiration, dirty-key change tracking, numeric counters, and plain dictionary snapshot export."),
     ("input-buffer-queue", "Coyote and Input Buffer Queue", "Fixed-window action input buffer paired with coyote-time grace tracking for responsive jump, dash, and attack frame consumption."),

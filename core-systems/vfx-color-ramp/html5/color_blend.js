@@ -10,4 +10,6 @@
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   }
   root.ColorBlend = { luminance };
+  if (typeof module !== "undefined" && module.exports) module.exports = { luminance };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

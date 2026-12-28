@@ -11,10 +11,27 @@
     constructor(factory, prewarm = 0) {
       this.factory = factory;
       this.available = [];
-      for (let i = 0; i < prewarm; i++) this.available.push(factory());
+      this._pooledSet = new Set();
+      for (let i = 0; i < prewarm; i++) {
+        const obj = factory();
+        this.available.push(obj);
+        this._pooledSet.add(obj);
+      }
     }
-    acquire() { return this.available.length > 0 ? this.available.pop() : this.factory(); }
-    release(item) { if (item !== null && item !== undefined) this.available.push(item); }
+    acquire() {
+      if (this.available.length > 0) {
+        const obj = this.available.pop();
+        this._pooledSet.delete(obj);
+        return obj;
+      }
+      return this.factory();
+    }
+    release(item) {
+      if (item === null || item === undefined || this._pooledSet.has(item)) return false;
+      this._pooledSet.add(item);
+      this.available.push(item);
+      return true;
+    }
   }
   root.SwarmObjectPool = ObjectPool;
   if (typeof module !== "undefined" && module.exports) module.exports = { ObjectPool };

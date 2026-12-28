@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "utility_curve.gd",
@@ -29,6 +29,6 @@
     "scoring",
     "utility"
   ],
-  "setup": "Register actions with named considerations and response curves, then call select_best(context) to rank decisions.",
+  "setup": "Register actions with register_action(name, considerations), then call select_best(context) to rank decisions. Curve evaluation uses evaluate(x, kind, slope, exponent, midpoint); the exponential curve is (exp(k * v) - 1) / (exp(k) - 1), with k equal to the greater of 0.01 and slope * 4 and v clamped to [0, 1]. Unknown curve names report an error and return NAN.",
   "author": "Swarm No Mistakes"
 }

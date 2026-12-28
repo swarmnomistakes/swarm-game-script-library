@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "lobby_state_manager.js",
@@ -28,6 +28,6 @@
     "ready",
     "sync"
   ],
-  "setup": "Include lobby_state_manager.js and session_sync_hook.js and connect to your WebSocket or WebRTC transport.",
+  "setup": "Include lobby_state_manager.js and session_sync_hook.js and connect to your WebSocket or WebRTC transport. Each SwarmSessionSyncHook generates a unique sender ID automatically; set an explicit unique ID only if you need a stable sender identity.",
   "author": "Swarm No Mistakes"
 }

@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Register actions with named considerations and response curves, then call select_best(context) to rank decisions.
+//   1. Register actions with RegisterAction(name, considerations), then call SelectBest(context) to rank decisions. Curve evaluation uses Evaluate(x, kind, slope, exponent, midpoint); the exponential curve is (exp(k * v) - 1) / (exp(k) - 1), with k equal to the greater of 0.01 and slope * 4 and v clamped to [0, 1]. Unknown curve names throw ArgumentException.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
@@ -42,6 +42,24 @@ namespace SwarmGameScriptLibrary
                 if (prod <= 0.0) return 0.0;
             }
             return ResponseCurves.Compensate(prod, list.Count);
+        }
+
+        public KeyValuePair<string, double> SelectBest(Dictionary<string, double> context)
+        {
+            var names = new List<string>(_actions.Keys);
+            names.Sort(StringComparer.Ordinal);
+            string bestName = null;
+            double bestScore = -1.0;
+            for (int i = 0; i < names.Count; i++)
+            {
+                double score = ScoreAction(names[i], context);
+                if (score > bestScore)
+                {
+                    bestScore = score;
+                    bestName = names[i];
+                }
+            }
+            return new KeyValuePair<string, double>(bestName, Math.Max(0.0, bestScore));
         }
     }
 }

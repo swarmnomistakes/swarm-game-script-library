@@ -15,4 +15,6 @@
     }
   }
   root.TickSmoother = TickSmoother;
+  if (typeof module !== "undefined" && module.exports) module.exports = { TickSmoother };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

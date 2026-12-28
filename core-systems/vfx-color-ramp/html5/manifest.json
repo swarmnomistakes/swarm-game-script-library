@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "color_ramp.js",
@@ -26,6 +26,6 @@
     "shader",
     "html5"
   ],
-  "setup": "Use color_ramp.js alongside color_blend.js in your html5 project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Include via <script> tags or `const { sampleRamp } = require('./color_ramp.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

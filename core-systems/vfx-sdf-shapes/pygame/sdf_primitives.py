@@ -19,12 +19,17 @@ def sd_box(px, py, bx, by):
     return math.hypot(max(dx, 0.0), max(dy, 0.0)) + min(max(dx, dy), 0.0)
 
 
+def rounded_box(px, py, bx, by, radius=0.0):
+    r = max(0.0, float(radius))
+    return sd_box(px, py, bx - r, by - r) - r
+
+
 def _smoke_test():
     assert abs(sd_circle(3.0, 4.0, 5.0)) < 1e-6
     assert sd_box(0.0, 0.0, 2.0, 2.0) == -2.0
+    assert abs(rounded_box(2.0, 0.0, 2.0, 2.0, 0.5)) < 1e-6
     print("OK: SdfPrimitives smoke test passed")
 
 
-if __name__ == "__main__":
-    if "--smoke-test" in sys.argv:
-        _smoke_test()
+if __name__ == "__main__" and "--smoke-test" in sys.argv:
+    _smoke_test()

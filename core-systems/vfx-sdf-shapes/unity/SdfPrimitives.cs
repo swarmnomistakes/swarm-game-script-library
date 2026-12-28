@@ -18,4 +18,10 @@ public static class SdfPrimitives
         float inside = Mathf.Min(Mathf.Max(d.x, d.y), 0f);
         return outside + inside;
     }
+
+    public static float RoundedBox(Vector2 p, Vector2 halfSize, float radius)
+    {
+        float r = Mathf.Max(0f, radius);
+        return SdBox(p, halfSize - new Vector2(r, r)) - r;
+    }
 }
