@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "cooldown_selector.js",
@@ -27,6 +27,6 @@
     "selector",
     "weighted"
   ],
-  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "setup": "Add choices with add(name, weight, cooldown, predicate), change them with setWeight(name, weight) and setPredicate(name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.",
   "author": "Swarm No Mistakes"
 }

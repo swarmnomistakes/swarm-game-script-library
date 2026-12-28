@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "ambient_layer_fader.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop ambient_layer_fader.js and lfo_modulator.js into your project.",
+  "setup": "Include ambient_layer_fader.js, lfo_modulator.js via <script> tags or `const { AmbientLayerFader } = require('./ambient_layer_fader.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

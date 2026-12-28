@@ -13,4 +13,6 @@
     return packed * Math.max(0.0001, step);
   }
   root.DeltaQuantize = { packFloat, unpackFloat };
+  if (typeof module !== "undefined" && module.exports) module.exports = { packFloat, unpackFloat };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

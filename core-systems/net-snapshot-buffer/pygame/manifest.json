@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "snapshot_buffer.py",
@@ -28,6 +28,6 @@
     "sync",
     "pygame"
   ],
-  "setup": "Use snapshot_buffer.py alongside snapshot_lerp.py in your pygame project. Run headless check: python3 snapshot_buffer.py --smoke-test",
+  "setup": "Copy snapshot_buffer.py, snapshot_lerp.py into your Python project, `from snapshot_buffer import SnapshotBuffer`, or run `python3 snapshot_buffer.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

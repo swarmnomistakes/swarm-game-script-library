@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "pid_controller.js",
@@ -29,6 +29,6 @@
     "robotics",
     "simulation"
   ],
-  "setup": "Configure Kp, Ki, Kd gains and output limits, then call update(setpoint, measurement, dt) each fixed tick.",
+  "setup": "Configure Kp, Ki, Kd gains, output limits, and optional setpoint ramping, then call update(setpoint, measurement, dt) each fixed tick. Call reset() to restore the initial state.",
   "author": "Swarm No Mistakes"
 }

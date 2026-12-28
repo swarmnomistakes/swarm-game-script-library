@@ -10,11 +10,12 @@ public static class DialogueConditions
 {
     public static bool Matches(Dictionary<string, bool> required, Dictionary<string, bool> flags)
     {
+        if (required == null || required.Count == 0) return true;
+        if (flags == null) return false;
         foreach (KeyValuePair<string, bool> kv in required)
         {
-            bool val = false;
-            flags.TryGetValue(kv.Key, out val);
-            if (val != kv.Value) return false;
+            bool val;
+            if (!flags.TryGetValue(kv.Key, out val) || val != kv.Value) return false;
         }
         return true;
     }

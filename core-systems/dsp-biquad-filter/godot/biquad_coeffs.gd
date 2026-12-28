@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Configure filter type, cutoff Hz, Q, and sample rate, then pass PCM samples through process(sample).
+#   1. Configure the filter with configure(mode, cutoff_hz, q, sample_rate), then pass PCM samples through process(x).
 #   2. Zero external dependencies and zero network calls.
 
 class_name BiquadCoeffs

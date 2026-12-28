@@ -14,4 +14,6 @@
     return multiplier / Math.max(1, serverTickRate);
   }
   root.SnapshotLerp = { lerpScalar, interpDelay };
+  if (typeof module !== "undefined" && module.exports) module.exports = { lerpScalar, interpDelay };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

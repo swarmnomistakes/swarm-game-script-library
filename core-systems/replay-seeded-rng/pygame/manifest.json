@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "seeded_rng.py",
@@ -28,6 +28,6 @@
     "seed",
     "pygame"
   ],
-  "setup": "Use seeded_rng.py alongside rng_state.py in your pygame project. Run headless check: python3 seeded_rng.py --smoke-test",
+  "setup": "Copy seeded_rng.py, rng_state.py into your Python project, `from seeded_rng import SeededRng`, or run `python3 seeded_rng.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

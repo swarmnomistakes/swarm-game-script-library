@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "snapshot_buffer.gd",
@@ -26,6 +26,6 @@
     "sync",
     "godot"
   ],
-  "setup": "Use snapshot_buffer.gd alongside snapshot_lerp.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop snapshot_buffer.gd, snapshot_lerp.gd into your Godot 4 project and reference `SnapshotBuffer` directly.",
   "author": "Swarm No Mistakes"
 }

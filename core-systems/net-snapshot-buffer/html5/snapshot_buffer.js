@@ -13,7 +13,20 @@
       this.items = [];
     }
     push(time, x, y) {
-      this.items.push({ t: time, x, y });
+      let inserted = false;
+      for (let i = 0; i < this.items.length; i++) {
+        if (this.items[i].t === time) {
+          this.items[i] = { t: time, x, y };
+          inserted = true;
+          break;
+        }
+        if (time < this.items[i].t) {
+          this.items.splice(i, 0, { t: time, x, y });
+          inserted = true;
+          break;
+        }
+      }
+      if (!inserted) this.items.push({ t: time, x, y });
       while (this.items.length > this.capacity) this.items.shift();
     }
     sample(renderTime) {
@@ -22,10 +35,11 @@
       const last = this.items[this.items.length - 1];
       if (renderTime >= last.t) return { x: last.x, y: last.y };
       for (let i = 0; i < this.items.length - 1; i++) {
-        const a = this.items[i];
-        const b = this.items[i + 1];
+        const a = this.items[i], b = this.items[i + 1];
         if (renderTime >= a.t && renderTime <= b.t) {
-          const alpha = (renderTime - a.t) / Math.max(0.0001, b.t - a.t);
+          const span = b.t - a.t;
+          if (span === 0) return { x: b.x, y: b.y };
+          const alpha = (renderTime - a.t) / span;
           return { x: a.x + (b.x - a.x) * alpha, y: a.y + (b.y - a.y) * alpha };
         }
       }
@@ -33,4 +47,5 @@
     }
   }
   root.SnapshotBuffer = SnapshotBuffer;
+  if (typeof module !== "undefined" && module.exports) module.exports = { SnapshotBuffer };
 })(typeof globalThis !== "undefined" ? globalThis : window);

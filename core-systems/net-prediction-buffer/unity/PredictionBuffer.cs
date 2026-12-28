@@ -5,6 +5,7 @@
 // 1. Use PredictionBuffer.cs alongside ReconcileHelper.cs in your unity project.
 // 2. Headless-friendly logic with zero external network calls or dependencies.
 
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -23,17 +24,11 @@ public class PredictionBuffer<TInput, TState>
         _entries[tick] = (input, state);
         int cutoff = tick - MaxHistory;
         var stale = new List<int>();
-        foreach (int key in _entries.Keys)
+        foreach (int k in _entries.Keys)
         {
-            if (key < cutoff)
-            {
-                stale.Add(key);
-            }
+            if (k < cutoff) stale.Add(k);
         }
-        for (int i = 0; i < stale.Count; i++)
-        {
-            _entries.Remove(stale[i]);
-        }
+        for (int i = 0; i < stale.Count; i++) _entries.Remove(stale[i]);
     }
 
     public bool TryGet(int tick, out TInput input, out TState state)
@@ -47,5 +42,40 @@ public class PredictionBuffer<TInput, TState>
         input = default(TInput);
         state = default(TState);
         return false;
+    }
+
+    public List<(int Tick, TInput Input)> PendingAfter(int ackTick)
+    {
+        var ticks = new List<int>();
+        foreach (int k in _entries.Keys)
+        {
+            if (k > ackTick) ticks.Add(k);
+        }
+        ticks.Sort();
+        var pending = new List<(int, TInput)>();
+        for (int i = 0; i < ticks.Count; i++)
+        {
+            int t = ticks[i];
+            pending.Add((t, _entries[t].Input));
+        }
+        return pending;
+    }
+
+    public TState Reconcile(int ackTick, TState authoritativeState, Func<TState, TInput, TState> simulateStep)
+    {
+        var acknowledged = new List<int>();
+        foreach (int k in _entries.Keys)
+        {
+            if (k <= ackTick) acknowledged.Add(k);
+        }
+        for (int i = 0; i < acknowledged.Count; i++) _entries.Remove(acknowledged[i]);
+        var pending = PendingAfter(ackTick);
+        TState state = authoritativeState;
+        for (int i = 0; i < pending.Count; i++)
+        {
+            state = simulateStep(state, pending[i].Input);
+            _entries[pending[i].Tick] = (pending[i].Input, state);
+        }
+        return state;
     }
 }

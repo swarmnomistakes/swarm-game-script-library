@@ -21,4 +21,6 @@
     );
   }
   root.CaveRules = { smoothPass };
+  if (typeof module !== "undefined" && module.exports) module.exports = { smoothPass };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

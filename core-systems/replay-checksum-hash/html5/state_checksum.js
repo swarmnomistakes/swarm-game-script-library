@@ -16,4 +16,6 @@
     return h >>> 0;
   }
   root.StateChecksum = { fnv1a32 };
+  if (typeof module !== "undefined" && module.exports) module.exports = { fnv1a32 };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

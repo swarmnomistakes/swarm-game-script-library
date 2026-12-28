@@ -25,4 +25,6 @@
     return stops[stops.length - 1].rgb;
   }
   root.ColorRamp = { sampleRamp };
+  if (typeof module !== "undefined" && module.exports) module.exports = { sampleRamp };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

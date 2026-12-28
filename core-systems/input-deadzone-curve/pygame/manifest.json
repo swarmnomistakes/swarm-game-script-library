@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "Python 3.9+ / pygame 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "deadzone_curve.py",
@@ -29,6 +29,6 @@
     "python",
     "stick"
   ],
-  "setup": "Configure inner/outer deadzone and exponent, then pass raw (x, y) stick coordinates into process(x, y, dt).",
+  "setup": "Configure inner/outer deadzone, exponent, and radial or axial mode, then pass raw stick coordinates into process(raw_x, raw_y, dt).",
   "author": "Swarm No Mistakes"
 }

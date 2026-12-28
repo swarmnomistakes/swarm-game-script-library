@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.
+#   1. Register step events with schedule(tick, label) and call poll(current_time, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.
 #   2. Zero external dependencies and zero network calls.
 
 class_name TempoGrid
@@ -14,11 +14,16 @@ var beats_per_bar: int = 4
 var swing: float = 0.0
 
 func seconds_per_tick() -> float:
-	return (60.0 / maxf(20.0, bpm)) / float(max(1, ppq))
+	return (60.0 / maxf(20.0, bpm)) / float(maxi(1, ppq))
 
 func tick_to_seconds(tick: int) -> float:
-	var base: float = float(tick) * seconds_per_tick()
-	var half_beat: float = float(ppq) * 0.5
-	if swing > 0.0 and absf(fmod(float(tick), float(ppq)) - half_beat) < 0.001:
-		base += swing * half_beat * seconds_per_tick()
-	return base
+	var t: float = float(tick)
+	var beat_sec: float = 60.0 / maxf(20.0, bpm)
+	var p: float = float(maxi(1, ppq))
+	var beat_idx: float = floor(t / p)
+	var frac: float = (t - beat_idx * p) / p
+	var sw: float = clampf(swing, 0.0, 0.5)
+	var swung_frac: float = frac
+	if sw > 0.0:
+		swung_frac = frac * (1.0 + sw) if frac <= 0.5 else 0.5 * (1.0 + sw) + (frac - 0.5) * (1.0 - sw)
+	return (beat_idx + swung_frac) * beat_sec

@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "localization_table.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop localization_table.js and locale_formatter.js into your project.",
+  "setup": "Include localization_table.js, locale_formatter.js via <script> tags or `const { LocalizationTable } = require('./localization_table.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

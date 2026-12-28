@@ -9,6 +9,10 @@ extends RefCounted
 class_name GridAstar
 
 static func find_path(start: Vector2i, goal: Vector2i, width: int, height: int, blocked: Dictionary) -> Array[Vector2i]:
+	if width <= 0 or height <= 0:
+		return []
+	if GridHeuristic.is_blocked(start, width, height, blocked) or GridHeuristic.is_blocked(goal, width, height, blocked):
+		return []
 	var open_set: Array[Vector2i] = [start]
 	var came_from: Dictionary = {}
 	var g_score: Dictionary = {start: 0}
@@ -20,20 +24,22 @@ static func find_path(start: Vector2i, goal: Vector2i, width: int, height: int, 
 			if f < best_f:
 				best_f = f
 				best_idx = i
-		var current: Vector2i = open_set.pop_at(best_idx)
+		var current: Vector2i = open_set[best_idx]
+		open_set.remove_at(best_idx)
 		if current == goal:
 			var path: Array[Vector2i] = [current]
 			while came_from.has(current):
 				current = came_from[current]
-				path.push_front(current)
+				path.append(current)
+			path.reverse()
 			return path
 		for n in GridHeuristic.neighbors4(current, width, height):
-			if blocked.has(n):
+			if GridHeuristic.is_blocked(n, width, height, blocked):
 				continue
-			var tent: int = int(g_score.get(current, 999999)) + 1
-			if tent < int(g_score.get(n, 999999)):
+			var tentative_g: int = int(g_score[current]) + 1
+			if tentative_g < int(g_score.get(n, 999999)):
 				came_from[n] = current
-				g_score[n] = tent
+				g_score[n] = tentative_g
 				if not open_set.has(n):
 					open_set.append(n)
 	return []

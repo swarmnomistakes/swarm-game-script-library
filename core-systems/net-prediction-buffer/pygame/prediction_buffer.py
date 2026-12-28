@@ -23,19 +23,30 @@ class PredictionBuffer:
     def pending_after(self, ack_tick):
         return [
             (t, self.entries[t][0])
-            for t in sorted(k for k in self.entries if k > ack_tick)
+            for t in sorted(self.entries.keys())
+            if t > int(ack_tick)
         ]
+
+    def reconcile(self, ack_tick, authoritative_state, simulate_step):
+        ack = int(ack_tick)
+        for k in [t for t in self.entries if t <= ack]:
+            del self.entries[k]
+        state = authoritative_state
+        for t, inp in self.pending_after(ack):
+            state = simulate_step(state, inp)
+            self.entries[t] = (inp, state)
+        return state
 
 
 def _smoke_test():
-    pb = PredictionBuffer(10)
-    for t in range(1, 5):
-        pb.record(t, {"dx": t}, {"x": t * 2})
-    pend = pb.pending_after(2)
-    assert [p[0] for p in pend] == [3, 4]
+    buf = PredictionBuffer(16)
+    buf.record(1, 2, 2)
+    buf.record(2, 3, 5)
+    buf.record(3, 4, 9)
+    final_state = buf.reconcile(1, 10, lambda s, inp: s + inp)
+    assert final_state == 17 and 1 not in buf.entries
     print("OK: PredictionBuffer smoke test passed")
 
 
-if __name__ == "__main__":
-    if "--smoke-test" in sys.argv:
-        _smoke_test()
+if __name__ == "__main__" and "--smoke-test" in sys.argv:
+    _smoke_test()

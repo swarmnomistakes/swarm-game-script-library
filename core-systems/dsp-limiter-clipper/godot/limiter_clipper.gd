@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Configure ceiling dBFS and attack/release ms, then process mono samples or float buffers through process(sample).
+#   1. Configure the ceiling and attack/release times, select tanh or cubic clipping, then pass each mono sample through process(sample).
 #   2. Zero external dependencies and zero network calls.
 
 class_name LimiterClipper
@@ -13,6 +13,7 @@ var attack_coeff: float = 0.9
 var release_coeff: float = 0.999
 var drive: float = 1.0
 var soft_clip: bool = true
+var clip_mode: String = "tanh"
 var envelope: float = 0.0
 
 func configure(sample_rate: float, ceiling_db: float, attack_ms: float, release_ms: float) -> void:
@@ -23,7 +24,7 @@ func configure(sample_rate: float, ceiling_db: float, attack_ms: float, release_
 func process(sample: float) -> float:
 	var x: float = sample * drive
 	if soft_clip:
-		x = GainMath.soft_clip_tanh(x, 1.0)
+		x = GainMath.soft_clip_cubic(x, 1.0) if clip_mode == "cubic" else GainMath.soft_clip_tanh(x, 1.0)
 	var mag: float = absf(x)
 	var c: float = attack_coeff if mag > envelope else release_coeff
 	envelope = c * envelope + (1.0 - c) * mag

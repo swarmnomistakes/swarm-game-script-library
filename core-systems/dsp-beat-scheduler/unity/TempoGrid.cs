@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.
+//   1. Register step events with Schedule(tick, label) and call Poll(currentTime, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
@@ -28,13 +28,18 @@ namespace SwarmGameScriptLibrary
 
         public double TickToSeconds(int tick)
         {
-            double baseTime = tick * SecondsPerTick();
-            double halfBeat = Ppq * 0.5;
-            if (Swing > 0.0 && Math.Abs((tick % Ppq) - halfBeat) < 1e-6)
+            double beatSec = 60.0 / Bpm;
+            double beatIdx = Math.Floor((double)tick / Ppq);
+            double frac = (tick - beatIdx * Ppq) / Ppq;
+            double sw = Math.Max(0.0, Math.Min(0.5, Swing));
+            double swungFrac = frac;
+            if (sw > 0.0)
             {
-                baseTime += Swing * halfBeat * SecondsPerTick();
+                swungFrac = frac <= 0.5
+                    ? frac * (1.0 + sw)
+                    : 0.5 * (1.0 + sw) + (frac - 0.5) * (1.0 - sw);
             }
-            return baseTime;
+            return (beatIdx + swungFrac) * beatSec;
         }
     }
 }

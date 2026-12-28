@@ -4,6 +4,16 @@
 # Setup:
 # 1. Companion module for plural_selector.py.
 
+RTL_LANGS = {"ar", "he", "fa", "ur", "iw", "ps", "sd", "ug", "yi"}
+
+
+def normalize_locale(locale_code):
+    return (locale_code or "").strip().lower().replace("_", "-")
+
+
 def is_rtl(locale_code):
-    norm = (locale_code or "").lower().replace("_", "-")
-    return norm.startswith(("ar", "he", "fa", "ur"))
+    norm = normalize_locale(locale_code)
+    if not norm:
+        return False
+    primary = norm.split("-", 1)[0]
+    return primary in RTL_LANGS

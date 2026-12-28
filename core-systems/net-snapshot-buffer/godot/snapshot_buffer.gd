@@ -15,7 +15,19 @@ func _init(max_items: int = 32) -> void:
 	capacity = max(2, max_items)
 
 func push(tick_time: float, pos: Vector2) -> void:
-	_items.append({"t": tick_time, "pos": pos})
+	var inserted: bool = false
+	for i in range(_items.size()):
+		var t: float = float(_items[i]["t"])
+		if t == tick_time:
+			_items[i] = {"t": tick_time, "pos": pos}
+			inserted = true
+			break
+		elif tick_time < t:
+			_items.insert(i, {"t": tick_time, "pos": pos})
+			inserted = true
+			break
+	if not inserted:
+		_items.append({"t": tick_time, "pos": pos})
 	while _items.size() > capacity:
 		_items.pop_front()
 

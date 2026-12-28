@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "spring_damper.gd",
@@ -26,6 +26,6 @@
     "motion",
     "godot"
   ],
-  "setup": "Use spring_damper.gd alongside spring_vec2.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop spring_damper.gd, spring_vec2.gd into your Godot 4 project and reference `SpringDamper` directly.",
   "author": "Swarm No Mistakes"
 }

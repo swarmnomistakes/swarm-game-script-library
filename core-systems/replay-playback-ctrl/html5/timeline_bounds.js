@@ -11,4 +11,6 @@
     return Math.max(0, Math.min(total - 1, frame));
   }
   root.TimelineBounds = { clampFrame };
+  if (typeof module !== "undefined" && module.exports) module.exports = { clampFrame };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

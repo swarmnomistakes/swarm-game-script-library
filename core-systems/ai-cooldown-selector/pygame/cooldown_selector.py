@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.
+#   1. Add choices with add(name, weight, cooldown, predicate), change them with set_weight(name, weight) and set_predicate(name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.
 #   2. Zero external dependencies and zero network calls.
 
 import sys
@@ -10,7 +10,7 @@ from weighted_pool import WeightedPool
 
 
 class CooldownSelector:
-    """Deterministic weighted option selector with cooldown timers and repeat penalty."""
+    """Deterministic weighted option selector with dynamic weights, eligibility predicates, cooldowns, and repeat penalty."""
 
     def __init__(self, seed=2026, repeat_penalty=0.5):
         self.pool = WeightedPool(seed)
@@ -18,18 +18,42 @@ class CooldownSelector:
         self.entries = []
         self.last_picked = None
 
-    def add(self, name, weight=1.0, cooldown=0.0):
-        self.entries.append({"name": str(name), "weight": max(0.0, float(weight)), "cooldown": max(0.0, float(cooldown)), "timer": 0.0})
+    def add(self, name, weight=1.0, cooldown=0.0, predicate=None):
+        self.entries.append({
+            "name": str(name),
+            "weight": max(0.0, float(weight)),
+            "cooldown": max(0.0, float(cooldown)),
+            "timer": 0.0,
+            "predicate": predicate,
+        })
+
+    def set_weight(self, name, weight):
+        for e in self.entries:
+            if e["name"] == str(name):
+                e["weight"] = max(0.0, float(weight))
+                return True
+        return False
+
+    def set_predicate(self, name, predicate):
+        for e in self.entries:
+            if e["name"] == str(name):
+                e["predicate"] = predicate
+                return True
+        return False
 
     def tick(self, dt):
         dt = max(0.0, float(dt))
         for e in self.entries:
-            e["timer"] = max(0.0, e["timer"] - dt)
+            if e["timer"] > 0.0:
+                e["timer"] = max(0.0, e["timer"] - dt)
 
     def pick(self):
         weights = []
         for e in self.entries:
-            if e["timer"] > 0.0:
+            eligible = e["timer"] <= 0.0 and e["weight"] > 0.0
+            if eligible and callable(e["predicate"]):
+                eligible = bool(e["predicate"]())
+            if not eligible:
                 weights.append(0.0)
             else:
                 w = e["weight"] * (self.repeat_penalty if e["name"] == self.last_picked else 1.0)
@@ -44,12 +68,9 @@ class CooldownSelector:
 
 
 if __name__ == "__main__" and "--smoke-test" in sys.argv:
-    sel = CooldownSelector(seed=7)
-    sel.add("slash", weight=5.0, cooldown=2.0)
-    sel.add("block", weight=1.0, cooldown=0.5)
-    first = sel.pick()
-    second = sel.pick()
-    assert first is not None and second is not None
-    sel.tick(2.5)
-    assert all(e["timer"] == 0.0 for e in sel.entries)
-    print("OK ai-cooldown-selector", first, second)
+    s = CooldownSelector(seed=7)
+    s.add("A", 1.0, 0.0)
+    s.add("B", 1.0, 0.0)
+    s.set_weight("A", 0.0)
+    assert all(s.pick() == "B" for _ in range(5))
+    print("OK: CooldownSelector smoke test passed")

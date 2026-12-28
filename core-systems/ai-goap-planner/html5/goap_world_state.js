@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Define actions with preconditions, effects, and cost, then call plan(start_state, goal_state) to retrieve an ordered plan.
+//   1. Define actions with addAction(name, cost, preconditions, effects), then call plan(startState, goalState) to retrieve the lowest-cost plan or planWithStatus(startState, goalState) to also read the planning status.
 //   2. Zero external dependencies and zero network calls.
 
 (function (root) {

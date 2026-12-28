@@ -4,8 +4,11 @@
 # Setup:
 # 1. Companion module for localization_table.py.
 
+import re
+
+_TOKEN_RE = re.compile(r"\{([^{}]+)\}")
+
+
 def format_tokens(template, values):
-    out = str(template)
-    for k, v in (values or {}).items():
-        out = out.replace("{" + k + "}", str(v))
-    return out
+    vals = values or {}
+    return _TOKEN_RE.sub(lambda m: str(vals[m.group(1)]) if m.group(1) in vals else m.group(0), str(template))

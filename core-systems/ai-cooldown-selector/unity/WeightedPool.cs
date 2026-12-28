@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.
+//   1. Add choices with Add(name, weight, cooldown, predicate), change them with SetWeight(name, weight) and SetPredicate(name, predicate), call Tick(dt) each frame, and call Pick() to choose an eligible action.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
@@ -32,7 +32,7 @@ namespace SwarmGameScriptLibrary
             for (int i = 0; i < weights.Count; i++)
             {
                 acc += Math.Max(0.0, weights[i]);
-                if (acc >= target) return i;
+                if (acc >= target && weights[i] > 0.0) return i;
             }
             return weights.Count - 1;
         }

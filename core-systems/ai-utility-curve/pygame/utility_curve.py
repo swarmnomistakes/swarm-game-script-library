@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Register actions with named considerations and response curves, then call select_best(context) to rank decisions.
+#   1. Register actions with register_action(name, considerations), then call select_best(context) to rank decisions. Curve evaluation uses evaluate(x, kind, slope, exponent, midpoint); the exponential curve is (exp(k * v) - 1) / (exp(k) - 1), with k equal to the greater of 0.01 and slope * 4 and v clamped to [0, 1]. Unknown curve names raise ValueError.
 #   2. Zero external dependencies and zero network calls.
 
 import sys

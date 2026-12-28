@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(value, dt).
+#   1. Instantiate with a fixed seed and noise profile, then pass ground-truth readings into sample(ground_truth, dt).
 #   2. Zero external dependencies and zero network calls.
 
 import sys

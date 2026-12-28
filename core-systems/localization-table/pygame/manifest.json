@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "localization_table.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop localization_table.py and locale_formatter.py into your project. Smoke test: python3 localization_table.py --smoke-test",
+  "setup": "Copy localization_table.py, locale_formatter.py into your Python project, `from localization_table import LocalizationTable`, or run `python3 localization_table.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

@@ -10,9 +10,9 @@ import sys
 
 
 def lattice(ix, iy, seed):
-    h = (ix * 374761393 + iy * 668265263 + seed * 1442695041) & 0xFFFFFFFF
-    h = ((h ^ (h >> 13)) * 1274126177) & 0x7FFFFFFF
-    return h / 2147483647.0
+    h = (int(ix) * 374761393 + int(iy) * 668265263 + int(seed) * 1442695041) & 0xFFFFFFFF
+    h = (((h ^ (h >> 13)) * 1274126177) & 0xFFFFFFFF)
+    return (h & 0x7FFFFFFF) / 2147483647.0
 
 
 def sample_2d(x, y, seed=1):
@@ -20,15 +20,16 @@ def sample_2d(x, y, seed=1):
     fx, fy = x - ix, y - iy
     u = fx * fx * (3.0 - 2.0 * fx)
     v = fy * fy * (3.0 - 2.0 * fy)
-    a = lattice(ix, iy, seed) * (1 - u) + lattice(ix + 1, iy, seed) * u
-    b = lattice(ix, iy + 1, seed) * (1 - u) + lattice(ix + 1, iy + 1, seed) * u
-    return a * (1 - v) + b * v
+    a = lattice(ix, iy, seed) * (1.0 - u) + lattice(ix + 1, iy, seed) * u
+    b = lattice(ix, iy + 1, seed) * (1.0 - u) + lattice(ix + 1, iy + 1, seed) * u
+    return a * (1.0 - v) + b * v
 
 
 def fbm(x, y, octaves=4, seed=1):
-    total = amp = norm = 0.0
+    total = 0.0
     amp = 0.5
     freq = 1.0
+    norm = 0.0
     for _ in range(octaves):
         total += sample_2d(x * freq, y * freq, seed) * amp
         norm += amp
@@ -37,12 +38,7 @@ def fbm(x, y, octaves=4, seed=1):
     return total / max(0.0001, norm)
 
 
-def _smoke_test():
-    val = fbm(1.5, 2.25, 4, 9)
-    assert 0.0 <= val <= 1.0
+if __name__ == "__main__" and "--smoke-test" in sys.argv:
+    v = fbm(2.0, 0.0, 4, 1)
+    assert 0.0 <= v <= 1.0
     print("OK: HeightmapNoise smoke test passed")
-
-
-if __name__ == "__main__":
-    if "--smoke-test" in sys.argv:
-        _smoke_test()

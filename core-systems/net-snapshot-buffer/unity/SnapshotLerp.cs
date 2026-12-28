@@ -21,7 +21,9 @@ public static class SnapshotLerp
             var b = items[i + 1];
             if (renderTime >= a.Time && renderTime <= b.Time)
             {
-                float alpha = (renderTime - a.Time) / Mathf.Max(0.0001f, b.Time - a.Time);
+                float span = b.Time - a.Time;
+                if (span == 0f) return b.Pos;
+                float alpha = (renderTime - a.Time) / span;
                 return Vector2.Lerp(a.Pos, b.Pos, alpha);
             }
         }

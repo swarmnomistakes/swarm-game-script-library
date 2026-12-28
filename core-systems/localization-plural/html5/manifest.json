@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "plural_selector.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop plural_selector.js and locale_meta.js into your project.",
+  "setup": "Include plural_selector.js, locale_meta.js via <script> tags or `const { pickPlural } = require('./plural_selector.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

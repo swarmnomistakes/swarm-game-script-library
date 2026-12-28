@@ -9,3 +9,9 @@ class_name ReconcileHelper
 
 static func needs_correction(predicted: Vector2, authoritative: Vector2, tol: float = 0.05) -> bool:
 	return predicted.distance_to(authoritative) > tol
+
+static func replay_inputs(authoritative_state: Variant, pending_inputs: Array, simulate_step: Callable) -> Variant:
+	var state: Variant = authoritative_state
+	for item in pending_inputs:
+		state = simulate_step.call(state, item["input"])
+	return state

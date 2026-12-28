@@ -12,4 +12,6 @@
     return d2 * (1 - h) + d1 * h - kk * h * (1 - h);
   }
   root.SdfOps = { smoothUnion };
+  if (typeof module !== "undefined" && module.exports) module.exports = { smoothUnion };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

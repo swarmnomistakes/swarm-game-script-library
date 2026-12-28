@@ -15,4 +15,6 @@
     return n1 * (x -= 2.625 / d1) * x + 0.984375;
   }
   root.BounceCurves = { outBounce };
+  if (typeof module !== "undefined" && module.exports) module.exports = { outBounce };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

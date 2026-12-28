@@ -21,9 +21,14 @@ func acquire() -> Variant:
 		return _available.pop_back()
 	return _factory.call() if _factory.is_valid() else null
 
-func release(item: Variant) -> void:
-	if item != null:
-		_available.append(item)
+func release(item: Variant) -> bool:
+	if item == null:
+		return false
+	for existing in _available:
+		if is_same(existing, item):
+			return false
+	_available.append(item)
+	return true
 
 func available_count() -> int:
 	return _available.size()

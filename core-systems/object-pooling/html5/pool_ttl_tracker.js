@@ -7,13 +7,27 @@
 (function (root) {
   "use strict";
   class PoolTtlTracker {
-    constructor() { this.ttls = new Map(); }
-    track(id, sec) { this.ttls.set(id, sec); }
-    tick(dt) {
+    constructor() {
+      this.ttls = new Map();
+      this.refs = new Map();
+    }
+    track(id, sec, itemRef = null) {
+      this.ttls.set(id, sec);
+      if (itemRef !== null && itemRef !== undefined) this.refs.set(id, itemRef);
+    }
+    tick(dt, pool = null) {
       const expired = [];
-      for (const [k, v] of this.ttls.entries()) {
-        if (v - dt <= 0) { expired.push(k); this.ttls.delete(k); }
-        else this.ttls.set(k, v - dt);
+      for (const [k, v] of Array.from(this.ttls.entries())) {
+        if (v - dt <= 0) {
+          expired.push(k);
+          if (pool && typeof pool.release === "function" && this.refs.has(k)) {
+            pool.release(this.refs.get(k));
+          }
+          this.ttls.delete(k);
+          this.refs.delete(k);
+        } else {
+          this.ttls.set(k, v - dt);
+        }
       }
       return expired;
     }

@@ -3,7 +3,7 @@
 #
 # Setup:
 #   1. Attach crafting_system.gd to a workbench or player Node.
-#   2. Call register_recipe() and craft(recipe_id, resource_bag).
+#   2. Call register_recipe(recipe_id, ingredients, output_id, output_qty) and craft(recipe_id, resource_bag).
 
 class_name SwarmCraftingSystem
 extends Node

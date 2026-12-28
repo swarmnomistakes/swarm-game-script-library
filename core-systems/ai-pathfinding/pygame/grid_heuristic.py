@@ -6,3 +6,17 @@
 
 def manhattan(a, b):
     return abs(a[0] - b[0]) + abs(a[1] - b[1])
+
+
+def in_bounds(pos, width, height):
+    return 0 <= pos[0] < width and 0 <= pos[1] < height
+
+
+def is_blocked(pos, width, height, blocked=None):
+    if not in_bounds(pos, width, height):
+        return True
+    return pos in (blocked or ())
+
+
+def is_walkable(pos, width, height, blocked=None):
+    return not is_blocked(pos, width, height, blocked)

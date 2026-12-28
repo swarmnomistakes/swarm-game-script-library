@@ -2,14 +2,14 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Configure inner/outer deadzone and exponent, then pass raw (x, y) stick coordinates into process(x, y, dt).
+#   1. Configure inner/outer deadzone, exponent, and radial or axial mode, then pass raw stick coordinates into process(raw_x, raw_y, dt).
 #   2. Zero external dependencies and zero network calls.
 
 import math
 
 
 class StickMath:
-    """Radial deadzone remapping and response-exponent curve utilities."""
+    """Radial and axial deadzone remapping and response-exponent curve utilities."""
 
     @staticmethod
     def apply_radial_deadzone(x, y, inner=0.15, outer=0.95):
@@ -19,6 +19,17 @@ class StickMath:
         span = max(1e-6, outer - inner)
         norm = min(1.0, (mag - inner) / span)
         return ((x / mag) * norm, (y / mag) * norm)
+
+    @staticmethod
+    def apply_axial_deadzone(x, y, inner=0.15, outer=0.95):
+        span = max(1e-6, outer - inner)
+        def axis(v):
+            av = abs(float(v))
+            if av <= inner or av <= 1e-9:
+                return 0.0
+            norm = min(1.0, (av - inner) / span)
+            return math.copysign(norm, v)
+        return (axis(x), axis(y))
 
     @staticmethod
     def apply_exponent(x, y, exponent=1.5):

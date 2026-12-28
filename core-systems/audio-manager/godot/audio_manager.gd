@@ -15,11 +15,16 @@ extends Node
 var _sfx_players: Array[AudioStreamPlayer] = []
 var _sfx_index: int = 0
 var _music_player: AudioStreamPlayer
+var _music_player_alt: AudioStreamPlayer
+var _crossfade_tween: Tween
 
 func _ready() -> void:
 	_music_player = AudioStreamPlayer.new()
 	_music_player.bus = _safe_bus(music_bus)
 	add_child(_music_player)
+	_music_player_alt = AudioStreamPlayer.new()
+	_music_player_alt.bus = _safe_bus(music_bus)
+	add_child(_music_player_alt)
 	for i in range(maxi(1, sfx_pool_size)):
 		var player := AudioStreamPlayer.new()
 		player.bus = _safe_bus(sfx_bus)
@@ -39,15 +44,35 @@ func play_sfx(stream: AudioStream, volume_db: float = 0.0, pitch_jitter: float =
 	player.pitch_scale = 1.0 + randf_range(-pitch_jitter, pitch_jitter)
 	player.play()
 
-func play_music(stream: AudioStream, volume_db: float = -4.0) -> void:
+func play_music(stream: AudioStream, volume_db: float = -4.0, fade_seconds: float = 0.35) -> void:
 	if stream == null or (_music_player.stream == stream and _music_player.playing):
 		return
-	_music_player.stream = stream
-	_music_player.volume_db = volume_db
-	_music_player.play()
+	if _crossfade_tween != null and _crossfade_tween.is_running():
+		_crossfade_tween.kill()
+	if not _music_player.playing or fade_seconds <= 0.0:
+		_music_player_alt.stop()
+		_music_player.stream = stream
+		_music_player.volume_db = volume_db
+		_music_player.play()
+		return
+	var outgoing: AudioStreamPlayer = _music_player
+	var incoming: AudioStreamPlayer = _music_player_alt
+	_music_player = incoming
+	_music_player_alt = outgoing
+	incoming.stream = stream
+	incoming.volume_db = -60.0
+	incoming.play()
+	_crossfade_tween = create_tween()
+	_crossfade_tween.set_parallel(true)
+	_crossfade_tween.tween_property(incoming, "volume_db", volume_db, fade_seconds)
+	_crossfade_tween.tween_property(outgoing, "volume_db", -60.0, fade_seconds)
+	_crossfade_tween.chain().tween_callback(outgoing.stop)
 
 func stop_music() -> void:
+	if _crossfade_tween != null and _crossfade_tween.is_running():
+		_crossfade_tween.kill()
 	_music_player.stop()
+	_music_player_alt.stop()
 
 func set_bus_volume(bus_name: StringName, linear_value: float) -> void:
 	var idx: int = AudioServer.get_bus_index(bus_name)

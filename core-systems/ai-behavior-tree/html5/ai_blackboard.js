@@ -7,8 +7,22 @@
 (function (root) {
   "use strict";
   class AiBlackboard {
-    constructor() { this.data = new Map(); }
-    set(k, v) { this.data.set(k, v); }
+    constructor() {
+      this.data = new Map();
+      this.schema = new Map();
+    }
+    declare(k, expectedType, defaultValue = undefined) {
+      this.schema.set(k, expectedType);
+      if (defaultValue !== undefined) this.set(k, defaultValue);
+    }
+    set(k, v) {
+      if (this.schema.has(k)) {
+        const expected = this.schema.get(k);
+        const ok = typeof expected === "function" ? v instanceof expected : typeof v === expected;
+        if (!ok) throw new TypeError(`AiBlackboard key "${k}" expects ${expected}, got ${typeof v}`);
+      }
+      this.data.set(k, v);
+    }
     get(k, fb = null) { return this.data.has(k) ? this.data.get(k) : fb; }
     has(k) { return this.data.has(k); }
     remove(k) { this.data.delete(k); }

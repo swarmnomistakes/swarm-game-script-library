@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "AmbientLayerFader.cs",
@@ -25,6 +25,6 @@
     "unity",
     "csharp"
   ],
-  "setup": "Drop AmbientLayerFader.cs and LfoModulator.cs into your project.",
+  "setup": "Place AmbientLayerFader.cs, LfoModulator.cs in Assets/Scripts/ and reference `AmbientLayerFader` from your C# gameplay scripts.",
   "author": "Swarm No Mistakes"
 }

@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "camera_follow.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop camera_follow.py and camera_shake.py into your project. Smoke test: python3 camera_follow.py --smoke-test",
+  "setup": "Copy camera_follow.py, camera_shake.py into your Python project, `from camera_follow import step_camera`, or run `python3 camera_follow.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

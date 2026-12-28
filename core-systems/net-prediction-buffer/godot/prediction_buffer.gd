@@ -17,17 +17,37 @@ func _init(history_limit: int = 120) -> void:
 func record(tick: int, input_data: Variant, state_data: Variant) -> void:
 	_entries[tick] = {"input": input_data, "state": state_data}
 	var cutoff: int = tick - max_history
-	for k in _entries.keys():
+	for k in _entries.keys().duplicate():
 		if int(k) < cutoff:
 			_entries.erase(k)
 
 func get_entry(tick: int) -> Dictionary:
 	return _entries.get(tick, {})
 
-func pending_inputs_after(ack_tick: int) -> Array:
-	var ticks: Array = _entries.keys().filter(func(t): return int(t) > ack_tick)
+func pending_after(ack_tick: int) -> Array[Dictionary]:
+	var ticks: Array = []
+	for k in _entries.keys():
+		if int(k) > ack_tick:
+			ticks.append(int(k))
 	ticks.sort()
-	var out: Array = []
+	var out: Array[Dictionary] = []
 	for t in ticks:
 		out.append({"tick": t, "input": _entries[t]["input"]})
+	return out
+
+func reconcile(ack_tick: int, authoritative_state: Variant, simulate_step: Callable) -> Variant:
+	for k in _entries.keys().duplicate():
+		if int(k) <= ack_tick:
+			_entries.erase(k)
+	var state: Variant = authoritative_state
+	for item in pending_after(ack_tick):
+		var t: int = int(item["tick"])
+		state = simulate_step.call(state, item["input"])
+		_entries[t] = {"input": item["input"], "state": state}
+	return state
+
+func pending_inputs_after(ack_tick: int) -> Array:
+	var out: Array = []
+	for item in pending_after(ack_tick):
+		out.append(item)
 	return out

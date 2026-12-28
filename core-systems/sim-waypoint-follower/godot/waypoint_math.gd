@@ -2,7 +2,7 @@
 # License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 #
 # Setup:
-#   1. Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.
+#   1. Load 2D waypoints, optionally configure a lookahead distance, and call step(pos, heading, speed, dt) to obtain the updated pose and active target. The same method also accepts separate x and y coordinates followed by heading, speed, and time step.
 #   2. Zero external dependencies and zero network calls.
 
 class_name WaypointMath

@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "object_pool.gd",
@@ -25,6 +25,6 @@
     "godot",
     "gdscript"
   ],
-  "setup": "Drop object_pool.gd and pool_ttl_tracker.gd into your project.",
+  "setup": "Drop object_pool.gd, pool_ttl_tracker.gd into your Godot 4 project and reference `ObjectPool` directly (e.g., `var inst = ObjectPool.new()` or static calls on `ObjectPool`).",
   "author": "Swarm No Mistakes"
 }

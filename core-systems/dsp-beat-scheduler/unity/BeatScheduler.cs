@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Register step events by tick offset and call poll(current_time, lookahead) each frame or audio block.
+//   1. Register step events with Schedule(tick, label) and call Poll(currentTime, lookahead) each frame or audio block. Swing continuously remaps time within each beat while preserving whole-beat times.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
@@ -23,15 +23,18 @@ namespace SwarmGameScriptLibrary
         private readonly TempoGrid _grid;
         private readonly List<ScheduledEvent> _events = new List<ScheduledEvent>();
 
-        public BeatScheduler(double bpm = 120.0, int ppq = 96)
+        public BeatScheduler(double bpm = 120.0, int ppq = 96, int beatsPerBar = 4, double swing = 0.0)
         {
-            _grid = new TempoGrid(bpm, ppq);
+            _grid = new TempoGrid(bpm, ppq, beatsPerBar, swing);
         }
 
         public void Schedule(int tick, string label)
         {
             int t = Math.Max(0, tick);
-            _events.Add(new ScheduledEvent { Tick = t, Time = _grid.TickToSeconds(t), Label = label ?? string.Empty });
+            var ev = new ScheduledEvent { Tick = t, Time = _grid.TickToSeconds(t), Label = label ?? string.Empty };
+            int at = _events.Count;
+            while (at > 0 && _events[at - 1].Time > ev.Time) at--;
+            _events.Insert(at, ev);
         }
 
         public List<string> Poll(double currentTime, double lookahead = 0.05)

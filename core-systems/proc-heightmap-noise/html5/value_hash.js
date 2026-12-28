@@ -7,8 +7,8 @@
 (function (root) {
   "use strict";
   function lattice(ix, iy, seed) {
-    let h = (Math.imul(ix, 374761393) + Math.imul(iy, 668265263) + Math.imul(seed, 1442695041)) | 0;
-    h = Math.imul(h ^ (h >>> 13), 1274126177) >>> 0;
+    let h = (Math.imul(ix | 0, 374761393) + Math.imul(iy | 0, 668265263) + Math.imul(seed | 0, 1442695041)) >>> 0;
+    h = Math.imul((h ^ (h >>> 13)) >>> 0, 1274126177) >>> 0;
     return (h & 0x7fffffff) / 2147483647;
   }
   function sample2d(x, y, seed) {
@@ -21,4 +21,5 @@
     return a * (1 - v) + b * v;
   }
   root.ValueHash = { lattice, sample2d };
+  if (typeof module !== "undefined" && module.exports) module.exports = { lattice, sample2d };
 })(typeof globalThis !== "undefined" ? globalThis : window);

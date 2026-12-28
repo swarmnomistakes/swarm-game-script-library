@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.
+//   1. Add choices with add(name, weight, cooldown, predicate), change them with setWeight(name, weight) and setPredicate(name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.
 //   2. Zero external dependencies and zero network calls.
 
 (function (root) {

@@ -25,6 +25,6 @@ func seek(frame: int) -> int:
 func step(dt: float, fps: float = 60.0) -> int:
 	if paused or total_frames == 0:
 		return current_frame
-	_cursor += dt * fps * speed
-	current_frame = TimelineBounds.clamp_frame(int(_cursor), total_frames)
+	_cursor = clampf(_cursor + dt * fps * speed, 0.0, float(total_frames - 1))
+	current_frame = TimelineBounds.clamp_frame(int(floor(_cursor)), total_frames)
 	return current_frame

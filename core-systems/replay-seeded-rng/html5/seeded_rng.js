@@ -16,4 +16,6 @@
     nextFloat() { return this.nextU32() / 4294967296; }
   }
   root.SeededRng = SeededRng;
+  if (typeof module !== "undefined" && module.exports) module.exports = { SeededRng };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

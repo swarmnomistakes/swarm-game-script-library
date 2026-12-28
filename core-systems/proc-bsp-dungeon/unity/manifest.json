@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "BspDungeon.cs",
@@ -26,6 +26,6 @@
     "map",
     "unity"
   ],
-  "setup": "Use BspDungeon.cs alongside CorridorCarver.cs in your unity project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Place BspDungeon.cs, CorridorCarver.cs in Assets/Scripts/ and reference `BspDungeon` from your C# gameplay scripts.",
   "author": "Swarm No Mistakes"
 }

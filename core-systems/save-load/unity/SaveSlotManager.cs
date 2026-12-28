@@ -60,38 +60,87 @@ public class SaveSlotManager : MonoBehaviour
         return IsValidSlot(slotId) && File.Exists(GetSlotPath(slotId));
     }
 
+    private SaveSlotEnvelope TryReadEnvelope(string path)
+    {
+        if (!File.Exists(path)) return null;
+        try
+        {
+            SaveSlotEnvelope env = JsonUtility.FromJson<SaveSlotEnvelope>(File.ReadAllText(path));
+            if (env == null || env.payload == null || env.schemaVersion <= 0) return null;
+            return env;
+        }
+        catch { return null; }
+    }
+
     public bool SaveSlot(int slotId, SaveSlotPayload payload)
     {
         if (!IsValidSlot(slotId) || payload == null) return false;
-        Directory.CreateDirectory(SaveDirectory);
-        string path = GetSlotPath(slotId);
-        if (keepBackup && File.Exists(path)) File.Copy(path, path + ".bak", true);
         SaveSlotEnvelope envelope = new SaveSlotEnvelope();
         envelope.schemaVersion = currentSchemaVersion;
         envelope.savedUnixSeconds = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
         envelope.payload = payload;
-        File.WriteAllText(path, JsonUtility.ToJson(envelope, true));
+
+        // Serialize and validate BEFORE touching existing save or backup
+        string serialized;
+        try
+        {
+            serialized = JsonUtility.ToJson(envelope, true);
+            SaveSlotEnvelope verify = JsonUtility.FromJson<SaveSlotEnvelope>(serialized);
+            if (verify == null || verify.payload == null) return false;
+        }
+        catch { return false; }
+
+        Directory.CreateDirectory(SaveDirectory);
+        string path = GetSlotPath(slotId);
+        string tmpPath = path + ".tmp";
+        string bakPath = path + ".bak";
+
+        if (keepBackup && TryReadEnvelope(path) != null)
+        {
+            File.Copy(path, bakPath, true);
+        }
+
+        File.WriteAllText(tmpPath, serialized);
+        if (File.Exists(path)) File.Delete(path);
+        File.Move(tmpPath, path);
+
         if (OnSlotSaved != null) OnSlotSaved(slotId);
         return true;
     }
 
     public SaveSlotPayload LoadSlot(int slotId)
     {
-        if (!SlotExists(slotId)) return new SaveSlotPayload();
-        SaveSlotEnvelope envelope = JsonUtility.FromJson<SaveSlotEnvelope>(File.ReadAllText(GetSlotPath(slotId)));
-        if (envelope == null || envelope.schemaVersion != currentSchemaVersion || envelope.payload == null)
+        if (!IsValidSlot(slotId)) return new SaveSlotPayload();
+        string path = GetSlotPath(slotId);
+        string[] candidates = new string[] { path, path + ".bak" };
+        for (int i = 0; i < candidates.Length; i++)
         {
-            return new SaveSlotPayload();
+            SaveSlotEnvelope env = TryReadEnvelope(candidates[i]);
+            if (env != null && env.schemaVersion == currentSchemaVersion)
+            {
+                if (OnSlotLoaded != null) OnSlotLoaded(slotId, env.payload);
+                return env.payload;
+            }
         }
-        if (OnSlotLoaded != null) OnSlotLoaded(slotId, envelope.payload);
-        return envelope.payload;
+        return new SaveSlotPayload();
     }
 
     public bool DeleteSlot(int slotId)
     {
-        if (!SlotExists(slotId)) return false;
-        File.Delete(GetSlotPath(slotId));
-        return true;
+        if (!IsValidSlot(slotId)) return false;
+        string path = GetSlotPath(slotId);
+        bool found = false;
+        string[] suffixes = new string[] { ".bak", ".bak.tmp", ".tmp", "" };
+        foreach (string suffix in suffixes)
+        {
+            string candidate = path + suffix;
+            if (File.Exists(candidate))
+            {
+                File.Delete(candidate);
+                found = true;
+            }
+        }
+        return found;
     }
 
     public List<int> GetOccupiedSlots()

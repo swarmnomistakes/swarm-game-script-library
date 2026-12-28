@@ -7,7 +7,7 @@
   "engine": "pygame",
   "engine_version": "pygame 2 or pygame-ce 2",
   "language": "python",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "dialogue_runner.py",
@@ -27,6 +27,6 @@
     "pygame",
     "python"
   ],
-  "setup": "Drop dialogue_runner.py and dialogue_conditions.py into your project. Smoke test: python3 dialogue_runner.py --smoke-test",
+  "setup": "Copy dialogue_runner.py, dialogue_conditions.py into your Python project, `from dialogue_runner import DialogueRunner`, or run `python3 dialogue_runner.py --smoke-test`.",
   "author": "Swarm No Mistakes"
 }

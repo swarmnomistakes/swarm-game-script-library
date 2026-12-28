@@ -21,4 +21,15 @@ public static class InputRle
         outList.Add((cur, run));
         return outList;
     }
+
+    public static List<int> Decode(List<(int Mask, int Count)> runs)
+    {
+        var frames = new List<int>();
+        if (runs == null) return frames;
+        for (int i = 0; i < runs.Count; i++)
+        {
+            for (int c = 0; c < runs[i].Count; c++) frames.Add(runs[i].Mask);
+        }
+        return frames;
+    }
 }

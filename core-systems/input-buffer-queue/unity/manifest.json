@@ -7,7 +7,7 @@
   "engine": "unity",
   "engine_version": "2021.3 LTS or newer",
   "language": "csharp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "InputBufferQueue.cs",
@@ -29,6 +29,6 @@
     "queue",
     "unity"
   ],
-  "setup": "Call push(action) on press, update(dt, grounded) each tick, and consume(action) when your state allows execution.",
+  "setup": "Call Push(action) on press, Update(dt, grounded) each tick, and Consume(action) when your state allows execution.",
   "author": "Swarm No Mistakes"
 }

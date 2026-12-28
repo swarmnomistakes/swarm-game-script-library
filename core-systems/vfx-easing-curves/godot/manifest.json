@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "easing_curves.gd",
@@ -26,6 +26,6 @@
     "math",
     "godot"
   ],
-  "setup": "Use easing_curves.gd alongside bounce_curves.gd in your godot project. Headless-friendly logic with zero external network calls or dependencies.",
+  "setup": "Drop easing_curves.gd, bounce_curves.gd into your Godot 4 project and reference `EasingCurves` directly.",
   "author": "Swarm No Mistakes"
 }

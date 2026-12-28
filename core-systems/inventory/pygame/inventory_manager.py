@@ -3,11 +3,12 @@
 #
 # Setup:
 #   1. Import InventoryManager from inventory_manager.py.
-#   2. Run python inventory_manager.py --smoke-test to verify stacking and removal.
+#   2. Run python inventory_manager.py --smoke-test to verify stacking, removal, and JSON serialization.
 
 import argparse
+import json
 from dataclasses import dataclass
-from typing import Dict, List
+from typing import Any, Dict, List
 
 
 @dataclass
@@ -67,6 +68,36 @@ class InventoryManager:
     def count_item(self, item_id: str) -> int:
         return sum(s.qty for s in self.slots if s.item_id == item_id)
 
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "slot_count": len(self.slots),
+            "slots": [
+                {"item_id": s.item_id, "qty": s.qty, "max_stack": s.max_stack}
+                for s in self.slots
+            ],
+        }
+
+    def to_json(self) -> str:
+        return json.dumps(self.to_dict())
+
+    @classmethod
+    def from_dict(cls, data: Dict[str, Any]) -> "InventoryManager":
+        raw_slots = data.get("slots", []) if isinstance(data, dict) else []
+        slot_count = max(1, int(data.get("slot_count", len(raw_slots) or 1)))
+        mgr = cls(slot_count=slot_count)
+        for idx, entry in enumerate(raw_slots[:slot_count]):
+            if isinstance(entry, dict):
+                item_id = str(entry.get("item_id", ""))
+                qty = max(0, int(entry.get("qty", 0)))
+                max_stack = max(1, int(entry.get("max_stack", 99)))
+                if item_id and qty > 0:
+                    mgr.slots[idx] = InventorySlot(item_id=item_id, qty=min(qty, max_stack), max_stack=max_stack)
+        return mgr
+
+    @classmethod
+    def from_json(cls, raw_json: str) -> "InventoryManager":
+        return cls.from_dict(json.loads(raw_json))
+
 
 def run_smoke_test() -> None:
     inv = InventoryManager(slot_count=2)
@@ -74,6 +105,8 @@ def run_smoke_test() -> None:
     assert inv.add_item("wood", 10, max_stack=10) == 5
     assert inv.remove_item("wood", 12) == 12
     assert inv.count_item("wood") == 8
+    restored = InventoryManager.from_json(inv.to_json())
+    assert restored.count_item("wood") == 8 and len(restored.slots) == 2
     print("OK: inventory_manager")
 
 

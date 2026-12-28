@@ -1,13 +1,13 @@
 {
   "id": "ai-goap-planner-godot-goap-planner",
   "title": "GOAP Mini Planner",
-  "summary": "Deterministic Goal-Oriented Action Planning A* solver finding lowest-cost action sequences from current world flags to desired goal states.",
+  "summary": "Deterministic Goal-Oriented Action Planning uniform-cost (Dijkstra) solver finding lowest-cost action sequences from current world flags to desired goal states.",
   "category": "core",
   "category_slug": "ai-goap-planner",
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "goap_planner.gd",
@@ -29,6 +29,6 @@
     "godot",
     "planner"
   ],
-  "setup": "Define actions with preconditions, effects, and cost, then call plan(start_state, goal_state) to retrieve an ordered plan.",
+  "setup": "Define actions with add_action(name, cost, preconditions, effects), then call plan(start_state, goal_state) to retrieve the lowest-cost plan or plan_with_status(start_state, goal_state) to also read the planning status.",
   "author": "Swarm No Mistakes"
 }

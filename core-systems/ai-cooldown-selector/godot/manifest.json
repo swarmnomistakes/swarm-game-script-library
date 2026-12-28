@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "cooldown_selector.gd",
@@ -27,6 +27,6 @@
     "selector",
     "weighted"
   ],
-  "setup": "Add choices with weight and cooldown duration, tick(dt) each frame, and call pick() to choose an eligible action.",
+  "setup": "Add choices with add_option(name, weight, cooldown, predicate), change them with set_weight(option_name, weight) and set_predicate(option_name, predicate), call tick(dt) each frame, and call pick() to choose an eligible action.",
   "author": "Swarm No Mistakes"
 }

@@ -9,5 +9,13 @@
   function needsCorrection(ax, ay, bx, by, tol = 0.05) {
     return Math.hypot(ax - bx, ay - by) > tol;
   }
-  root.ReconcileHelper = { needsCorrection };
+  function replayInputs(authoritativeState, pendingInputs, simulateStep) {
+    let state = authoritativeState;
+    for (const item of pendingInputs) {
+      state = simulateStep(state, item.input, item.tick);
+    }
+    return state;
+  }
+  root.ReconcileHelper = { needsCorrection, replayInputs };
+  if (typeof module !== "undefined" && module.exports) module.exports = { needsCorrection, replayInputs };
 })(typeof globalThis !== "undefined" ? globalThis : window);

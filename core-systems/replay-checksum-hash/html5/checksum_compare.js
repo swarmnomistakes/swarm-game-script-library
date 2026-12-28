@@ -10,4 +10,6 @@
     return (expected >>> 0) === (actual >>> 0);
   }
   root.ChecksumCompare = { matches };
+  if (typeof module !== "undefined" && module.exports) module.exports = { matches };
+
 })(typeof globalThis !== "undefined" ? globalThis : window);

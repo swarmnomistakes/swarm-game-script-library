@@ -7,7 +7,7 @@
   "engine": "godot",
   "engine_version": "4.x",
   "language": "gdscript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "waypoint_follower.gd",
@@ -27,6 +27,6 @@
     "steering",
     "waypoint"
   ],
-  "setup": "Load 2D waypoints and call step(x, y, heading, speed, dt) to obtain updated pose and active target.",
+  "setup": "Load 2D waypoints, optionally configure a lookahead distance, and call step(pos, heading, speed, dt) to obtain the updated pose and active target. The same method also accepts separate x and y coordinates followed by heading, speed, and time step.",
   "author": "Swarm No Mistakes"
 }

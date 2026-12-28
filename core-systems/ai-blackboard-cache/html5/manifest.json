@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "ES6+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "blackboard_cache.js",
@@ -29,6 +29,6 @@
     "state",
     "ttl"
   ],
-  "setup": "Write agent facts via set_value(key, value, ttl), call tick(dt) to expire stale keys, and poll drain_dirty() for changes.",
+  "setup": "Write agent facts via setValue(key, value, ttl, scope), update counters via increment(key, amount, ttl, scope) and decrement(key, amount, ttl, scope), call tick(dt) to expire stale keys, and poll drainDirty() for changes. Use snapshotScopes() to read all named scopes separately. Combined snapshots keep unscoped values when a named scope has the same name.",
   "author": "Swarm No Mistakes"
 }

@@ -8,9 +8,9 @@ extends RefCounted
 class_name ValueHash
 
 static func lattice(ix: int, iy: int, seed_val: int) -> float:
-	var h: int = (ix * 374761393 + iy * 668265263 + seed_val * 1442695041) & 0x7fffffff
-	h = ((h ^ (h >> 13)) * 1274126177) & 0x7fffffff
-	return float(h) / 2147483647.0
+	var h: int = ((ix * 374761393) + (iy * 668265263) + (seed_val * 1442695041)) & 0xFFFFFFFF
+	h = (((h ^ (h >> 13)) * 1274126177) & 0xFFFFFFFF)
+	return float(h & 0x7FFFFFFF) / 2147483647.0
 
 static func sample_2d(x: float, y: float, seed_val: int) -> float:
 	var ix: int = floori(x)

@@ -7,7 +7,7 @@
   "engine": "html5",
   "engine_version": "Modern browsers, Node 18+",
   "language": "javascript",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "status": "baseline",
   "entry": "damage_calculator.js",
@@ -25,6 +25,6 @@
     "html5",
     "javascript"
   ],
-  "setup": "Drop damage_calculator.js and iframe_timer.js into your project.",
+  "setup": "Include damage_calculator.js, iframe_timer.js via <script> tags or `const { DamageType } = require('./damage_calculator.js');` in Node/bundlers.",
   "author": "Swarm No Mistakes"
 }

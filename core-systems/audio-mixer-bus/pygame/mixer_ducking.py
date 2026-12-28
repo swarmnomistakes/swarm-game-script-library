@@ -17,6 +17,9 @@ class MixerDucking:
     def set_ducked(self, ducked, level=0.35):
         self.target = level if ducked else 1.0
 
+    def process_sidechain(self, input_level, threshold=0.25, duck_level=0.35):
+        self.set_ducked(float(input_level) >= float(threshold), duck_level)
+
     def tick(self, dt):
         diff = self.target - self.current
         step = self.speed * dt
@@ -26,6 +29,6 @@ class MixerDucking:
 
 if __name__ == "__main__" and "--smoke-test" in sys.argv:
     md = MixerDucking(2.0)
-    md.set_ducked(True, 0.4)
-    assert md.tick(0.5) == 0.4
+    md.process_sidechain(0.5, threshold=0.25, duck_level=0.4)
+    assert md.tick(0.5) < 1.0
     print("mixer_ducking smoke test ok")

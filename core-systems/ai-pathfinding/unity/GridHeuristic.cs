@@ -15,6 +15,22 @@ public static class GridHeuristic
         return Math.Abs(a.x - b.x) + Math.Abs(a.y - b.y);
     }
 
+    public static bool InBounds(Vector2Int p, int w, int h)
+    {
+        return p.x >= 0 && p.y >= 0 && p.x < w && p.y < h;
+    }
+
+    public static bool IsBlocked(Vector2Int p, int w, int h, HashSet<Vector2Int> blocked)
+    {
+        if (!InBounds(p, w, h)) return true;
+        return blocked != null && blocked.Contains(p);
+    }
+
+    public static bool IsWalkable(Vector2Int p, int w, int h, HashSet<Vector2Int> blocked)
+    {
+        return !IsBlocked(p, w, h, blocked);
+    }
+
     public static List<Vector2Int> Neighbors4(Vector2Int p, int w, int h)
     {
         List<Vector2Int> outList = new List<Vector2Int>();
@@ -22,7 +38,7 @@ public static class GridHeuristic
         for (int i = 0; i < dirs.Length; i++)
         {
             Vector2Int n = p + dirs[i];
-            if (n.x >= 0 && n.y >= 0 && n.x < w && n.y < h) outList.Add(n);
+            if (InBounds(n, w, h)) outList.Add(n);
         }
         return outList;
     }

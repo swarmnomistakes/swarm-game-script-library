@@ -2,7 +2,7 @@
 // License: MIT (c) 2026 Swarm No Mistakes | https://www.swarmnomistakes.com/
 //
 // Setup:
-//   1. Initialize with process noise q and measurement noise r, then call update(measurement) each sample step.
+//   1. Initialize with process noise q and measurement noise r, then call Update(measurement) each sample step.
 //   2. Zero external dependencies and zero network calls.
 
 using System;
